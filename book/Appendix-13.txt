@@ -1,0 +1,339 @@
+
+========================================================================
+APPENDIX 13
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, APPENDIX 13
+Appendix
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Appendix 13 (print pages 114 to 122) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. The appendix is reference material, not an
+experiment: it has no procedure steps of its own, so it is
+narrated as continuous page audio without step segments.
+Section 13.1 is a set of operating instructions for the
+Vernier LabQuest 3 touchscreen interface. Those instructions
+are carried in full as procedural text, exactly as printed;
+a disclosure stands at the head of the section: the tasks
+they describe are performed by looking at and tapping the
+device's touchscreen, and the narration does not pretend
+otherwise — it is the book's reference text, read aloud.
+Section 13.2, the Periodic Table of the Elements, is empty
+in the print PDF: its page carries the section title and the
+license footer and nothing else. That emptiness is stated in
+place; no periodic table is supplied, because the spoken
+edition converts the book as printed and does not add content
+the print does not contain. Section 13.4's table is narrated in full.
+
+PAGE INDEX — APPENDIX 13 (print page to section)
+Print page 114 — Appendix opening page: the four sections
+listed; opening page license footer.
+Print page 115 — 13.1 Vernier LabQuest 3 Instructions:
+introduction; A. Temperature Probe; B. pH Sensor; C. Drop
+Counter (begun).
+Print page 116 — C. Drop Counter (concluded); D. Manual Data
+Entry; E. Spectrometer (Steps 1 to 3 begun).
+Print page 117 — E. Spectrometer (concluded); F. Linear Fit
+(Regression); G. Time-Based Settings (Kinetics); H. Managing
+Data Runs (begun).
+Print page 118 — H. Managing Data Runs (concluded); I. Graph
+Analysis Tools; J. Exporting Data; 13.1 license footer.
+Print page 119 — 13.2 Periodic Table of the Elements (the
+page is empty in the print — see the narration); 13.2
+license footer.
+Print page 120 — 13.3 Units and Conversions (equations
+13.3.1 and 13.3.2); 13.3 license footer.
+Print page 121 — 13.4 Activity Series: prose; Table 13.4.1,
+Activity Series of Metals in Aqueous Solutions.
+Print page 122 — 13.4 concluded; 13.4 license footer and
+source credit.
+
+Print page 114
+13: APPENDIX
+
+Sections of this appendix.
+13.1: Vernier LabQuest 3 Instructions.
+13.2: Periodic Table of the Elements.
+13.3: Units and Conversions.
+13.4: Activity Series.
+
+This page titled 13: Appendix is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 115
+13.1: VERNIER LABQUEST 3 INSTRUCTIONS
+
+Disclosure (spoken-edition note): this section is the book's operating-instruction reference for the LabQuest 3 touchscreen. Its steps are carried in full as printed; they describe looking at the device's screen and tapping its controls.
+
+This appendix contains step-by-step instructions for the common tasks used in General Chemistry II. Refer to these sections whenever a lab procedure directs you to "Calibrate" or "Setup" a sensor.
+
+A. Temperature Probe.
+Margin caption: Measuring Temperature.
+The Stainless Steel Temperature Probe is auto-identified by the LabQuest.
+1. Plug the probe into CH 1.
+2. The screen will display the live temperature in degrees Celsius.
+3. Note: You typically do not need to press "Start/Collect" to read a temperature. Just use the live meter readout.
+4. Calibration: These probes are factory-calibrated and rarely need adjustment. If the reading seems wrong (e.g., room temperature is 80 degrees Celsius), check that the probe is not set to degrees Fahrenheit or K in the units menu.
+
+B. pH Sensor.
+Margin caption: Two-Point pH Calibration.
+pH probes drift over time. For accurate K a or titration data, you must calibrate before use.
+1. Connect the pH Sensor to CH 1.
+2. Tap the red pH box on the meter screen, then Select Calibrate.
+3. Tap Calibrate Now.
+4. First Point (Acidic):
+Bullet. Rinse the probe with distilled water and place it in the pH 4.00 buffer solution.
+Bullet. Wait for the voltage reading to stabilize.
+Bullet. Enter 4.00 in the "Value 1" field.
+Bullet. Tap Keep.
+5. Second Point (Neutral):
+Bullet. Rinse the probe and place it in the pH 7.00 buffer solution.
+Bullet. Wait for the voltage to stabilize.
+Bullet. Enter 7.00 in the "Value 2" field.
+Bullet. Tap Keep.
+6. Tap OK. The probe is now calibrated.
+
+C. Drop Counter (Automated Titration).
+Margin caption: Calibrating Drops/mL.
+The "Drop Counter" counts drops, but you need to know Volume (mL). Because every plastic reagent reservoir tip is slightly different, you must tell the device exactly how large your drops are.
+1. Connect the Drop Counter to DIG 1.
+
+Print page 116
+2. Tap the Mode box, then Select Drop Counting.
+3. Tap the red Drop Count box, then Select Calibrate, then Calibrate Now.
+4. The Procedure:
+Bullet. Place a clean 10-mL graduated cylinder directly under the drop tip.
+Bullet. Open the bottom valve fully to establish a steady, slow drop rate (about 1-2 drops per second).
+Bullet. Allow the drops to fall until the cylinder is nearly full (between 9 and 10 mL).
+Bullet. Close the valve completely.
+5. The Calculation:
+Bullet. Read the exact volume in the graduated cylinder (e.g., 9.45 mL).
+Bullet. Enter this value into the LabQuest.
+Bullet. Tap Keep.
+6. The device now calculates a precise "Drops/mL" ratio for your specific setup.
+
+D. Manual Data Entry.
+Margin caption: "Events with Entry" Mode.
+Use this mode when you want to type in one variable (like Concentration or Volume) while the sensor records the other (like Absorbance or pH).
+1. Tap the Mode box (default is usually "Time Based").
+2. Select Events with Entry from the dropdown menu.
+3. Configure the X-Axis:
+Bullet. Name: Enter the variable you will type (e.g., "Concentration").
+Bullet. Units: Enter the units (e.g., "mol/L" or "M").
+4. Tap OK.
+5. How to Collect Data:
+Bullet. Tap Start/Collect.
+Bullet. When the sensor reading stabilizes, tap Keep.
+Bullet. A keyboard will appear. Type in the value for your X-axis (e.g., "0.05") and tap OK.
+Bullet. Repeat for all samples. Tap Stop when finished.
+
+E. Spectrometer (SpectroVis Plus).
+Margin caption: Calibration & Setup.
+Step 1: Calibration (Blanking).
+1. Allow the lamp to warm up for 2-3 minutes.
+2. Fill a cuvette 3/4 full with your blank solvent (usually water).
+3. Insert the cuvette so the clear sides face the arrow/light path.
+4. Tap the red Absorbance box, then Calibrate.
+5. Tap Finish Calibration, then OK. (The reading should be 0.000).
+Step 2: Finding lambda max (Peak Wavelength).
+1. Insert a cuvette containing your most concentrated colored solution.
+2. Tap Start/Collect. A spectrum graph will appear.
+3. Tap Stop.
+4. Tap the highest point on the curve. The wavelength (nm) and absorbance will appear on the right. Note this wavelength.
+Step 3: Setting Up for Beer's Law.
+
+Print page 117
+1. Tap the Meter tab (gauge icon).
+2. Tap the Mode box.
+3. Select Events with Entry (See Appendix A.5).
+4. The device will now lock onto the lambda max you found in Step 2.
+
+F. Linear Fit (Regression).
+Margin caption: Finding Slope and Intercept.
+To find the best-fit line for your data (e.g., Beer's Law or Kinetics):
+1. Tap the Graph tab.
+2. Tap Analyze, then Curve Fit.
+3. Select the checkbox for your data series (usually "Absorbance").
+4. From the "Fit Equation" dropdown, select Linear.
+5. The screen will display the equation form y equals m x plus b:
+Bullet. m (Slope): The rate of change or molar absorptivity.
+Bullet. b (Intercept): The y-value at zero.
+Bullet. r (Correlation): A value close to 1.000 indicates a good fit.
+6. Tap OK to display the line on the graph.
+
+G. Time-Based Settings (Kinetics).
+Margin caption: Changing Duration & Rate.
+For Kinetics or Temperature experiments, you often need to adjust how long the sensor records.
+1. Tap the Meter tab.
+2. Tap the Mode box (it usually says "Time Based").
+3. Duration: Change this to match your reaction time (e.g., change "180 s" to "600 s").
+4. Rate/Interval:
+Bullet. Rate: Samples per second (e.g., 2 samples/s).
+Bullet. Interval: Time between samples (e.g., 0.5 s/sample).
+5. Tap OK.
+
+H. Managing Data Runs.
+Margin caption: Storing & Hiding Runs.
+If you want to do multiple trials (e.g., Trial 1 and Trial 2) without losing your first graph:
+1. Store a Run: Tap the File Cabinet Icon (next to the "Run 1" label). The screen will clear and prepare for "Run 2." Your old data is safe.
+2. Viewing Multiple Runs:
+Bullet. Tap the Graph tab.
+Bullet. Tap the Run Number button (e.g., "Run 2").
+Bullet. Select All Runs to see them overlayed.
+3. Strike Through Data (Outliers):
+
+Print page 118
+Bullet. Tap the Table tab.
+Bullet. Tap and drag to select the "bad" data cells.
+Bullet. Tap Table (menu), then Strike Through Data.
+Bullet. The graph will ignore these points, but the data remains visible with a line through it.
+
+I. Graph Analysis Tools.
+Margin caption: Statistics & Tangents.
+1. Statistics (Mean/Max/Min).
+Step 1. On the Graph tab, drag across the region of interest.
+Step 2. Tap Analyze, then Statistics.
+Step 3. Check the box for your data column.
+Step 4. A box will appear showing the Mean (Average), Min, and Max for that selection.
+2. Tangent (Finding Slope at a Point).
+Use this for Titrations to find the steepest part of the curve (Equivalence Point).
+Step 1. Tap Analyze, then Tangent.
+Step 2. Tap anywhere on the graph curve.
+Step 3. A crosshair will appear. The number displayed is the Slope at that exact instant.
+Step 4. For titrations, the Equivalence Point is where the slope is highest (maximum value).
+
+J. Exporting Data.
+Margin caption: Emailing Files for Excel.
+To analyze your data in Excel or Google Sheets, you must email the text file to yourself.
+1. Ensure the LabQuest is connected to WiFi (Connections icon).
+2. Tap File, then Email.
+3. Option A: Text File (Recommended for Excel).
+Bullet. Tap the Text icon.
+Bullet. Enter your email address and subject.
+Bullet. Tap Send. (You can open the .txt file in Excel).
+4. Option B: Screenshot (For Lab Reports).
+Bullet. Tap the Screenshot icon (Camera).
+Bullet. Enter your email and send.
+
+This page titled 13.1: Vernier LabQuest 3 Instructions is shared under a license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 119
+13.2: PERIODIC TABLE OF THE ELEMENTS
+
+This page is empty in the printed book. The section's page carries its title and the license footer below, and nothing else: the periodic table the title names does not appear anywhere on the page. No table is supplied in this spoken edition, because the edition converts the book as printed and does not add content the print does not contain. (See the register, D-2.)
+
+This page titled 13.2: Periodic Table of the Elements is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 120
+13.3: UNITS AND CONVERSIONS
+
+The International System of Units (SI) contains seven BASE UNITS that each represent a different kind of physical quantity.
+Bullet. SI unit: meter (m).
+Bullet. The meter is defined as "the length of the path traveled by light in vacuum during a time interval of 1/299,792,458 of a second."
+Bullet. SI unit: cubic meter (m cubed).
+Bullet. The cubic meter is defined as the volume of a cube with edges one meter in length. A liter is exactly 1/1000th of a cubic meter.
+Bullet. SI unit: kilogram (kg).
+Bullet. The kilogram is defined as being equal to the mass of the International Prototype of the Kilogram (manufactured in 1799).
+Bullet. SI unit: pascal (Pa).
+Bullet. The pascal is a derived from other units.
+Equation 13.3.1: 1 Pa equals 1 kg divided by (m times s squared).
+Bullet. SI unit: kelvin (K).
+Bullet. The kelvin is defined as the fraction 1/273.16 of the thermodynamic temperature of the triple point of water (exactly 0.01 degrees Celsius).
+Bullet. SI unit: joule (J).
+Bullet. The joule is derived from other units.
+Equation 13.3.2: 1 J equals 1 kg times m squared divided by s squared.
+Template:HideTOC.
+
+This page titled 13.3: Units and Conversions is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 121
+13.4: ACTIVITY SERIES
+
+Single-replacement reactions only occur when the element that is doing the replacing is more reactive than the element that is being replaced. Therefore, it is useful to have a list of elements in order of their relative reactivities. The activity series is a list of elements in decreasing order of their reactivity. Since metals replace other metals, while nonmetals replace other nonmetals, they each have a separate activity series. The table below is an activity series of most common metals and of the halogens.
+
+Table 13.4.1: Activity Series of Metals in Aqueous Solutions. The table lists metals in decreasing order of reactivity, in three bands. Each entry gives the element's name and symbol, in order.
+Band 1, headed "Most Active (Easily Oxidized — Readily Lose Electrons)." The band's note reads: These metals displace hydrogen from water. A second note in this band reads: These elements are very reactive and react readily to form compounds.
+Entry: lithium, Li.
+Entry: potassium, K.
+Entry: barium, Ba.
+Entry: calcium, Ca.
+Entry: sodium, Na.
+Band 2. The band's note reads: These metals displace hydrogen from acids.
+Entry: magnesium, Mg.
+Entry: aluminum, Al.
+Entry: zinc, Zn.
+Entry: chromium, Cr.
+Entry: iron, Fe.
+Entry: cadmium, Cd.
+Entry: nickel, Ni.
+Entry: tin, Sn.
+Entry: lead, Pb.
+Entry: hydrogen, H.
+Band 3. The band's note reads: These metals do not displace hydrogen from acids or water. These elements are more stable and form compounds less readily than do those higher in the table.
+Entry: copper, Cu.
+Entry: silver, Ag.
+Entry: mercury, Hg.
+Entry: platinum, Pt.
+Entry: gold, Au.
+The table's foot is headed "Least Active."
+End of Table 13.4.1 narration.
+
+For a single-replacement reaction, a given element is capable of replacing an element that is below it in the activity series. This can be used to predict if a reaction will occur. Suppose that small pieces of the metal nickel were placed into two separate aqueous solutions: one of iron (III) nitrate and one of lead (II) nitrate. Looking at the activity series, we see that nickel is below iron, but above lead. Therefore, the nickel metal will be capable of replacing the lead in a reaction, but will not be capable of replacing iron.
+In the descriptions that accompany the activity series of metals, a given metal is also capable of undergoing the reactions
+
+Print page 122
+described below that section. For example, lithium will react with cold water, replacing hydrogen. It will also react with steam and with acids, since that requires a lower degree of reactivity.
+
+This page titled 13.4: Activity Series is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 16.5: The Activity Series- Predicting Spontaneous Redox Reactions by Henry Agnew, Marisa Alviar-Agnew is licensed CK-12. Original source: https://www.ck12.org/c/chemistry/.
+
+SOURCE NOTES (defects in the printed book, carried as printed and flagged here; none has been silently filled or fixed)
+D-1. Section 13.1's introduction says its instructions are
+"for the common tasks used in General Chemistry II" — this
+book is General Chemistry I — and its section E sends the
+reader to "(See Appendix A.5)", an appendix numbering that
+is not this book's (the Events with Entry instructions it
+means are section D of this same 13.1). Both are the book's
+own text, carried as printed.
+D-2. Section 13.2's page is EMPTY in the print PDF: the
+periodic table it titles does not appear.
+The emptiness is disclosed at the page; no table is
+supplied. A student who needs the periodic table must get it
+from the print book's companion sources, not from this page.
+D-3. Section 13.3 is an incomplete template page as printed:
+it announces seven base units and prints six entries (meter,
+cubic meter, kilogram, pascal, kelvin, joule — the second,
+ampere, mole, and candela never appear), two of its entries
+end mid-thought ("The pascal is a derived from other
+units"), and it closes with a stray "Template:HideTOC"
+markup line. Carried exactly as printed, markup line
+included.
+D-4. Section 13.4's prose says its table covers "most common
+metals and of the halogens"; only the metals table prints.
+No halogen series appears on either page. Carried as
+printed; noted here so a listener does not search for a
+halogen table that does not exist.
+D-5. Typeset elements the print PDF's text layer drops, read from the printed pages and carried in words: the K a
+of section B; the lambda max of section E (spoken "lambda
+max"); the equation form y = mx + b in section F; the cubic
+meter's m cubed and equations (13.3.1) and (13.3.2) in 13.3;
+and Table 13.4.1's number.
+
+DISCLOSURES
+This appendix was converted in full from the printed book:
+opening page; 13.1 (all ten lettered sections A to J with
+their margin captions, converted as procedural text with the sighted-touchscreen disclosure spoken at
+the section's head — the instructions describe looking at
+and tapping the LabQuest screen, and the narration says so
+rather than pretending the tasks are tactile); 13.2 (empty
+as printed, disclosed in place, nothing supplied);
+13.3 (carried exactly as printed, incompleteness and markup
+line included); and 13.4 (all prose and Table 13.4.1 in full — every metal in order with its band's
+notes). The appendix contains no safety text and no experiment steps; its
+13.1 instructions are reference procedures and are carried
+as page audio without step segments. Every page's recording was checked against the text before this edition was released.

@@ -1,0 +1,274 @@
+
+========================================================================
+UNIT 6
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 6
+Determination of Empirical Formula
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Unit 6 (print pages 52 to 60) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. This unit keeps your place as you listen: at every part boundary and every step boundary the narration announces the
+part name and step number (for example, "Part A, step 1"), and
+every numbered procedure step is also provided as an individual
+audio segment in Audio/Steps, named by unit, part, and step, so
+a student can jump to and repeat a single step without replaying
+the whole page. The printed procedure numbers its steps
+continuously across the unit's two parts (Part A, steps 1 to 7;
+Part B, steps 8 to 18), and the edition's numbering is the
+printed numbering. A step that refers back to an earlier step
+or part is narrated with its target announced in words at the
+reference point. The unit's two figures (Figure 6.1.1, the
+thermal dehydration heating setup, and Figure 6.1.2, the vacuum
+filtration trap assembly — both photographs) are narrated in
+full at their sites, and each is also provided as a standalone
+figure MP3 that opens with the figure's designation. The
+opening page's worked example (Example 6.1) is carried in full,
+including its nine numbered equations, spoken in words. Blank
+spaces in the printed data tables are spoken as blanks, with
+what the student records in each one; nothing a student is
+meant to measure is filled in. The pre-lab and post-lab
+questions are carried as questions — the book publishes no
+answer key for them, and none is given here.
+
+PAGE INDEX — UNIT 6 (print page to section)
+Print page 52 — Unit 6 opening page: purpose; introduction;
+Example 6.1, determining a hydrate empirical formula, steps 1
+to 4 (equations 6.1 to 6.4).
+Print page 53 — Example 6.1 concluded (equations 6.5 to 6.9);
+sections of this unit; opening page license footer.
+Print page 54 — 6.1 Experiment: safety precautions; equipment
+and chemicals needed (Table 6.1.1, Materials List);
+experimental procedure, Part A, steps 1 to 7; Figure 6.1.1,
+thermal dehydration heating setup.
+Print page 55 — Part B, steps 8 to 18; Figure 6.1.2, vacuum
+filtration trap assembly; chemical disposal; 6.1 license
+footer.
+Print page 56 — 6.2 Pre-lab: name and date lines; pre-lab
+questions 1 to 3.
+Print page 57 — Pre-lab questions 4 to 5; 6.2 license footer.
+Print page 58 — 6.3 Data and Report: name, partners, and date
+lines; data and observations; Part A (Table 6.3.1, Dehydration
+Data); Part B (Table 6.3.2, Copper Displacement Data); Part C
+heading.
+Print page 59 — Part C (Table 6.3.3, Chlorine Mass
+Determination); Part D (Table 6.3.4, Mole Calculations and
+Ratio Analysis); empirical formula and IUPAC name lines;
+post-lab questions 1 to 2.
+Print page 60 — Post-lab questions 3 to 4; 6.3 license footer.
+
+Print page 52
+UNIT 6: DETERMINATION OF EMPIRICAL FORMULA
+
+PURPOSE
+Bullet. To determine the empirical formula of a crystalline copper chloride hydrate using thermal dehydration and single-displacement reduction.
+
+INTRODUCTION
+Chemical formulas are a fundamental way to represent the composition of chemical compounds. The empirical formula represents the simplest whole-number ratio of atoms or ions in a compound. It is essential to distinguish this from the molecular formula, which specifies the actual number of atoms of each element present in a single molecule of a compound.
+
+Many ionic compounds incorporate water molecules into their solid crystalline lattice, forming hydrates. Hydrates contain a specific stoichiometric ratio of water molecules relative to the anhydrous salt. This water of hydration is chemically bound within the crystal structure but can be removed by controlled heating. Once the water of hydration is completely driven off, the remaining substance is termed an anhydrous compound.
+
+In this experiment, you will investigate a green-blue copper chloride hydrate. Heating the hydrate drives off the water of hydration, producing a color change to brown as anhydrous copper chloride forms. The mass difference between the original hydrate and the anhydrous compound allows you to calculate the mass of water lost.
+
+To determine the ratio of copper to chlorine in the salt, you will perform a single-displacement reaction in aqueous solution using aluminum metal as the reducing agent. Aluminum metal reduces copper ions (Cu 2 plus) to solid elemental copper (Cu zero), while aluminum dissolves as Al 3 plus ions. The precipitated copper metal is isolated by vacuum filtration, dried, and weighed. By determining the moles of water, copper, and chlorine present in the original sample, you can establish their simplest whole-number mole ratio and write the empirical formula of the hydrate.
+
+EXAMPLE 6.1: DETERMINING A HYDRATE EMPIRICAL FORMULA
+A student heated a sample of nickel(II) sulfate hydrate and collected the following laboratory data:
+Bullet. Mass of empty crucible and lid: 25.668 grams.
+Bullet. Mass of crucible, lid, and nickel(II) sulfate hydrate: 28.225 grams.
+Bullet. Mass of crucible, lid, and anhydrous nickel(II) sulfate: 27.389 grams.
+Determine the empirical formula of the nickel(II) sulfate hydrate.
+Step 1: Calculate the mass of the hydrated salt: Mass of hydrate equals 28.225 grams minus 25.668 grams equals 2.557 grams (equation 6.1).
+Step 2: Calculate the mass of the anhydrous salt (Ni S O 4): Mass of anhydrous Ni S O 4 equals 27.389 grams minus 25.668 grams equals 1.721 grams (equation 6.2).
+Step 3: Calculate the mass of water lost: Mass of H 2 O lost equals 2.557 grams minus 1.721 grams equals 0.836 grams (equation 6.3).
+Step 4: Calculate the moles of anhydrous Ni S O 4: Molar mass of Ni S O 4 equals 58.69 plus 32.07 plus (4 times 16.00) equals 154.76 grams per mole (equation 6.4).
+
+Print page 53
+Moles of Ni S O 4 equals 1.721 grams divided by 154.76 grams per mole equals 0.01112 moles (equation 6.5).
+Step 5: Calculate the moles of water (H 2 O): Molar mass of H 2 O equals (2 times 1.008) plus 16.00 equals 18.016 grams per mole (equation 6.6). Moles of H 2 O equals 0.836 grams divided by 18.016 grams per mole equals 0.04640 moles (equation 6.7).
+Step 6: Determine the simplest mole ratio: Ratio for Ni S O 4 equals 0.01112 moles divided by 0.01112 moles equals 1.00 (equation 6.8). Ratio for H 2 O equals 0.04640 moles divided by 0.01112 moles equals 4.17, approximately 4 (equation 6.9).
+The simplest whole-number mole ratio is 1:4. Therefore, the empirical formula is Ni S O 4 dot 4 H 2 O.
+
+Sections of this unit.
+6.1: Determination of Empirical Formula - Experiment.
+6.2: Determination of Empirical Formula - Pre-lab.
+6.3: Determination of Empirical Formula - Data and Report.
+
+This page titled 6: Determination of Empirical Formula is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 54
+6.1: DETERMINATION OF EMPIRICAL FORMULA - EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Always wear chemical splash goggles and a lab coat in the laboratory.
+Bullet. Hydrochloric acid (H Cl) is corrosive and causes severe skin and eye burns. Handle with extreme care. If contact occurs, flush immediately with water and notify your instructor.
+Bullet. The single-displacement reaction between aluminum wire and acid generates flammable hydrogen gas (H 2). Keep all open flames away from the reaction beaker during Part B.
+Bullet. Use crucible tongs when handling heated crucibles. Allow heated equipment to cool completely on a wire gauze before weighing.
+
+EQUIPMENT AND CHEMICALS NEEDED
+
+Table 6.1.1: Materials List. Table: 6 rows by 3 columns. The three column headers are: Glassware & Hardware; Heating & Filtration; Chemicals & Reagents. The first row is the header row; the rows follow, in order. Two cells in the first column are empty in print and are spoken as blanks.
+Row 1. Glassware & Hardware: 50-milliliter beaker & watch glass. Heating & Filtration: Crucible with lid & crucible tongs. Chemicals & Reagents: Copper chloride hydrate.
+Row 2. Glassware & Hardware: Glass stirring rod. Heating & Filtration: Ring stand, iron ring, & clay triangle. Chemicals & Reagents: Aluminum wire (approximately 0.25 grams).
+Row 3. Glassware & Hardware: Electronic balance (plus or minus 0.001 grams). Heating & Filtration: Bunsen burner & hot plate. Chemicals & Reagents: 6 M H Cl (aqueous) solution.
+Row 4. Glassware & Hardware: blank. Heating & Filtration: Büchner funnel, filter flask, & trap flask. Chemicals & Reagents: 95 percent Ethanol.
+Row 5. Glassware & Hardware: blank. Heating & Filtration: Filter paper & vacuum hose. Chemicals & Reagents: Deionized water.
+
+EXPERIMENTAL PROCEDURE
+
+Part A: Determine the Mass of Water by Dehydration.
+Part A, step 1. Measure and record the mass of a clean, dry crucible with its lid in the data table.
+Part A, step 2. Add approximately 1.00 grams of copper chloride hydrate to the crucible. Measure and record the combined mass of the crucible, lid, and hydrate sample.
+Part A, step 3. Set up a Bunsen burner, ring stand, iron ring, and clay triangle as shown in Figure 6.1.1. Place the crucible containing the sample onto the clay triangle. DO NOT cover the crucible. Begin heating gently with a small burner flame.
+
+Figure 6.1.1. Thermal dehydration heating setup. The figure is a photograph of the assembled heating setup on a lab bench. At the right stands a ring stand; clamped to its rod is an iron ring, and resting in the ring is a clay triangle. A white porcelain crucible with its lid on sits in the clay triangle. Below the ring, on the bench, stands a Bunsen burner with its gas hose attached, its barrel pointing up toward the crucible. Note: the photograph shows the crucible covered; Part A, step 3 instructs that the crucible is not covered during heating. End of Figure 6.1.1 narration.
+
+Part A, step 4. CRITICAL: Do not overheat the sample, or the copper chloride salt will decompose into black copper(II) oxide. Move the burner base back and forth continuously to distribute heat evenly.
+Part A, step 5. Continue gentle heating until the green-blue crystals turn completely brown, signaling complete dehydration. Heat gently for an additional 2 minutes after the color change is complete.
+Part A, step 6. Turn off the Bunsen burner and cover the crucible with its lid to prevent atmospheric moisture rehydration during cooling. Cool to room temperature for 15 minutes. Inspect the sample; if any green color remains, reheat gently.
+Part A, step 7. Accurately measure and record the mass of the cooled crucible, lid, and anhydrous copper chloride.
+
+Print page 55
+Part B: Determine the Mass of Copper by Displacement.
+Part B, step 8. Transfer the brown anhydrous copper chloride into a 50-milliliter beaker. Rinse the crucible with two 5-milliliter portions of deionized water, adding the washings to the beaker. Swirl the beaker to dissolve the salt completely, producing a clear green solution.
+Part B, step 9. Obtain approximately 0.25 grams of aluminum wire. Form the wire into a loose coil and submerge it completely in the copper solution.
+Part B, step 10. Allow the single-displacement reaction to proceed for 25 to 30 minutes until the green solution turns completely colorless, indicating that all copper ions have been reduced to reddish-brown elemental copper metal.
+Part B, step 11. Add 5 drops of 6 M H Cl (aqueous) to dissolve any insoluble aluminum hydroxide side-products and unreacted aluminum residue.
+Part B, step 12. Use a stirring rod to scrape copper metal off the aluminum wire. Rinse the wire with deionized water into the beaker, then remove the cleaned aluminum wire.
+Part B, step 13. Set up a vacuum filtration apparatus consisting of a Büchner funnel, rubber adapter, filter flask, safety trap flask, and vacuum hose (Figure 6.1.2).
+
+Figure 6.1.2. Vacuum filtration trap assembly. The figure is a photograph of the assembled vacuum filtration apparatus on a lab bench, with five printed labels. On the left, a conical filter flask labeled Collection Flask is clamped to a ring stand; seated in its neck with a rubber adapter is a white Büchner funnel, labeled Filter. On the right, a second conical flask, labeled Trap, is clamped to its own stand. A thick red vacuum hose runs from the side arm of the collection flask up and across to the top of the trap flask. A second red hose, labeled Overflow, runs from the side arm of the trap flask down in a loop toward the bench vacuum tap, labeled Vacuum Source, which stands on the bench between the two flasks. End of Figure 6.1.2 narration.
+
+Part B, step 14. Weigh a piece of dry filter paper and record its mass. Place the paper in the Büchner funnel and seat it with a few drops of deionized water.
+Part B, step 15. Turn on the vacuum suction and quantitatively transfer the copper metal onto the filter paper. Wash the copper thoroughly with deionized water.
+Part B, step 16. Turn off the vacuum and pour 10 milliliters of 95 percent ethanol over the copper residue to displace water. Wait 1 minute, then reapply vacuum suction for 5 minutes to air-dry the solid.
+Part B, step 17. Carefully transfer the filter paper with recovered copper onto a watch glass and dry on a low hot plate setting.
+Part B, step 18. Once cooled, measure and record the combined mass of the filter paper and dry copper metal.
+
+CHEMICAL DISPOSAL
+Bullet. Dispose of the liquid filtrate into the designated NON-HALOGENATED ORGANIC WASTE container.
+Bullet. Place unreacted aluminum wire and dry recovered copper powder into the designated SOLID METAL WASTE container.
+Bullet. Clean all glassware and return equipment to its designated station.
+
+This page titled 6.1: Determination of Empirical Formula - Experiment is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 56
+6.2: DETERMINATION OF EMPIRICAL FORMULA - PRE-LAB
+
+Name: blank — write your name. Date: blank — write the date.
+
+PRE-LAB QUESTIONS
+Pre-lab question 1. Define the following chemical terms:
+Pre-lab question 1a. Hydrate: (Answer space: blank lines follow in the print.)
+Pre-lab question 1b. Anhydrous compound: (Answer space: blank lines follow in the print.)
+Pre-lab question 1c. Empirical formula: (Answer space: blank lines follow in the print.)
+Pre-lab question 2. A student heated a sample of tungsten (W) metal weighing 4.23 grams in oxygen. The mass of the resulting tungsten oxide residue was 5.34 grams. Calculate the empirical formula of this tungsten oxide. Show all calculations clearly. (Answer space: blank lines follow in the print.)
+Pre-lab question 3. Determine the empirical formula of an organic compound containing 60.0 percent carbon, 5.0 percent hydrogen, and 35.0 percent oxygen by mass. Show your work. (Answer space: blank lines follow in the print.)
+
+Print page 57
+Pre-lab question 4. A compound contains 40.0 percent carbon, 6.7 percent hydrogen, and 53.3 percent oxygen by mass, with an experimental molar mass of 120.0 grams per mole. Determine its empirical formula and molecular formula. Show all work. (Answer space: blank lines follow in the print.)
+Pre-lab question 5. Why is it critical to avoid overheating the copper chloride hydrate during the thermal dehydration step? Describe the visual evidence that indicates sample overheating. (Answer space: blank lines follow in the print.)
+
+This page titled 6.2: Determination of Empirical Formula - Pre-lab is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+Print page 58
+6.3: DETERMINATION OF EMPIRICAL FORMULA - DATA AND REPORT
+
+Name: blank — write your name. Partner(s): blank — write your partner or partners' names. Date: blank — write the date.
+
+DATA AND OBSERVATIONS
+
+Part A: Mass of Water by Thermal Dehydration.
+Table 6.3.1: Dehydration Data. Table: 7 rows by 2 columns. The two column headers are: Measurement Description; Mass (g). The first row is the header row; the rows follow, in order. Every mass cell is a blank for the student to fill.
+Row 1. Measurement Description: 1. Mass of empty crucible and lid. Mass (g): blank.
+Row 2. Measurement Description: 2. Mass of crucible, lid, and copper chloride hydrate. Mass (g): blank.
+Row 3. Measurement Description: 3. Mass of copper chloride hydrate sample (2 minus 1). Mass (g): blank.
+Row 4. Measurement Description: 4. Mass of crucible, lid, and anhydrous copper chloride. Mass (g): blank.
+Row 5. Measurement Description: 5. Mass of anhydrous copper chloride (4 minus 1). Mass (g): blank.
+Row 6. Measurement Description: 6. Mass of water of hydration lost (3 minus 5). Mass (g): blank.
+Show calculation for Mass of Anhydrous Copper Chloride (4 minus 1): blank.
+Show calculation for Mass of Water Lost (3 minus 5): blank.
+
+Part B: Mass of Copper by Displacement Reaction.
+Table 6.3.2: Copper Displacement Data. Table: 4 rows by 2 columns. The two column headers are: Measurement Description; Mass (g). The first row is the header row; the rows follow, in order. Every mass cell is a blank for the student to fill.
+Row 1. Measurement Description: 7. Mass of dry filter paper. Mass (g): blank.
+Row 2. Measurement Description: 8. Mass of filter paper plus dry recovered copper metal. Mass (g): blank.
+Row 3. Measurement Description: 9. Mass of recovered copper metal (8 minus 7). Mass (g): blank.
+Show calculation for Mass of Recovered Copper Metal (8 minus 7): blank.
+
+Part C: Mass of Chlorine in the Original Sample. Table 6.3.3, for Part C, is printed on print page 59.
+
+Print page 59
+Table 6.3.3: Chlorine Mass Determination. Table: 2 rows by 2 columns. The two column headers are: Measurement Description; Mass (g). The first row is the header row; the row follows. The mass cell is a blank for the student to fill.
+Row 1. Measurement Description: 10. Mass of chlorine in sample (3 minus 6 minus 9). Mass (g): blank.
+Show calculation for Mass of Chlorine (3 minus 6 minus 9): blank.
+
+Part D: Empirical Formula Determination.
+Table 6.3.4: Mole Calculations and Ratio Analysis. Table: 4 rows by 3 columns. The three column headers are: Component; Calculated Moles; Calculation Setup / Work. The first row is the header row; the rows follow, in order. Every cell after the component is a blank for the student to fill.
+Row 1. Component: 11. Water (H 2 O). Calculated Moles: blank. Calculation Setup / Work: blank.
+Row 2. Component: 12. Copper (Cu). Calculated Moles: blank. Calculation Setup / Work: blank.
+Row 3. Component: 13. Chlorine (Cl). Calculated Moles: blank. Calculation Setup / Work: blank.
+Simplest Whole-Number Mole Ratio Calculation (Cu : Cl : H 2 O). Show your work: blank.
+Empirical Formula of Copper Chloride Hydrate: blank.
+IUPAC Chemical Name of Hydrate: blank.
+
+POST-LAB QUESTIONS
+Post-lab question 1. If a student overheated the hydrated salt, causing decomposition into black copper(II) oxide (Cu O), how would this operational error affect the calculated mass of water lost and the calculated mole ratio of H 2 O to Cu? Explain clearly. (Answer space: blank lines follow in the print.)
+Post-lab question 2. Explain the chemical role of aluminum wire in this experiment. Write balanced net ionic equations for the reduction of Cu 2 plus by Al zero and the reaction of unreacted Al zero with H Cl (aqueous). (Answer space: blank lines follow in the print.)
+
+Print page 60
+Post-lab question 3. If copper metal fine powder passed through the filter paper during vacuum filtration and was lost in the filtrate, how would this loss affect the calculated mass of chlorine and the resulting Cu : Cl mole ratio? (Answer space: blank lines follow in the print.)
+Post-lab question 4. A student obtained the following experimental data:
+Bullet. Mass of hydrated salt equals 5.00 grams.
+Bullet. Mass of anhydrous salt equals 3.98 grams.
+Bullet. Mass of recovered copper metal equals 1.25 grams.
+Calculate the empirical formula of this copper chloride hydrate. Show all steps clearly. (Answer space: blank lines follow in the print.)
+
+This page titled 6.3: Determination of Empirical Formula - Data and Report is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+SOURCE NOTES (defects in the printed book, carried as printed and flagged here and in place; none has been silently filled or fixed)
+D-1. Print page 57 prints, after its own section footer, the
+stray credit line "Bullet. 2.3: Determination of an
+Equilibrium Constant - Data and Report by Vince Hradil is
+licensed CC BY 4.0." — a credit for a different unit's section
+(the same stray credit line appears in Units 2 to 5). Carried at its page.
+D-2. Figure 6.1.1's photograph shows the crucible with its lid
+on; Part A step 3 instructs "DO NOT cover the crucible" during
+heating. The difference is the book's own; the narration flags
+it at the figure, and both are carried as printed.
+D-3. Part C's heading is printed at the foot of print page 58
+while its table (Table 6.3.3) is printed on print page 59.
+Carried as one part; the placement is announced at the
+heading.
+D-4. Typeset elements the print PDF's text layer drops, read from the printed pages and carried in words: Example
+6.1's nine displayed equations and their numbers (6.1) to
+(6.9); the Figure 6.1.1, Figure 6.1.2, Table 6.1.1, and Table
+6.3.1 to 6.3.4 numbers; and the charges and subscripts in the
+introduction (Cu 2 plus, Cu zero, Al 3 plus), the safety box
+(H 2), and the questions.
+
+DISCLOSURES
+This unit was converted in full from the printed book: opening page (including Example 6.1, the book's first boxed worked
+example, carried in full), 6.1 Experiment (both parts, all 18
+procedure steps in order), 6.2 Pre-lab (all 5 questions), and
+6.3 Data and Report (all four data tables in full, all 4 post-lab questions). Every safety-bearing sentence is carried at its procedural position (the four bullets of the print page
+54 SAFETY PRECAUTIONS box, the CRITICAL warning inside Part
+A step 4, and the two waste-disposal bullets of the print
+page 55 CHEMICAL DISPOSAL box). Both figures are photographs
+and are narrated at their sites:
+Figure 6.1.1's assembly (ring stand, iron ring, clay
+triangle, lidded crucible, burner) in assembly order, with
+the lid difference against step 3 flagged in place (D-2),
+and Figure 6.1.2 with all five of its printed labels (Filter,
+Vacuum Source, Trap, Overflow, Collection Flask) and its hose
+runs. Example 6.1's arithmetic was recomputed independently
+before conversion: all nine equations (6.1) to (6.9) and the
+conclusion (ratio 1:4; Ni S O 4 dot 4 H 2 O) recompute
+exactly, and the recomputation is not added to the spoken text. Every page's recording was checked against the text before this edition was released.

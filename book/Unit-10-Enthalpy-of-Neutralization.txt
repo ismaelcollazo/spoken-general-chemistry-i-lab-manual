@@ -1,0 +1,282 @@
+
+========================================================================
+UNIT 10
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 10
+Enthalpy of Neutralization
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Unit 10 (print pages 89 to 96) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. This unit keeps your place as you listen: at every part boundary and every step boundary the narration announces the
+part name and step number (for example, "Part A, step 1"), and
+every numbered procedure step is also provided as an individual
+audio segment in Audio/Steps, named by unit, part, and step, so
+a student can jump to and repeat a single step without replaying
+the whole page. The printed procedure opens with the Vernier
+Tech Box's two numbered setup steps, then numbers its steps
+separately inside each part (Part A, steps 1 to 7; Part B,
+steps 1 to 5; Part C, steps 1 to 2) — the edition keeps the
+printed numbering, with the setup steps announced as Setup
+steps and the part announced at every step. A step that refers
+back to an earlier step or part is narrated with its target
+announced in words at the reference point. The unit's one
+figure (Figure 10.1, calibration and use of a coffee-cup
+calorimeter) is narrated in full at its site, and is also
+provided as a standalone figure MP3 that opens with the
+figure's designation. Thermodynamic symbols are spoken in
+words: delta H neut for the enthalpy of neutralization, delta
+T for a temperature change, and subscripted labels spoken as
+their words (T cold, T warm, T final, T initial, T max; q
+warm, q cold, q solution, q calorimeter, q rxn; C
+calorimeter; n water). Blank spaces in the printed tables are
+spoken as blanks, with what the student records in each one;
+nothing a student is meant to measure is filled in. The
+pre-lab and post-lab questions are carried as questions — the
+book publishes no answer key for them, and none is given here.
+
+PAGE INDEX — UNIT 10 (print page to section)
+Print page 89 — Unit 10 opening page: purpose; introduction;
+Figure 10.1, calibration and use of a coffee-cup calorimeter;
+sections of this unit; opening page license footer.
+Print page 90 — 10.1 Experiment: safety precautions; equipment
+and chemicals needed (Table 10.1.1, Materials List, with its
+note); Vernier Tech Box setup steps 1 to 2; Part A, steps 1
+to 4.
+Print page 91 — Part A, steps 5 to 7; Part B, steps 1 to 5;
+Part C, steps 1 to 2; chemical disposal; 10.1 license footer.
+Print page 92 — 10.2 Pre-lab: name and date lines; pre-lab
+questions 1 to 4 (Table 10.2.1, Neutralization Thermochemical
+Data).
+Print page 93 — Pre-lab question 4's calculation space
+concluded; 10.2 license footer.
+Print page 94 — 10.3 Data and Report: name, partners, and date
+lines; data and observations; Part A (Table 10.3.1); Part B
+(Tables 10.3.2 and 10.3.3, begun).
+Print page 95 — Table 10.3.3 concluded; Part C (Tables 10.3.4
+and 10.3.5); post-lab questions 1 to 2.
+Print page 96 — Post-lab questions 3 to 4; 10.3 license footer.
+
+Print page 89
+UNIT 10: ENTHALPY OF NEUTRALIZATION
+
+PURPOSE
+Bullet. To use coffee-cup calorimetry to determine the enthalpy of neutralization of two acids, hydrochloric acid and acetic acid, with sodium hydroxide.
+
+INTRODUCTION
+The enthalpy of neutralization (delta H neut) is the heat released or absorbed when an aqueous acid and base react to form one mole of water. In this experiment, the enthalpy of neutralization for two distinct acid–base reactions will be measured using a coffee-cup calorimeter, a constant-pressure device designed to insulate aqueous chemical reactions from ambient thermal loss.
+The first system involves a strong acid (H Cl) and a strong base (Na O H), both of which ionize completely in aqueous solution. The second system involves a weak acid (C H 3 C O 2 H) and a strong base (Na O H). Because weak acids exist primarily as unionized molecules in solution, a portion of the neutralization energy is consumed in breaking the covalent O–H bond to release protons. By measuring precise temperature changes during these reactions, the net heat released (q rxn) can be calculated and normalized per mole of water produced.
+Additionally, the heat capacity of the calorimeter apparatus (C calorimeter) will be determined by mixing warm and cold water. Accounting for thermal energy absorbed by the polystyrene container and temperature probe ensures greater quantitative accuracy when evaluating the fundamental differences between strong and weak acid thermodynamics.
+
+Figure 10.1. Calibration and Use of a Coffee-cup Calorimeter. The figure is a two-panel diagram of a coffee-cup calorimeter — a polystyrene cup with a lid, a temperature probe passing through the lid into the liquid — drawn in cutaway.
+Left panel, titled "Part A: Calibration (Finding C calorimeter)." The cup holds cold water at the bottom, shown blue, with warmer water, shown red, layered above it; a red arrow curves from the warm layer down into the cold. Its labels read: Warm water (added). Heat lost to cold water. Cold water, as T final. T increases (delta T equals T max minus T initial). Gained by Calorimeter (q calorimeter). Below the panel: Heat lost by warm water equals Heat gained by cold water plus Heat gained by calorimeter; q warm equals q cold plus q calorimeter.
+Right panel, titled "Parts B & C: Reaction (Enthalpy of Neutralization)." The cup holds the reacting solution with a bright starburst at the probe's tip, labeled: Reaction System: H plus (aqueous) plus O H minus (aqueous) yields H 2 O (liquid). Its labels read: T increases (delta T equals T max minus T initial). Gained by Solution (q solution). Gained by Calorimeter (q calorimeter). Below the panel: Total Heat Released by Reaction equals Heat gained by solution plus Heat gained by calorimeter; q rxn equals q solution plus q calorimeter.
+End of Figure 10.1 narration.
+
+Sections of this unit.
+10.1: Enthalpy of Neutralization - Experiment.
+10.2: Enthalpy of Neutralization - Pre-lab.
+10.3: Enthalpy of Neutralization - Data and Report.
+
+This page titled 10: Enthalpy of Neutralization is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 90
+10.1: ENTHALPY OF NEUTRALIZATION - EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Sodium hydroxide (Na O H) and hydrochloric acid (H Cl) solutions are CORROSIVE and cause severe skin burns or eye damage. Handle with extreme care. Flush spills immediately with running water.
+Bullet. Glacial and concentrated acetic acid (C H 3 C O 2 H) are chemical irritants. Avoid skin contact and inhalation of vapors.
+Bullet. Perform all measurements in a well-ventilated laboratory area. Wear safety goggles and a lab coat at all times.
+
+EQUIPMENT AND CHEMICALS NEEDED
+
+Table 10.1.1: Materials List. Table: 5 rows by 2 columns. The two column headers are: Equipment & Hardware; Chemicals & Reagents. The first row is the header row; the rows follow, in order. One cell is empty in print and is spoken as a blank.
+Row 1. Equipment & Hardware: Coffee-cup calorimeter with lid or stopper (asterisk). Chemicals & Reagents: 1.0 M Sodium hydroxide (Na O H) solution.
+Row 2. Equipment & Hardware: Two stainless steel temperature probes or thermometers. Chemicals & Reagents: 1.0 M Hydrochloric acid (H Cl) solution.
+Row 3. Equipment & Hardware: 50-mL & 100-mL beakers. Chemicals & Reagents: 1.0 M Acetic acid (C H 3 C O 2 H) solution.
+Row 4. Equipment & Hardware: 10-mL graduated cylinders. Chemicals & Reagents: Deionized water.
+Row 5. Equipment & Hardware: Hot plate & LabQuest interface. Chemicals & Reagents: blank.
+Note (printed with the table): Volumes used in this protocol are calibrated for small-scale Styrofoam cup calorimeters. Single-hole #6 rubber stoppers serve as insulating lids.
+
+EXPERIMENTAL PROCEDURE
+
+VERNIER TECH BOX: TEMPERATURE GRAPHING
+Setup step 1. Connect & Setup.
+Bullet. Connect the primary Stainless Steel Temperature Probe to CH 1 on the LabQuest interface.
+Bullet. Connect the secondary Stainless Steel Temperature Probe to CH 2 on the LabQuest interface.
+Bullet. Tap the Meter tab to display live digital temperature readings.
+Setup step 2. Configure Data Collection Mode.
+Bullet. Tap the Mode configuration box.
+Bullet. Select Time Based collection mode.
+Bullet. Set Duration to 300 seconds (5.0 minutes) and Rate to 2.0 samples/second.
+Bullet. Select OK to save settings.
+
+Part A: Determine the Heat Capacity of the Calorimeter.
+Part A, step 1. Measure exactly 5.0 mL of room-temperature tap water into the clean calorimeter cup. Insert Temperature Probe 1 through the lid stopper into the water.
+Part A, step 2. Allow the reading to stabilize for 60 seconds and record the cold water temperature (T cold) on your report sheet.
+Part A, step 3. Measure 5.0 mL of tap water into a small beaker and heat on a hot plate until it is approximately 15 to 20 degrees Celsius above room temperature (do not boil). Remove from the heat source and let stand for 1 minute.
+Part A, step 4. Insert Temperature Probe 2 into the warm water, allow the reading to stabilize, and record the warm water temperature
+
+Print page 91
+(T warm).
+Part A, step 5. Start LabQuest data acquisition to record a 10-second baseline before mixing.
+Part A, step 6. Quickly remove the cover, pour the warm water completely into the calorimeter, and immediately re-cover the cup.
+Part A, step 7. Swirl the calorimeter gently in a continuous circular pattern while monitoring live temperature data. Record the maximum stabilized final temperature (T final).
+
+Part B: Enthalpy of Neutralization of Na O H and H Cl.
+Part B, step 1. Rinse and thoroughly dry the inner cup of the calorimeter.
+Part B, step 2. Transfer 5.0 mL of 1.0 M Na O H into the calorimeter. Measure 5.0 mL of 1.0 M H Cl into a clean, dry beaker and let stand for 3 minutes. Verify that both initial solution temperatures match within 0.5 degrees Celsius.
+Part B, step 3. Record the initial temperature (T initial) and start data acquisition for a baseline.
+Part B, step 4. Add the H Cl solution to the calorimeter and replace the cover immediately.
+Part B, step 5. Swirl gently and record the maximum peak temperature reached (T max).
+
+Part C: Enthalpy of Neutralization of Na O H and C H 3 C O 2 H.
+Part C, step 1. Rinse and dry the calorimeter completely.
+Part C, step 2. Repeat the identical procedure from Part B, substituting 5.0 mL of 1.0 M C H 3 C O 2 H (acetic acid) for the hydrochloric acid solution.
+
+CHEMICAL DISPOSAL
+Bullet. Neutralized reaction mixtures may be poured down the drain with copious flowing water.
+Bullet. Rinse all glassware and temperature probes thoroughly with deionized water before storing.
+
+This page titled 10.1: Enthalpy of Neutralization - Experiment is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 92
+10.2: ENTHALPY OF NEUTRALIZATION - PRE-LAB
+
+Name: blank line. Date: blank line.
+
+PRE-LAB QUESTIONS
+
+Pre-lab question 1. State the First Law of Thermodynamics and explain the physical significance of the equation q system plus q surroundings equals 0 as applied to coffee-cup calorimetry. (Answer space: blank lines follow in the print.)
+Pre-lab question 2. A student combines 25.0 mL of 1.0 M Na O H with 25.0 mL of 1.0 M H Cl in a calorimeter. Write the balanced molecular equation and identify the limiting reactant. (Answer space: blank lines follow in the print.)
+Pre-lab question 3. If the net heat released during the reaction in Question 2 is calculated as negative 1295 J, calculate the enthalpy of neutralization in kJ/mol of water formed. (Answer space: blank lines follow in the print.)
+Pre-lab question 4. Consider the theoretical enthalpy change for strong acid–base neutralization:
+Part a. Write the net ionic equation for the neutralization of Na O H (aqueous) and H Cl (aqueous). (Answer space: a blank line follows in the print.)
+Part b. Calculate the theoretical standard enthalpy of neutralization (delta H neut) in kJ/mol using Table 10.2.1 standard enthalpies of formation data.
+
+Table 10.2.1: Neutralization Thermochemical Data. Table: 1 data row by 4 columns. The four column headers are: Thermodynamic Quantity; H plus (aqueous); O H minus (aqueous); H 2 O (liquid). The first row is the header row.
+Data row. Thermodynamic Quantity: delta H f (kJ/mol) — the standard enthalpy of formation; the degree mark in the print denotes standard state. H plus (aqueous): 0.0. O H minus (aqueous): negative 230.0. H 2 O (liquid): negative 285.83.
+
+Show complete delta H neut calculation setup:
+
+Print page 93
+(Answer space: a blank line follows in the print.)
+
+This page titled 10.2: Enthalpy of Neutralization - Pre-lab is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+Print page 94
+10.3: ENTHALPY OF NEUTRALIZATION - DATA AND REPORT
+
+Name: blank line. Partner(s): blank line. Date: blank line.
+
+DATA AND OBSERVATIONS
+
+NOTE: All of these quantities are to be recorded as absolute values. Heats will always be positive. You do not have to keep track of the signs of the q values.
+
+Part A: Heat Capacity of the Calorimeter.
+
+Table 10.3.1: Part A Experimental Data and Calculations. Table: 9 rows by 3 columns. The three column headers are: Measurement / Calculation Parameter; Result / Value; Units. The first row is the header row; the rows follow, in order. Every result cell is blank for the student to fill.
+Row 1. Temperature of cold water / calorimeter before mixing (T cold). Result: blank. Units: degrees Celsius.
+Row 2. Temperature of warm water before mixing (T warm). Result: blank. Units: degrees Celsius.
+Row 3. Maximum final temperature of mixture (T final). Result: blank. Units: degrees Celsius.
+Row 4. Temperature change of warm water (delta T warm equals T warm minus T final). Result: blank. Units: degrees Celsius.
+Row 5. Temperature change of cold water / calorimeter (delta T cold equals T final minus T cold). Result: blank. Units: degrees Celsius.
+Row 6. Heat lost by warm water (q warm equals delta T warm times 5.0 g times 4.184 J/g degrees Celsius). Result: blank. Units: J.
+Row 7. Heat gained by cold water (q cold equals delta T cold times 5.0 g times 4.184 J/g degrees Celsius). Result: blank. Units: J.
+Row 8. Heat gained by calorimeter cup (q calorimeter equals q warm minus q cold). Result: blank. Units: J.
+Row 9. Heat capacity of calorimeter (C calorimeter equals q calorimeter divided by delta T cold). Result: blank. Units: J/degrees Celsius.
+
+Part B: Enthalpy of Neutralization of H Cl and Na O H.
+
+Table 10.3.2: Part B Experimental Thermal Data. Table: 6 rows by 3 columns. The three column headers are: Measurement / Thermal Parameter; Result / Value; Units. The first row is the header row; the rows follow, in order. Every result cell is blank for the student to fill.
+Row 1. Initial temperature of solutions before mixing (T initial). Result: blank. Units: degrees Celsius.
+Row 2. Maximum temperature reached during reaction (T max). Result: blank. Units: degrees Celsius.
+Row 3. Temperature change (delta T equals T max minus T initial). Result: blank. Units: degrees Celsius.
+Row 4. Heat gained by solution (q solution equals delta T times 10.0 g times 4.184 J/g degrees Celsius). Result: blank. Units: J.
+Row 5. Heat gained by calorimeter (q calorimeter equals delta T times C calorimeter). Result: blank. Units: J.
+Row 6. Total heat released (q rxn equals q solution plus q calorimeter). Result: blank. Units: J.
+
+Table 10.3.3: Part B Molar Enthalpy Calculations. Table: 5 rows by 3 columns. The three column headers are: Calculated Quantity; Calculation Setup; Result / Units. The first row is the header row; the rows follow, in order. The table is split across this page and the next: rows 1 to 4 are printed here, and row 5 is printed on print page 95. Every setup and result cell is blank for the student to fill.
+Row 1. Balanced equation for reaction. Calculation Setup and Result: one long blank line spans both columns in the print.
+Row 2. Moles of H Cl reacted. Calculation Setup: blank. Result: blank mol.
+Row 3. Moles of Na O H reacted. Calculation Setup: blank. Result: blank mol.
+Row 4. Moles of H 2 O produced (n water). Calculation Setup: blank. Result: blank mol.
+
+Print page 95
+Row 5. Enthalpy of neutralization (delta H neut). Calculation Setup: blank. Result: blank kJ/mol.
+
+Part C: Enthalpy of Neutralization of C H 3 C O 2 H and Na O H.
+
+Table 10.3.4: Part C Experimental Thermal Data. Table: 6 rows by 3 columns. The three column headers are: Measurement / Thermal Parameter; Result / Value; Units. The first row is the header row; the rows follow, in order. Every result cell is blank for the student to fill.
+Row 1. Initial temperature of solutions before mixing (T initial). Result: blank. Units: degrees Celsius.
+Row 2. Maximum temperature reached during reaction (T max). Result: blank. Units: degrees Celsius.
+Row 3. Temperature change (delta T equals T max minus T initial). Result: blank. Units: degrees Celsius.
+Row 4. Heat gained by solution (q solution equals delta T times 10.0 g times 4.184 J/g degrees Celsius). Result: blank. Units: J.
+Row 5. Heat gained by calorimeter (q calorimeter equals delta T times C calorimeter). Result: blank. Units: J.
+Row 6. Total heat released (q rxn equals q solution plus q calorimeter). Result: blank. Units: J.
+
+Table 10.3.5: Part C Molar Enthalpy Calculations. Table: 5 rows by 3 columns. The three column headers are: Calculated Quantity; Calculation Setup; Result / Units. The first row is the header row; the rows follow, in order. Every setup and result cell is blank for the student to fill.
+Row 1. Balanced equation for reaction. Calculation Setup and Result: one long blank line spans both columns in the print.
+Row 2. Moles of C H 3 C O 2 H reacted. Calculation Setup: blank. Result: blank mol.
+Row 3. Moles of Na O H reacted. Calculation Setup: blank. Result: blank mol.
+Row 4. Moles of H 2 O produced (n water). Calculation Setup: blank. Result: blank mol.
+Row 5. Enthalpy of neutralization (delta H neut). Calculation Setup: blank. Result: blank kJ/mol.
+
+POST-LAB QUESTIONS
+
+Post-lab question 1. An unknown metal sample weighing 9.25 g is heated to 97.8 degrees Celsius and placed into 50.0 g of water at 24.5 degrees Celsius inside a calorimeter. The mixture reaches a maximum temperature of 27.4 degrees Celsius. Calculate the specific heat capacity of the metal (c metal) in J/g degrees Celsius. (Answer space: blank lines follow in the print.)
+Post-lab question 2. A solution is prepared by dissolving 2.50 g of solid Na O H into 75.0 mL of water (both initially at 25.0 degrees Celsius). The temperature rises to 33.5 degrees Celsius. Is this dissolution process exothermic or endothermic? Calculate the molar enthalpy of solution (delta H solution) of Na O H in kJ/mol. (Answer space: blank lines follow in the print.)
+
+Print page 96
+Post-lab question 3. Compare your experimental enthalpy of neutralization for H Cl–Na O H (Part B) to the theoretical value calculated in Pre-Lab Question 4b. Discuss potential sources of error that account for any discrepancy. (Answer space: blank lines follow in the print.)
+Post-lab question 4. Compare the experimental enthalpy of neutralization obtained for the strong acid (Part B) to that of the weak acid (Part C). Explain thermodynamically why the magnitude of delta H neut for acetic acid differs from that of hydrochloric acid. (Answer space: blank lines follow in the print.)
+
+This page titled 10.3: Enthalpy of Neutralization - Data and Report is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+SOURCE NOTES (defects in the printed book, carried as printed and flagged here and in place; none has been silently filled or fixed)
+D-1. Print pages 93 and 96 print, after their own section
+footers, the stray credit line "Bullet. 2.3: Determination of
+an Equilibrium Constant - Data and Report by Vince Hradil is
+licensed CC BY 4.0." — a credit for a different unit's section
+(the same stray credit line appears in Units 2 to 8). Carried at its pages.
+D-2. An early contents list described a boxed worked example in
+this unit. There is none: the word "Example" appears nowhere
+in the unit's eight pages. The unit's printed quantitative content was checked for consistency instead (the formation
+data of Table 10.2.1, the data tables' printed formulas, and
+Figure 10.1's heat-balance equations all agree with each
+other and with the procedure).
+D-3. Figure 10.1's left panel labels the cold water "Cold
+water /as T final" — a stray slash in the figure's own text.
+The narration reads it as "Cold water, as T final"; the
+artifact is recorded here.
+D-4. Typeset elements the print PDF's text layer drops, read
+from the printed pages and the figure's own image
+and carried in words: Figure 10.1's panel titles, labels, and
+heat-balance equations; the Table 10.1.1, 10.2.1, and 10.3.1
+to 10.3.5 numbers; and the delta symbols, subscripts, and
+charges throughout.
+D-5. Table 10.3.3 is split across print pages 94 and 95 (rows
+1 to 4, then row 5 under a repeated header). Carried as one
+table; the split is announced in its narration.
+
+DISCLOSURES
+This unit was converted in full from the printed book: opening page (including Figure 10.1, narrated in full — both panels' titles, labels, and
+heat-balance equations), 10.1 Experiment (the Vernier Tech
+Box's two setup steps and all three parts — Part A steps 1
+to 7, Part B steps 1 to 5, Part C steps 1 to 2 — and Table
+10.1.1 with its printed note, in full),
+10.2 Pre-lab (all 4 questions with Table 10.2.1's formation
+data), and 10.3 Data and Report (Tables 10.3.1 to 10.3.5
+in full, all 4 post-lab questions).
+Every safety-bearing sentence is carried at its procedural position (the three bullets of the
+print page 90 SAFETY PRECAUTIONS box and the two bullets of
+the print page 91 CHEMICAL DISPOSAL box). The unit contains
+no worked example (see D-2). Every page's recording was checked against the text before this edition was released.

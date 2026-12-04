@@ -1,0 +1,553 @@
+
+========================================================================
+BACK MATTER
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, BACK MATTER
+Index, Glossary, and Detailed Licensing
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+the book's back matter (print pages 123 to 132) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. The back matter is reference material: the
+Index is narrated entry by entry in its printed order — each
+term followed by the sections the book's index sends the
+reader to — and the Detailed Licensing list is narrated line
+by line in its printed order (its three bullet levels are
+the book as a whole, its units and front/back matter groups,
+and their individual pages; the section numbers in each line
+carry that structure). The Glossary is carried exactly as
+printed: it is an unfilled template page, and that fact is
+stated at its page rather than papered over with invented
+definitions.
+
+PAGE INDEX — BACK MATTER (print page to section)
+Print pages 123 to 128 — Index, letters A to W.
+Print page 129 — Index concluded (the final entry); Index
+license footer.
+Print page 130 — Glossary (an unfilled template page, as
+printed).
+Print page 131 — Detailed Licensing: overview and the
+per-page list, first part.
+Print page 132 — Detailed Licensing concluded; back matter
+license footer.
+
+
+Print page 123
+INDEX.
+
+Letter A.
+absorption: 13.1: Vernier LabQuest 3 Instructions.
+absorption spectra: 3: Flame Tests and Atomic Spectra; 3.2: Flame Tests and Atomic Spectra - Pre-lab.
+accidents: 0: Lab Safety Orientation.
+acetic acid: 10: Enthalpy of Neutralization.
+acid: 10.1: Enthalpy of Neutralization - Experiment.
+ACS: 0.1: Lab Safety Videos.
+activity series: 13.4: Activity Series; 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab.
+alcohols: 11.3: Evaporation and Intermolecular Attractions - Data and Report.
+alum: 8.2: Synthesis of Alum from Aluminum Foil - Pre-lab; 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+American: 0.1: Lab Safety Videos.
+ammonium chloride: 1: Separation Of a Three-Component Mixture.
+analysis: 4.3: Food Dye Chromatography - Data and Report.
+analyte: 4: Food Dye Chromatography.
+anhydrous compound: 6: Determination of Empirical Formula.
+anhydrous_compound (printed with an underscore): 6.2: Determination of Empirical Formula - Pre-lab.
+argon: 3.3: Flame Tests and Atomic Spectra - Data and Report.
+assembly: 5.1: Molecular Geometry - Experiment.
+atomic spectra: 3: Flame Tests and Atomic Spectra.
+attire: 0: Lab Safety Orientation.
+Letter B.
+balanced equations: 7: Observing Two Major Classes of Chemical Reactions; 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab.
+barometric pressure: 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+base units: 13.3: Units and Conversions.
+benzoic acid: 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+Bohr model: 3: Flame Tests and Atomic Spectra.
+boiling point: 11: Evaporation and Intermolecular Attractions.
+boiling point elevation: 12: Molar Mass Determination Using Freezing Point Depression.
+bond angles: 5: Molecular Geometry.
+Bunsen burner: 3.1: Flame Tests and Atomic Spectra - Experiment; 6.1: Determination of Empirical Formula - Experiment.
+burns: 10.1: Enthalpy of Neutralization - Experiment.
+Letter C.
+C 2 H 2: 5.3: Molecular Geometry - Data and Report.
+C 2 H 4: 5.3: Molecular Geometry - Data and Report.
+C 2 H 6: 5.3: Molecular Geometry - Data and Report.
+calibration: 13.1: Vernier LabQuest 3 Instructions.
+calibration curve: 2: Density of an Unknown Mixture; 2.2: Density of an Unknown Mixture - Pre-lab.
+calorimeter: 10.3: Enthalpy of Neutralization - Data and Report.
+calorimetry: 10: Enthalpy of Neutralization; 10.2: Enthalpy of Neutralization - Pre-lab.
+carbon: 6.2: Determination of Empirical Formula - Pre-lab.
+carbon dioxide: 9.1: Experimental Determination of the Ideal Gas Constant - Experiment.
+cation identification: 3: Flame Tests and Atomic Spectra; 3.3: Flame Tests and Atomic Spectra - Data and Report.
+characteristics of light: 3.2: Flame Tests and Atomic Spectra - Pre-lab.
+characterization: 4.3: Food Dye Chromatography - Data and Report.
+Chemical: 0.1: Lab Safety Videos; 6.3: Determination of Empirical Formula - Data and Report.
+chemical affinities: 4.2: Food Dye Chromatography - Pre-lab.
+chemical compounds: 13.4: Activity Series.
+chemical concepts: 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab.
+chemical disposal: 1.1: Separation Of a Three-Component Mixture - Experiment; 2: Density of an Unknown Mixture; 6.1: Determination of Empirical Formula - Experiment; 8.1: Synthesis of Alum from Aluminum Foil - Experiment.
+chemical equation: 9: Experimental Determination of the Ideal Gas Constant.
+chemical exposure: 0.3: Lab Safety Quiz.
+chemical formula: 6: Determination of Empirical Formula.
+chemical handling: 1.1: Separation Of a Three-Component Mixture - Experiment; 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment; 3.1: Flame Tests and Atomic Spectra - Experiment; 9.1: Experimental Determination of the Ideal Gas Constant - Experiment.
+chemical potential: 12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab.
+chemical properties: 11: Evaporation and Intermolecular Attractions.
+chemical reactions: 10: Enthalpy of Neutralization; 10.2: Enthalpy of Neutralization - Pre-lab; 13.4: Activity Series; 7: Observing Two Major Classes of Chemical Reactions; 7.1: Observing Two Major Classes of Chemical Reactions - Experiment; 8.2: Synthesis of Alum from Aluminum Foil - Pre-lab; 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+chemical safety: 11.1: Evaporation and Intermolecular Attractions - Experiment; 7.1: Observing Two Major Classes of Chemical Reactions - Experiment.
+chemical spills: 0.3: Lab Safety Quiz.
+chemical waste disposal: 7.1: Observing Two Major Classes of Chemical Reactions - Experiment.
+chemical_terms: 6.2: Determination of Empirical Formula - Pre-lab.
+chemicals: 0.2: Lab Safety Contract; 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment; 2.1: Density of an Unknown Mixture - Experiment; 3.1: Flame Tests and Atomic Spectra - Experiment; 4.1: Food Dye Chromatography - Experiment.
+
+Print page 124
+chemistry: 0.2: Lab Safety Contract; 11.2: Evaporation and Intermolecular Attractions - Pre-lab; 13.1: Vernier LabQuest 3 Instructions; 8: Synthesis of Alum from Aluminum Foil.
+chemistry experiment: 8.2: Synthesis of Alum from Aluminum Foil - Pre-lab; 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+chromatogram: 4: Food Dye Chromatography.
+chromatography: 4.2: Food Dye Chromatography - Pre-lab; 4.3: Food Dye Chromatography - Data and Report.
+CO2 gas: 9: Experimental Determination of the Ideal Gas Constant.
+CO2 production: 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+college: 0.1: Lab Safety Videos.
+colligative properties: 12: Molar Mass Determination Using Freezing Point Depression; 12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab.
+composition: 2: Density of an Unknown Mixture.
+compound: 1.2: Separation Of a Three-Component Mixture - Pre-lab.
+cooling curve: 12: Molar Mass Determination Using Freezing Point Depression; 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment; 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+copper: 6.3: Determination of Empirical Formula - Data and Report.
+copper chloride hydrate: 6: Determination of Empirical Formula.
+copper nitrate: 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+corrosive: 10.1: Enthalpy of Neutralization - Experiment.
+corrosive materials: 8.1: Synthesis of Alum from Aluminum Foil - Experiment.
+covalent molecules: 5: Molecular Geometry.
+crystallization: 8: Synthesis of Alum from Aluminum Foil.
+Letter D.
+Dalton's law: 9: Experimental Determination of the Ideal Gas Constant.
+data: 1.3: Separation Of a Three-Component Mixture - Data and Report; 6.3: Determination of Empirical Formula - Data and Report.
+data analysis: 11.1: Evaporation and Intermolecular Attractions - Experiment; 2: Density of an Unknown Mixture.
+data collection: 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment.
+data observations: 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+decantation: 1: Separation Of a Three-Component Mixture; 1.2: Separation Of a Three-Component Mixture - Pre-lab; 1.3: Separation Of a Three-Component Mixture - Data and Report.
+dehydration: 6.3: Determination of Empirical Formula - Data and Report.
+density: 2: Density of an Unknown Mixture; 2.2: Density of an Unknown Mixture - Pre-lab.
+disassembly: 5.1: Molecular Geometry - Experiment.
+displacement reactions: 13.4: Activity Series.
+distance traveled: 4.3: Food Dye Chromatography - Data and Report.
+double displacement: 7: Observing Two Major Classes of Chemical Reactions; 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab; 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+dyes: 4.1: Food Dye Chromatography - Experiment; 4.2: Food Dye Chromatography - Pre-lab.
+Letter E.
+electromagnetic radiation: 3: Flame Tests and Atomic Spectra; 3.2: Flame Tests and Atomic Spectra - Pre-lab.
+electron domain geometry: 5.2: Molecular Geometry - Pre-lab.
+electron geometry: 5.3: Molecular Geometry - Data and Report.
+electron transfer: 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab.
+electrons: 5.1: Molecular Geometry - Experiment.
+elements: 13: Appendix.
+emergency procedures: 0.3: Lab Safety Quiz.
+emission spectra: 3: Flame Tests and Atomic Spectra; 3.1: Flame Tests and Atomic Spectra - Experiment; 3.2: Flame Tests and Atomic Spectra - Pre-lab; 3.3: Flame Tests and Atomic Spectra - Data and Report.
+empirical: 6.3: Determination of Empirical Formula - Data and Report.
+empirical formula: 6: Determination of Empirical Formula.
+empirical_formula: 6.2: Determination of Empirical Formula - Pre-lab.
+energy conservation: 10.2: Enthalpy of Neutralization - Pre-lab.
+enthalpy: 10: Enthalpy of Neutralization; 10.2: Enthalpy of Neutralization - Pre-lab; 10.3: Enthalpy of Neutralization - Data and Report.
+equipment: 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment; 2.1: Density of an Unknown Mixture - Experiment; 3.1: Flame Tests and Atomic Spectra - Experiment; 4.1: Food Dye Chromatography - Experiment.
+equipment list: 11.1: Evaporation and Intermolecular Attractions - Experiment; 9.1: Experimental Determination of the Ideal Gas Constant - Experiment.
+ethanol: 11.2: Evaporation and Intermolecular Attractions - Pre-lab; 2: Density of an Unknown Mixture; 2.1: Density of an Unknown Mixture - Experiment; 2.2: Density of an Unknown Mixture - Pre-lab; 4.1: Food Dye Chromatography - Experiment.
+evaporation: 1: Separation Of a Three-Component Mixture; 1.2: Separation Of a Three-Component Mixture - Pre-lab; 1.3: Separation Of a Three-Component Mixture - Data and Report; 11: Evaporation and Intermolecular Attractions; 11.3: Evaporation and Intermolecular Attractions - Data and Report.
+evaporation kinetics: 11.3: Evaporation and Intermolecular Attractions - Data and Report.
+exothermic reaction: 8.1: Synthesis of Alum from Aluminum Foil - Experiment.
+experiment: 2.1: Density of an Unknown Mixture - Experiment; 8: Synthesis of Alum from Aluminum Foil.
+experimental data: 11.3: Evaporation and Intermolecular Attractions - Data and Report.
+experimental error: 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+experimental measurements: 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+
+Print page 125
+experimental procedure: 1.1: Separation Of a Three-Component Mixture - Experiment; 1.3: Separation Of a Three-Component Mixture - Data and Report; 11.1: Evaporation and Intermolecular Attractions - Experiment; 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment; 2: Density of an Unknown Mixture; 3.1: Flame Tests and Atomic Spectra - Experiment; 4: Food Dye Chromatography; 4.3: Food Dye Chromatography - Data and Report; 5: Molecular Geometry; 6.1: Determination of Empirical Formula - Experiment; 7: Observing Two Major Classes of Chemical Reactions; 7.1: Observing Two Major Classes of Chemical Reactions - Experiment; 9: Experimental Determination of the Ideal Gas Constant; 9.1: Experimental Determination of the Ideal Gas Constant - Experiment.
+extrapolation: 2.2: Density of an Unknown Mixture - Pre-lab.
+eye protection: 11.1: Evaporation and Intermolecular Attractions - Experiment.
+Letter F.
+filtration: 1: Separation Of a Three-Component Mixture.
+first aid: 0.3: Lab Safety Quiz.
+first law: 10.2: Enthalpy of Neutralization - Pre-lab.
+flame tests: 3: Flame Tests and Atomic Spectra; 3.1: Flame Tests and Atomic Spectra - Experiment; 3.3: Flame Tests and Atomic Spectra - Data and Report.
+flammable: 2.1: Density of an Unknown Mixture - Experiment; 4.1: Food Dye Chromatography - Experiment.
+flammable gas: 8.1: Synthesis of Alum from Aluminum Foil - Experiment.
+flammable materials: 11.1: Evaporation and Intermolecular Attractions - Experiment.
+food: 4.1: Food Dye Chromatography - Experiment.
+food dye: 4.3: Food Dye Chromatography - Data and Report.
+food dyes: 4: Food Dye Chromatography.
+formula: 6.3: Determination of Empirical Formula - Data and Report.
+freezing: 1.2: Separation Of a Three-Component Mixture - Pre-lab.
+freezing point: 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment; 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+freezing point depression: 12: Molar Mass Determination Using Freezing Point Depression.
+fume hood: 1.1: Separation Of a Three-Component Mixture - Experiment; 8.1: Synthesis of Alum from Aluminum Foil - Experiment.
+functional groups: 11: Evaporation and Intermolecular Attractions.
+Letter G.
+gas displacement: 9.1: Experimental Determination of the Ideal Gas Constant - Experiment.
+gas evolution: 7.1: Observing Two Major Classes of Chemical Reactions - Experiment.
+gas laws: 9: Experimental Determination of the Ideal Gas Constant; 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+gas volume: 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+glassware: 1.1: Separation Of a Three-Component Mixture - Experiment.
+goggles: 0: Lab Safety Orientation; 2.1: Density of an Unknown Mixture - Experiment.
+green chemistry: 8.2: Synthesis of Alum from Aluminum Foil - Pre-lab.
+Letter H.
+H2SO4: 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+hazardous materials: 7.1: Observing Two Major Classes of Chemical Reactions - Experiment.
+hazardous waste: 0.3: Lab Safety Quiz.
+hazards: 8.2: Synthesis of Alum from Aluminum Foil - Pre-lab.
+heat capacity: 10: Enthalpy of Neutralization; 10.3: Enthalpy of Neutralization - Data and Report.
+heat gained: 10.3: Enthalpy of Neutralization - Data and Report.
+heat lost: 10.3: Enthalpy of Neutralization - Data and Report.
+heat transfer: 10.2: Enthalpy of Neutralization - Pre-lab.
+heating techniques: 6: Determination of Empirical Formula.
+helium: 3.3: Flame Tests and Atomic Spectra - Data and Report.
+hybridization: 5: Molecular Geometry; 5.3: Molecular Geometry - Data and Report.
+hydrate: 6.2: Determination of Empirical Formula - Pre-lab.
+hydrates: 6: Determination of Empirical Formula.
+hydrocarbons: 11.3: Evaporation and Intermolecular Attractions - Data and Report.
+hydrochloric: 10.1: Enthalpy of Neutralization - Experiment.
+hydrochloric acid: 10: Enthalpy of Neutralization; 6.1: Determination of Empirical Formula - Experiment; 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+hydrogen: 3.3: Flame Tests and Atomic Spectra - Data and Report; 6.2: Determination of Empirical Formula - Pre-lab.
+hydrogen bonding: 11: Evaporation and Intermolecular Attractions; 11.2: Evaporation and Intermolecular Attractions - Pre-lab.
+hydrogen displacement: 13.4: Activity Series.
+hydrogen gas: 6.1: Determination of Empirical Formula - Experiment.
+hydroxide: 10.1: Enthalpy of Neutralization - Experiment.
+Letter I.
+industrial: 8: Synthesis of Alum from Aluminum Foil.
+Instructions: 13: Appendix.
+intermolecular forces: 11: Evaporation and Intermolecular Attractions; 11.3: Evaporation and Intermolecular Attractions - Data and Report; 12: Molar Mass Determination Using Freezing Point Depression.
+International: 13: Appendix.
+international system of units: 13.3: Units and Conversions.
+interpolation: 2.2: Density of an Unknown Mixture - Pre-lab.
+ionic compounds: 6: Determination of Empirical Formula.
+ionic equations: 7: Observing Two Major Classes of Chemical Reactions.
+iron nitrate: 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+irritants: 10.1: Enthalpy of Neutralization - Experiment.
+
+Print page 126
+Letter J.
+joule: 13.3: Units and Conversions.
+Letter K.
+Kelvin: 13.3: Units and Conversions.
+K f: 12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab.
+kilogram: 13.3: Units and Conversions.
+kinetics: 13.1: Vernier LabQuest 3 Instructions.
+K O H: 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+Letter L.
+lab: 0.1: Lab Safety Videos.
+lab conduct: 0.3: Lab Safety Quiz.
+lab experiment: 6: Determination of Empirical Formula.
+lab procedures: 13.1: Vernier LabQuest 3 Instructions.
+lab safety: 0: Lab Safety Orientation; 0.3: Lab Safety Quiz.
+laboratory: 1.3: Separation Of a Three-Component Mixture - Data and Report; 2.1: Density of an Unknown Mixture - Experiment; 6.1: Determination of Empirical Formula - Experiment; 8: Synthesis of Alum from Aluminum Foil.
+laboratory equipment: 0.2: Lab Safety Contract; 8.1: Synthesis of Alum from Aluminum Foil - Experiment.
+laboratory experiment: 9: Experimental Determination of the Ideal Gas Constant.
+laboratory procedure: 4.2: Food Dye Chromatography - Pre-lab.
+laboratory procedures: 0.2: Lab Safety Contract.
+laboratory protocols: 11.1: Evaporation and Intermolecular Attractions - Experiment.
+laboratory rules: 0.2: Lab Safety Contract.
+laboratory safety: 0: Lab Safety Orientation; 1.1: Separation Of a Three-Component Mixture - Experiment; 11.1: Evaporation and Intermolecular Attractions - Experiment; 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment; 3.1: Flame Tests and Atomic Spectra - Experiment; 7.1: Observing Two Major Classes of Chemical Reactions - Experiment; 9.1: Experimental Determination of the Ideal Gas Constant - Experiment.
+LabQuest: 13: Appendix.
+lauric acid: 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+Lewis: 5.1: Molecular Geometry - Experiment.
+Lewis structure: 11.2: Evaporation and Intermolecular Attractions - Pre-lab; 5.2: Molecular Geometry - Pre-lab; 5.3: Molecular Geometry - Data and Report.
+Lewis structures: 5: Molecular Geometry.
+light: 3.2: Flame Tests and Atomic Spectra - Pre-lab.
+limiting reactant: 10.2: Enthalpy of Neutralization - Pre-lab; 8.2: Synthesis of Alum from Aluminum Foil - Pre-lab; 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+Letter M.
+managing data: 13.1: Vernier LabQuest 3 Instructions.
+mass: 6.3: Determination of Empirical Formula - Data and Report.
+mass difference: 6: Determination of Empirical Formula.
+mass measurements: 1.3: Separation Of a Three-Component Mixture - Data and Report; 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+mass percentage: 2.2: Density of an Unknown Mixture - Pre-lab.
+matter: 2: Density of an Unknown Mixture.
+measurements: 13.3: Units and Conversions.
+measuring temperature: 13.1: Vernier LabQuest 3 Instructions.
+medical conditions: 0: Lab Safety Orientation.
+melting: 1.2: Separation Of a Three-Component Mixture - Pre-lab.
+metal reactivity: 13.4: Activity Series; 7.1: Observing Two Major Classes of Chemical Reactions - Experiment.
+metals: 13.4: Activity Series.
+metathesis reactions: 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+meter: 13.3: Units and Conversions.
+miscible liquids: 2.2: Density of an Unknown Mixture - Pre-lab.
+mixture: 1: Separation Of a Three-Component Mixture; 1.2: Separation Of a Three-Component Mixture - Pre-lab; 2: Density of an Unknown Mixture.
+mobile phase: 4: Food Dye Chromatography; 4.2: Food Dye Chromatography - Pre-lab.
+models: 5.1: Molecular Geometry - Experiment.
+molality: 12: Molar Mass Determination Using Freezing Point Depression; 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+molar enthalpy: 10.3: Enthalpy of Neutralization - Data and Report.
+molar mass: 11.2: Evaporation and Intermolecular Attractions - Pre-lab; 11.3: Evaporation and Intermolecular Attractions - Data and Report; 12: Molar Mass Determination Using Freezing Point Depression; 12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab; 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+molar volume: 9: Experimental Determination of the Ideal Gas Constant; 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+molecular: 5.1: Molecular Geometry - Experiment.
+molecular equations: 7: Observing Two Major Classes of Chemical Reactions.
+molecular geometry: 5: Molecular Geometry; 5.2: Molecular Geometry - Pre-lab; 5.3: Molecular Geometry - Data and Report.
+molecular modeling: 5: Molecular Geometry.
+molecular polarity: 5: Molecular Geometry.
+molecular structure: 11.2: Evaporation and Intermolecular Attractions - Pre-lab; 11.3: Evaporation and Intermolecular Attractions - Data and Report.
+moles: 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+Letter N.
+neon: 3.3: Flame Tests and Atomic Spectra - Data and Report.
+neutral molecule: 5.2: Molecular Geometry - Pre-lab.
+neutralization: 10: Enthalpy of Neutralization; 10.2: Enthalpy of Neutralization - Pre-lab; 10.3: Enthalpy of Neutralization - Data and Report.
+nitrogen: 3.3: Flame Tests and Atomic Spectra - Data and Report.
+nonmetals: 13.4: Activity Series.
+nonvolatile solute: 12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab.
+
+Print page 127
+Letter O.
+observations: 6.3: Determination of Empirical Formula - Data and Report.
+octets: 5.2: Molecular Geometry - Pre-lab.
+optics: 3.2: Flame Tests and Atomic Spectra - Pre-lab.
+organic compounds: 11.2: Evaporation and Intermolecular Attractions - Pre-lab.
+organic_compound: 6.2: Determination of Empirical Formula - Pre-lab.
+orientation: 0.1: Lab Safety Videos.
+oxidation: 7: Observing Two Major Classes of Chemical Reactions; 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab.
+oxygen: 6.2: Determination of Empirical Formula - Pre-lab.
+Letter P.
+paper chromatogram: 4.2: Food Dye Chromatography - Pre-lab.
+paper chromatography: 4: Food Dye Chromatography.
+partial pressures: 9: Experimental Determination of the Ideal Gas Constant.
+Pascal: 13.3: Units and Conversions.
+percent error: 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+percent yield: 8.2: Synthesis of Alum from Aluminum Foil - Pre-lab; 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+Periodic: 13: Appendix.
+personal protective equipment: 0.2: Lab Safety Contract; 0.3: Lab Safety Quiz; 1.1: Separation Of a Three-Component Mixture - Experiment; 8.1: Synthesis of Alum from Aluminum Foil - Experiment.
+pH sensor: 13.1: Vernier LabQuest 3 Instructions.
+phase change: 1.2: Separation Of a Three-Component Mixture - Pre-lab.
+physical properties: 1.3: Separation Of a Three-Component Mixture - Data and Report; 11.2: Evaporation and Intermolecular Attractions - Pre-lab.
+physical quantities: 13.3: Units and Conversions.
+physics: 3.2: Flame Tests and Atomic Spectra - Pre-lab.
+polar: 5.3: Molecular Geometry - Data and Report.
+polyatomic anion: 5.2: Molecular Geometry - Pre-lab.
+polyatomic cation: 5.2: Molecular Geometry - Pre-lab.
+polyatomic ions: 5: Molecular Geometry.
+potassium chloride: 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+potassium hydroxide: 8.1: Synthesis of Alum from Aluminum Foil - Experiment.
+precautions: 10.1: Enthalpy of Neutralization - Experiment; 2.1: Density of an Unknown Mixture - Experiment; 4.1: Food Dye Chromatography - Experiment; 5.1: Molecular Geometry - Experiment; 6.1: Determination of Empirical Formula - Experiment.
+precipitate formation: 7.1: Observing Two Major Classes of Chemical Reactions - Experiment.
+precise measurement: 9.1: Experimental Determination of the Ideal Gas Constant - Experiment.
+prelab: 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab.
+procedure: 2.1: Density of an Unknown Mixture - Experiment.
+properties: 11.2: Evaporation and Intermolecular Attractions - Pre-lab.
+pure solvent: 12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab.
+pure substance: 1.2: Separation Of a Three-Component Mixture - Pre-lab.
+Letter Q.
+qualitative observations: 1.3: Separation Of a Three-Component Mixture - Data and Report.
+quantitative analysis: 2.2: Density of an Unknown Mixture - Pre-lab.
+questions: 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab.
+Letter R.
+RAMP: 0: Lab Safety Orientation.
+reaction: 8: Synthesis of Alum from Aluminum Foil.
+reactions: 6.3: Determination of Empirical Formula - Data and Report.
+reagents: 4.1: Food Dye Chromatography - Experiment.
+recycling: 8: Synthesis of Alum from Aluminum Foil.
+redox reaction: 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab.
+redox reactions: 13.4: Activity Series; 7: Observing Two Major Classes of Chemical Reactions.
+reduction: 7: Observing Two Major Classes of Chemical Reactions; 7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab.
+Rf: 4.3: Food Dye Chromatography - Data and Report.
+Rf value: 4.2: Food Dye Chromatography - Pre-lab.
+Rf values: 4: Food Dye Chromatography.
+Letter S.
+safety: 0.1: Lab Safety Videos; 10.1: Enthalpy of Neutralization - Experiment; 2.1: Density of an Unknown Mixture - Experiment; 4.1: Food Dye Chromatography - Experiment; 5.1: Molecular Geometry - Experiment; 6.1: Determination of Empirical Formula - Experiment; 8: Synthesis of Alum from Aluminum Foil.
+safety contract: 0.2: Lab Safety Contract.
+safety equipment: 0: Lab Safety Orientation; 0.3: Lab Safety Quiz.
+safety goggles: 0.2: Lab Safety Contract; 0.3: Lab Safety Quiz.
+safety measures: 0: Lab Safety Orientation; 0.2: Lab Safety Contract; 3: Flame Tests and Atomic Spectra.
+safety precautions: 1.1: Separation Of a Three-Component Mixture - Experiment; 11.1: Evaporation and Intermolecular Attractions - Experiment; 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment; 3.1: Flame Tests and Atomic Spectra - Experiment; 4: Food Dye Chromatography; 7.1: Observing Two Major Classes of Chemical Reactions - Experiment; 8.1: Synthesis of Alum from Aluminum Foil - Experiment; 9.1: Experimental Determination of the Ideal Gas Constant - Experiment.
+safety protocols: 0: Lab Safety Orientation.
+sand: 1: Separation Of a Three-Component Mixture.
+separation: 1.2: Separation Of a Three-Component Mixture - Pre-lab; 4.2: Food Dye Chromatography - Pre-lab.
+separation methods: 1.3: Separation Of a Three-Component Mixture - Data and Report.
+
+Print page 128
+separation techniques: 1: Separation Of a Three-Component Mixture; 1.1: Separation Of a Three-Component Mixture - Experiment; 4: Food Dye Chromatography.
+SI: 13: Appendix; 13.3: Units and Conversions.
+silver nitrate: 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+single bonds: 5.2: Molecular Geometry - Pre-lab.
+Society: 0.1: Lab Safety Videos.
+sodium: 10.1: Enthalpy of Neutralization - Experiment.
+sodium bicarbonate: 9: Experimental Determination of the Ideal Gas Constant; 9.1: Experimental Determination of the Ideal Gas Constant - Experiment; 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+sodium carbonate: 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+sodium chloride: 1: Separation Of a Three-Component Mixture.
+sodium hydroxide: 10: Enthalpy of Neutralization; 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+solubility: 1: Separation Of a Three-Component Mixture.
+solubility rules: 7: Observing Two Major Classes of Chemical Reactions.
+solute: 12: Molar Mass Determination Using Freezing Point Depression.
+solution: 12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab.
+solutions: 10.1: Enthalpy of Neutralization - Experiment.
+solvent: 12: Molar Mass Determination Using Freezing Point Depression.
+solvent front: 4.3: Food Dye Chromatography - Data and Report.
+specific heat capacity: 10.3: Enthalpy of Neutralization - Data and Report.
+spectral lines: 3.3: Flame Tests and Atomic Spectra - Data and Report.
+spectrometer: 13.1: Vernier LabQuest 3 Instructions.
+spectroscopes: 3: Flame Tests and Atomic Spectra.
+standard dyes: 4.3: Food Dye Chromatography - Data and Report.
+standard temperature and pressure: 9: Experimental Determination of the Ideal Gas Constant.
+stationary phase: 4: Food Dye Chromatography; 4.2: Food Dye Chromatography - Pre-lab.
+stoichiometry: 8: Synthesis of Alum from Aluminum Foil; 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+structural parameters: 11.2: Evaporation and Intermolecular Attractions - Pre-lab.
+structure: 5.1: Molecular Geometry - Experiment.
+sublimation: 1: Separation Of a Three-Component Mixture; 1.2: Separation Of a Three-Component Mixture - Pre-lab; 1.3: Separation Of a Three-Component Mixture - Data and Report.
+substances: 11.3: Evaporation and Intermolecular Attractions - Data and Report.
+sulfate: 7.3: Observing Two Major Classes of Chemical Reactions - Data and Report.
+sulfuric acid: 8.1: Synthesis of Alum from Aluminum Foil - Experiment.
+surface tension: 11: Evaporation and Intermolecular Attractions.
+synthesis: 8: Synthesis of Alum from Aluminum Foil; 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+synthetic: 4.1: Food Dye Chromatography - Experiment.
+System: 13: Appendix.
+Letter T.
+Table: 13: Appendix.
+techniques: 0.1: Lab Safety Videos.
+temperature change: 10.3: Enthalpy of Neutralization - Data and Report; 11: Evaporation and Intermolecular Attractions.
+temperature data: 11.3: Evaporation and Intermolecular Attractions - Data and Report.
+temperature measurements: 9.3: Experimental Determination of the Ideal Gas Constant - Data and Report.
+theoretical yield: 8.2: Synthesis of Alum from Aluminum Foil - Pre-lab; 8.3: Synthesis of Alum from Aluminum Foil - Data and Report.
+thermal burns: 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment.
+thermal decomposition: 9.1: Experimental Determination of the Ideal Gas Constant - Experiment.
+thermal energy: 10: Enthalpy of Neutralization.
+thermochemical data: 10.2: Enthalpy of Neutralization - Pre-lab.
+thermochemistry: 10.3: Enthalpy of Neutralization - Data and Report.
+thermodynamics: 10: Enthalpy of Neutralization; 10.2: Enthalpy of Neutralization - Pre-lab.
+Triton College: 0.2: Lab Safety Contract.
+tungsten: 6.2: Determination of Empirical Formula - Pre-lab.
+tungsten_oxide: 6.2: Determination of Empirical Formula - Pre-lab.
+Letter U.
+units: 13: Appendix.
+unknown density: 2.2: Density of an Unknown Mixture - Pre-lab.
+unknown samples: 3.3: Flame Tests and Atomic Spectra - Data and Report.
+Letter V.
+vacuum filtration: 6: Determination of Empirical Formula; 6.1: Determination of Empirical Formula - Experiment.
+valence: 5.1: Molecular Geometry - Experiment.
+valence electrons: 5.2: Molecular Geometry - Pre-lab; 5.3: Molecular Geometry - Data and Report.
+vapor pressure: 11: Evaporation and Intermolecular Attractions; 12: Molar Mass Determination Using Freezing Point Depression.
+Vernier: 13: Appendix.
+videos: 0.1: Lab Safety Videos.
+viscosity: 11: Evaporation and Intermolecular Attractions.
+visible light: 3: Flame Tests and Atomic Spectra.
+visible spectrum: 3.2: Flame Tests and Atomic Spectra - Pre-lab.
+VSEPR Theory: 5: Molecular Geometry; 5.2: Molecular Geometry - Pre-lab; 5.3: Molecular Geometry - Data and Report.
+Letter W.
+waste disposal: 1.1: Separation Of a Three-Component Mixture - Experiment; 11.1: Evaporation and Intermolecular Attractions - Experiment; 3.1: Flame Tests and Atomic Spectra - Experiment.
+water: 2: Density of an Unknown Mixture; 2.2: Density of an Unknown Mixture - Pre-lab; 6.3: Determination of Empirical Formula - Data and Report.
+
+Print page 129
+wavelength: 3.2: Flame Tests and Atomic Spectra - Pre-lab.
+
+This page titled Index is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 130
+GLOSSARY.
+
+The glossary is an unfilled template page in the printed book. Under its heading it prints a single letter heading and a single sample entry, and nothing else:
+Letter S.
+Sample Word 1 | Sample Definition 1.
+No real glossary entries appear anywhere on the page. None are supplied in this spoken edition, because the edition converts the book as printed and does not invent the definitions the book leaves blank. (See the register, D-1.).
+
+This page titled Glossary is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 131
+DETAILED LICENSING
+
+Overview.
+Title: General Chemistry I Lab Manual.
+Webpages: 68.
+All licenses found:
+Bullet. CC BY 4.0: 97.1% (66 pages).
+Bullet. Undeclared: 2.9% (2 pages).
+By Page.
+Bullet. General Chemistry I Lab Manual - CC BY 4.0.
+Front Matter - CC BY 4.0.
+TitlePage - CC BY 4.0.
+InfoPage - CC BY 4.0.
+Table of Contents - Undeclared.
+Licensing - CC BY 4.0.
+0: Lab Safety Orientation - CC BY 4.0.
+0.1: Lab Safety Videos - CC BY 4.0.
+0.2: Lab Safety Contract - CC BY 4.0.
+0.3: Lab Safety Quiz - CC BY 4.0.
+0.4: Additional Resources - CC BY 4.0.
+1: Separation Of a Three-Component Mixture - CC BY 4.0.
+1.1: Separation Of a Three-Component Mixture - Experiment - CC BY 4.0.
+1.2: Separation Of a Three-Component Mixture - Pre-lab - CC BY 4.0.
+1.3: Separation Of a Three-Component Mixture - Data and Report - CC BY 4.0.
+2: Density of an Unknown Mixture - CC BY 4.0.
+2.1: Density of an Unknown Mixture - Experiment - CC BY 4.0.
+2.2: Density of an Unknown Mixture - Pre-lab - CC BY 4.0.
+2.3: Density of an Unknown Mixture - Data and Report - CC BY 4.0.
+3: Flame Tests and Atomic Spectra - CC BY 4.0.
+3.1: Flame Tests and Atomic Spectra - Experiment - CC BY 4.0.
+3.2: Flame Tests and Atomic Spectra - Pre-lab - CC BY 4.0.
+3.3: Flame Tests and Atomic Spectra - Data and Report - CC BY 4.0.
+4: Food Dye Chromatography - CC BY 4.0.
+4.1: Food Dye Chromatography - Experiment - CC BY 4.0.
+4.2: Food Dye Chromatography - Pre-lab - CC BY 4.0.
+4.3: Food Dye Chromatography - Data and Report - CC BY 4.0.
+5: Molecular Geometry - CC BY 4.0.
+5.1: Molecular Geometry - Experiment - CC BY 4.0.
+5.2: Molecular Geometry - Pre-lab - CC BY 4.0.
+5.3: Molecular Geometry - Data and Report - CC BY 4.0.
+6: Determination of Empirical Formula - CC BY 4.0.
+6.1: Determination of Empirical Formula - Experiment - CC BY 4.0.
+6.2: Determination of Empirical Formula - Pre-lab - CC BY 4.0.
+6.3: Determination of Empirical Formula - Data and Report - CC BY 4.0.
+7: Observing Two Major Classes of Chemical Reactions - CC BY 4.0.
+7.1: Observing Two Major Classes of Chemical Reactions - Experiment - CC BY 4.0.
+7.2: Observing Two Major Classes of Chemical Reactions - Pre-lab - CC BY 4.0.
+7.3: Observing Two Major Classes of Chemical Reactions - Data and Report - CC BY 4.0.
+8: Synthesis of Alum from Aluminum Foil - CC BY 4.0.
+8.1: Synthesis of Alum from Aluminum Foil - Experiment - CC BY 4.0.
+8.2: Synthesis of Alum from Aluminum Foil - Pre-lab - CC BY 4.0.
+8.3: Synthesis of Alum from Aluminum Foil - Data and Report - CC BY 4.0.
+9: Experimental Determination of the Ideal Gas Constant - CC BY 4.0.
+9.1: Experimental Determination of the Ideal Gas Constant - Experiment - CC BY 4.0.
+9.2: Experimental Determination of the Ideal Gas Constant - Pre-lab - CC BY 4.0.
+9.3: Experimental Determination of the Ideal Gas Constant - Data and Report - CC BY 4.0.
+10: Enthalpy of Neutralization - CC BY 4.0.
+10.1: Enthalpy of Neutralization - Experiment - CC BY 4.0.
+10.2: Enthalpy of Neutralization - Pre-lab - CC.
+
+Print page 132
+BY 4.0.
+10.3: Enthalpy of Neutralization - Data and Report - CC BY 4.0.
+11: Evaporation and Intermolecular Attractions - CC BY 4.0.
+11.1: Evaporation and Intermolecular Attractions - Experiment - CC BY 4.0.
+11.2: Evaporation and Intermolecular Attractions - Pre-lab - CC BY 4.0.
+11.3: Evaporation and Intermolecular Attractions - Data and Report - CC BY 4.0.
+12: Molar Mass Determination Using Freezing Point Depression - CC BY 4.0.
+12.1: Molar Mass Determination Using Freezing Point Depression - Experiment - CC BY 4.0.
+12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab - CC BY 4.0.
+12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report - CC BY 4.0.
+13: Appendix - CC BY 4.0.
+13.1: Vernier LabQuest 3 Instructions - Undeclared.
+13.2: Periodic Table of the Elements - CC BY 4.0.
+13.3: Units and Conversions - CC BY 4.0.
+13.4: Activity Series - CC BY 4.0.
+Back Matter - CC BY 4.0.
+Index - CC BY 4.0.
+Glossary - CC BY 4.0.
+Detailed Licensing - CC BY 4.0.
+
+This page titled General Chemistry I Lab Manual is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+SOURCE NOTES (defects in the printed book, carried as printed and flagged here; none has been silently filled or fixed)
+D-1. The Glossary (print page 130) is an unfilled template
+page: it prints only its heading, the letter heading "S",
+and the placeholder entry "Sample Word 1 | Sample
+Definition 1". The book's glossary was never written. The
+page is carried exactly as printed, with the fact stated at
+the page; no definitions are invented to fill it.
+D-2. The Detailed Licensing list (print pages 131 to 132)
+marks two pages "Undeclared": the Table of Contents and
+section 13.1. Carried as printed; the rest of the book is
+CC BY 4.0, and the edition's own licensing statements in
+each part say so from the parts' own footers.
+
+DISCLOSURES
+This back matter was converted in full from the printed book:
+the Index (all 355 entries with every one of their section
+references, in the printed alphabetical order — the
+conversion was checked entry by entry against the printed
+columns, and every reference was verified to be one of the
+book's own section titles), the Glossary (an unfilled
+template page, disclosed at its page, D-1), and the Detailed
+Licensing (the overview and the complete per-page list,
+including its two "Undeclared" marks, D-2). Every page's recording was checked against the text before this edition was released.

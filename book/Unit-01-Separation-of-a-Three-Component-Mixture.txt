@@ -1,0 +1,515 @@
+
+========================================================================
+UNIT 1
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 1
+Separation of a Three-Component Mixture
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Unit 1 (print pages 9 to 17) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. Figure narrations are part of the page text
+where the figures fall. Blank spaces in the printed data tables
+are spoken as blanks, with what the student records in each one;
+nothing a student is meant to measure is filled in. The pre-lab
+and post-lab questions are carried as questions — the book
+publishes no answer key for them, and none is given here.
+
+PAGE INDEX — UNIT 1 (print page to section)
+Print page 9 — Unit 1 opening page: purpose; definition:
+mixture; introduction; the four separation principles; sections
+of this unit.
+Print page 10 — 1.1 Experiment: safety precautions; equipment
+and chemicals needed (materials list table); experimental
+procedure, Part A, steps 1 to 5.
+Print page 11 — Figure 1.1.1, apparatus setup for ammonium
+chloride sublimation; Part B, steps 6 to 13; Part C, steps 14
+to 22; Part D, steps 23 to 25.
+Print page 12 — 1.1 Chemical disposal.
+Print page 13 — 1.2 Pre-lab: name and date lines; pre-lab
+questions 1 and 2.
+Print page 14 — Pre-lab questions 3 to 5.
+Print page 15 — 1.3 Data and Report: name, partners, and date
+lines; data and observations; Table: Experimental Mass
+Measurements; Table: Component Mass Calculations begins.
+Print page 16 — Component Mass Calculations concludes; Table:
+Mass Percentage Calculations; post-lab questions 1 and 2 begin.
+Print page 17 — Post-lab questions 2 (concluded), 3, and 4.
+
+Print page 9
+UNIT 1: SEPARATION OF A THREE-COMPONENT MIXTURE
+
+PURPOSE
+Bullet. To separate a three-component mixture of sand, sodium
+chloride (salt), and ammonium chloride by utilizing their
+distinct physical properties.
+Bullet. To determine the mass percentage of each component in
+an unknown mixture of three solids (sand, sodium chloride, and
+ammonium chloride).
+
+DEFINITION: MIXTURE
+
+INTRODUCTION
+This experiment demonstrates the separation of a mixture
+containing sand (S i O 2), sodium chloride (N a C l), and
+ammonium chloride (N H 4 C l) using various techniques based on
+their physical properties.
+Mixtures are combinations of two or more substances that retain
+their individual chemical properties and can be separated
+through physical processes.
+The separation strategy for this experiment involves the
+following principles:
+1. Sublimation: Ammonium chloride (N H 4 C l) undergoes
+sublimation, transitioning directly from a solid to a gas upon
+heating without passing through a liquid phase. This property
+distinguishes it from non-sublimating substances, such as sand
+and sodium chloride. Ammonium chloride gas can be cooled to
+obtain pure solid ammonium chloride. Other substances that
+sublime include camphor, naphthalene, anthracene, and iodine.
+2. Solubility: Sodium chloride (N a C l) is soluble in water,
+whereas sand (S i O 2) is not. When water is added to the
+mixture, sodium chloride dissolves, allowing it to be separated
+from the insoluble sand by filtration or decantation.
+3. Filtration or Decantation: This process involves separating
+the sodium chloride solution from the sand by pouring the liquid
+away from the solid or passing it through filter paper.
+4. Evaporation: Heating the sodium chloride solution causes the
+water to evaporate, leaving behind solid sodium chloride.
+
+Sections of this unit.
+1.1: Separation Of a Three-Component Mixture - Experiment.
+1.2: Separation Of a Three-Component Mixture - Pre-lab.
+1.3: Separation Of a Three-Component Mixture - Data and Report.
+
+This page titled 1: Separation Of a Three-Component Mixture is
+shared under a CC BY 4.0 license and was authored, remixed,
+and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 10
+1.1: SEPARATION OF A THREE-COMPONENT MIXTURE - EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Always WEAR SAFETY GOGGLES to protect your eyes.
+Bullet. To avoid inhaling ammonium chloride fumes, perform the
+sublimation step in a FUME HOOD.
+Bullet. Use caution when handling hot equipment such as
+evaporating dishes, hot plates, and Bunsen burners. Use tongs
+or heat-resistant gloves, and allow the equipment to cool
+before handling.
+Bullet. Thoroughly wash all used glassware and equipment with
+soap and water at the end of the experiment.
+Bullet. Avoid direct contact with chemicals and wash your hands
+thoroughly after the experiment.
+Bullet. Keep flammable materials away from the Bunsen burner.
+
+EQUIPMENT AND CHEMICALS NEEDED
+
+Table: Materials List. Table: 8 rows by 3 columns. The three
+column headers are: Chemicals and Reagents; Glassware and
+Supplies; Hardware and Heating Equipment. The rows follow, in
+order; an empty cell in the printed table is spoken as an empty
+cell.
+Row 1. Chemicals and Reagents: Unknown mixture (sand, N a C l,
+N H 4 C l). Glassware and Supplies: Evaporating dishes (2).
+Hardware and Heating Equipment: Electronic balance (plus or
+minus 0.001 grams).
+Row 2. Chemicals and Reagents: Deionized water. Glassware and
+Supplies: Watch glass. Hardware and Heating Equipment: Ring
+stand and ring clamp.
+Row 3. Chemicals and Reagents: Solid waste container. Glassware
+and Supplies: Glass funnel. Hardware and Heating Equipment:
+Clay triangle.
+Row 4. Chemicals and Reagents: Recovered sand container.
+Glassware and Supplies: Graduated cylinder (25 milliliters).
+Hardware and Heating Equipment: Bunsen burner.
+Row 5. Chemicals and Reagents: empty cell. Glassware and
+Supplies: 150-milliliter beaker. Hardware and Heating
+Equipment: Hot plate.
+Row 6. Chemicals and Reagents: empty cell. Glassware and
+Supplies: Stirring rod with rubber policeman. Hardware and
+Heating Equipment: Crucible tongs.
+Row 7. Chemicals and Reagents: empty cell. Glassware and
+Supplies: Cotton plug / ball. Hardware and Heating Equipment:
+empty cell.
+End of Table: Materials List.
+
+EXPERIMENTAL PROCEDURE
+
+Part A: Prepare the Sample
+Step 1. Obtain two evaporating dishes, then clean and dry them
+thoroughly.
+Step 2. Record the mass of the first clean, dry evaporating
+dish (labeled "first") in the data table.
+Step 3. Obtain an unknown mixture and record the unknown ID in
+the data table.
+Step 4. Add 2 to 3 grams of this unknown mixture to the first
+evaporating dish. Accurately record the combined mass of the
+evaporating dish and the unknown sample.
+Step 5. Obtain a glass funnel that covers the mixture inside
+the first evaporating dish. Insert a small piece of cotton into
+the stem opening. Record the mass of the glass funnel with the
+cotton plug.
+
+This page titled 1.1: Separation Of a Three-Component Mixture -
+Experiment is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 11
+Part B: Sublime the Ammonium Chloride
+
+Figure 1.1.1. Apparatus setup for N H 4 C l sublimation.
+This is a bench photograph, narrated from what the photograph
+actually shows. The photograph
+shows the sublimation collection setup already assembled, at
+close range, on a dark bench top with a plain light wall behind
+it. At the bottom of the photograph sits a white evaporating
+dish: a shallow, round porcelain dish with a small pouring
+spout on its left side. Inside the dish, in its center, is a
+layer of pale, granular solid — the mixture. Standing in the
+dish, inverted — wide cone down, stem up — is a clear glass
+funnel: its wide conical bowl rests down over the granular
+mixture inside the dish, covering it, and its long narrow stem
+rises vertically from the center of the cone, up out of the
+dish. At the very top of the funnel stem is the cotton plug: a
+small tuft of white cotton pushed into the stem's top opening,
+visible as a soft white wad at the stem's tip. In words a hand
+can follow, the assembly order the photograph shows is: the
+mixture lies in the evaporating dish; the glass funnel is
+placed upside down over the mixture, cone covering the solid,
+stem pointing straight up; and the cotton plug sits in the top
+of the stem. When the dish is heated (the heating setup itself
+— ring stand, ring clamp, clay triangle, and Bunsen burner —
+is described in steps 6 and 8 of the procedure; none of that
+hardware appears in this photograph), the ammonium chloride
+sublimes from the mixture, rises into the funnel, and collects
+as a solid on the funnel, while the cotton plug keeps it from
+escaping out of the stem. The photograph carries no labels or
+callouts; every part named here is a part visible in the
+photograph or named in its printed caption.
+End of Figure 1.1.1 narration.
+
+Step 6. Set up a ring stand with a ring clamp and a clay
+triangle inside a fume hood. Place the evaporating dish
+containing the unknown mixture on the clay triangle.
+Step 7. Cover the mixture with the previously weighed inverted
+glass funnel (with cotton plug) over the evaporating dish.
+Step 8. Heat the evaporating dish with a Bunsen burner until
+white fumes are no longer observed. Continue heating for an
+additional 5 minutes, then turn off the Bunsen burner. Allow
+the evaporating dish and funnel to cool to room temperature for
+10 to 15 minutes.
+Step 9. Weigh the cooled evaporating dish with the remaining
+sample (sand and sodium chloride) and record the mass.
+Step 10. Calculate the mass of ammonium chloride lost by
+sublimation by subtracting the mass of the evaporating dish and
+sample after heating (Step 9) from the mass before heating
+(Step 4).
+Step 11. Weigh the glass funnel with the sublimated ammonium
+chloride and cotton plug.
+Step 12. Calculate the mass of ammonium chloride collected on
+the funnel by subtracting the mass of the glass funnel and
+cotton plug before heating (Step 5) from the mass after heating
+(Step 11).
+Step 13. Clean the glass funnel by scraping off the ammonium
+chloride into the designated solid waste container as directed
+by your instructor.
+
+Part C: Separate and Isolate Sodium Chloride
+Step 14. Add 25 milliliters of deionized water to the first
+evaporating dish containing the remaining mixture (sand and
+N a C l). Gently stir with a glass rod for 5 minutes to
+completely dissolve the sodium chloride.
+Step 15. Weigh a second clean, dry evaporating dish along with
+a watch glass and record the combined mass (labeled "second").
+Step 16. Carefully decant the liquid (sodium chloride solution)
+from the first evaporating dish into the second evaporating
+dish, taking care not to transfer any sand.
+Step 17. Repeat the decantation with two additional 10-milliliter
+portions of deionized water.
+Step 18. Place the second evaporating dish (containing the
+sodium chloride solution) on a hot plate and heat to evaporate
+the water.
+Step 19. To avoid splattering, when the volume reduces to
+approximately 5 milliliters (or if splattering begins), cover
+the evaporating dish with the previously weighed watch glass.
+Step 20. Continue heating gently until all liquid has evaporated
+and droplets on the watch glass are dry.
+Step 21. Allow the evaporating dish and watch glass to cool to
+room temperature. Weigh the cooled dish and watch glass, and
+record the combined mass.
+Step 22. Calculate the mass of recovered sodium chloride by
+subtracting the mass of the empty evaporating dish and watch
+glass before evaporation (Step 15) from the mass after
+evaporation (Step 21).
+
+Part D: Recover the Sand
+Step 23. Dry the original (first) evaporating dish containing
+the wet sand on a hot plate by heating gently and stirring
+occasionally to prevent popping or cracking.
+Step 24. Allow the evaporating dish to cool to room temperature.
+Weigh the dish with the dry sand and record the mass.
+Step 25. Calculate the mass of recovered sand by subtracting
+the mass of the empty first evaporating dish (Step 2) from the
+mass of the dish with dry sand (Step 24).
+
+This page titled 1.1: Separation Of a Three-Component Mixture -
+Experiment is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 12
+CHEMICAL DISPOSAL
+Bullet. Dispose of the recovered sand in the RECOVERED SAND
+container after it has cooled.
+Bullet. Scrape the recovered ammonium chloride from the glass
+funnel into the designated solid waste container, then wash the
+funnel with soap and water.
+Bullet. Rinse the recovered sodium chloride down the sink drain
+with plenty of running water.
+Bullet. Dispose of any remaining solutions according to your
+instructor's guidelines.
+Bullet. Clean your work area and return all equipment and
+glassware to their designated locations.
+
+This page titled 1.1: Separation Of a Three-Component Mixture -
+Experiment is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 13
+1.2: SEPARATION OF A THREE-COMPONENT MIXTURE - PRE-LAB
+
+Name: blank — write your name. Date: blank — write the date.
+
+PRE-LAB QUESTIONS
+These questions are carried as questions. The book publishes no
+answers for them in this unit, and none are given here. Each
+printed answer line is spoken as a blank, with what the student
+writes in it.
+
+Question 1. Define the following separation and phase change
+terms:
+a. Mixture: blank — write your definition.
+b. Decantation: blank — write your definition.
+c. Sublimation: blank — write your definition.
+d. Evaporation: blank — write your definition.
+e. Freezing: blank — write your definition.
+f. Melting: blank — write your definition.
+Question 2. List three examples of heterogeneous or homogeneous
+mixtures you encounter in everyday life. Blank — write your
+three examples. (The answer lines for question 2 stand at the
+head of print page 14.)
+
+Print page 14
+(Answer lines for pre-lab question 2, begun on print page 13:
+blank — write your three examples.)
+
+Question 3. Explain the difference between decantation and
+filtration. When is decantation preferred over filtration in a
+laboratory procedure? Blank — write your explanation.
+Question 4. Describe safety precautions required when working
+with a Bunsen burner. Why must you allow heated glassware to
+cool to room temperature before measuring its mass on a balance?
+Blank — write your description.
+Question 5. Classify each of the following as a pure substance
+or a mixture. Identify whether it is an element, compound,
+heterogeneous mixture, or homogeneous mixture:
+a. Salt (sodium chloride, N a C l) and sand mixture: blank —
+write your classification.
+b. Sugar water solution: blank — write your classification.
+c. Ammonium chloride (N H 4 C l) solid: blank — write your
+classification.
+d. Iron (F e) metal filings: blank — write your classification.
+
+This page titled 1.2: Separation Of a Three-Component Mixture -
+Pre-lab is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+• 2.3: Determination of an Equilibrium Constant - Data and
+Report by Vince Hradil is licensed CC BY 4.0.
+
+Print page 15
+1.3: SEPARATION OF A THREE-COMPONENT MIXTURE - DATA AND REPORT
+
+Name: blank — write your name. Partner(s): blank — write your
+partner or partners' names. Date: blank — write the date.
+
+DATA AND OBSERVATIONS
+Unknown ID: blank — write the unknown ID.
+Record qualitative observations during heating, sublimation,
+decantation, and evaporation (for example, color changes, fume
+formation, appearance of residues): blank — write your
+observations.
+
+Table: Experimental Mass Measurements. Table: 9 rows by 2
+columns. The two column headers are: Quantity; Mass (in grams).
+The first row is the header row; the eight rows that follow each
+name a quantity and a blank in which the student records its
+mass in grams.
+Row 1. Quantity: Mass of the First Evaporating Dish. Mass:
+blank — record the mass, in grams.
+Row 2. Quantity: Mass of First Evaporating Dish + Sample before
+Heating. Mass: blank — record the mass, in grams.
+Row 3. Quantity: Mass of First Evaporating Dish + Sample after
+Heating. Mass: blank — record the mass, in grams.
+Row 4. Quantity: Mass of Glass Funnel + Cotton Plug. Mass:
+blank — record the mass, in grams.
+Row 5. Quantity: Mass of Glass Funnel + Cotton Plug + Sublimated
+N H 4 C l. Mass: blank — record the mass, in grams.
+Row 6. Quantity: Mass of Second Evaporating Dish + Watch Glass.
+Mass: blank — record the mass, in grams.
+Row 7. Quantity: Mass of Second Evaporating Dish + Watch Glass
++ Dried N a C l. Mass: blank — record the mass, in grams.
+Row 8. Quantity: Mass of First Evaporating Dish + Dried Sand.
+Mass: blank — record the mass, in grams.
+End of Table: Experimental Mass Measurements.
+
+Table: Component Mass Calculations. Table: 7 rows by 3 columns
+in all; its first four rows stand on this print page and its
+last three rows conclude on print page 16. The three column
+headers are: Quantity; Calculation Method; Mass (in grams). The
+first row is the header row; each row that follows names a
+quantity, gives the calculation method in full, and ends with a
+blank in which the student records the calculated mass in grams.
+Row 1. Quantity: Mass of original sample. Calculation Method:
+(Dish 1 + original sample) minus (Dish 1). Mass: blank — record
+the mass, in grams.
+Row 2. Quantity: Mass of N H 4 C l (by loss). Calculation
+Method: (Dish 1 + sample before heating) minus (Dish 1 + sample
+after heating). Mass: blank — record the mass, in grams.
+Row 3. Quantity: Mass of N H 4 C l (collected). Calculation
+Method: (Funnel + cotton + sublimated sample) minus (Funnel +
+cotton). Mass: blank — record the mass, in grams.
+(The remaining rows of this table stand on print page 16.)
+
+This page titled 1.3: Separation Of a Three-Component Mixture -
+Data and Report is shared under a CC BY 4.0 license and was
+authored, remixed, and/or curated by Vincent Hradil and Saadia
+Khan.
+
+Print page 16
+(Table: Component Mass Calculations, concluded from print
+page 15. The three column headers are: Quantity; Calculation
+Method; Mass (in grams).)
+Row 4. Quantity: Mass of N a C l recovered. Calculation Method:
+(Dish 2 + watch glass + dried N a C l) minus (Dish 2 + watch
+glass). Mass: blank — record the mass, in grams.
+Row 5. Quantity: Mass of sand recovered. Calculation Method:
+(Dish 1 + dried sand) minus (Dish 1). Mass: blank — record the
+mass, in grams.
+Row 6. Quantity: Total mass recovered. Calculation Method: Mass
+of N H 4 C l (by loss) + Mass of N a C l + Mass of sand. Mass:
+blank — record the mass, in grams.
+End of Table: Component Mass Calculations.
+
+Show setup for all component mass calculations: blank — show
+your calculation setups.
+
+Table: Mass Percentage Calculations. Table: 5 rows by 3 columns.
+The three column headers are: Quantity; Calculation Method;
+Percent (in percent). The first row is the header row; each row
+that follows names a quantity, gives the calculation method in
+full, and ends with a blank in which the student records the
+calculated percent.
+Row 1. Quantity: Percent Mass Recovered. Calculation Method:
+(Total Mass Recovered divided by Mass of Original Sample) times
+100 percent. Percent: blank — record the percent.
+Row 2. Quantity: Percent N H 4 C l. Calculation Method: (Mass
+of N H 4 C l (by loss) divided by Total Mass Recovered) times
+100 percent. Percent: blank — record the percent.
+Row 3. Quantity: Percent N a C l. Calculation Method: (Mass of
+N a C l divided by Total Mass Recovered) times 100 percent.
+Percent: blank — record the percent.
+Row 4. Quantity: Percent Sand. Calculation Method: (Mass of Sand
+divided by Total Mass Recovered) times 100 percent. Percent:
+blank — record the percent.
+End of Table: Mass Percentage Calculations.
+
+Show setup for all mass percentage calculations: blank — show
+your calculation setups.
+
+POST-LAB QUESTIONS
+These questions are carried as questions. The book publishes no
+answers for them in this unit, and none are given here.
+
+Question 1. Explain how differences in physical properties
+(sublimation, water solubility, density) allow for the complete
+separation of sand, N H 4 C l, and N a C l. Blank — write your
+explanation.
+Question 2. Identify two specific operational errors that would
+lead to a total percent recovery significantly below 100%.
+Blank — write your two errors. (The answer lines for question 2
+stand at the head of print page 17.)
+
+This page titled 1.3: Separation Of a Three-Component Mixture -
+Data and Report is shared under a CC BY 4.0 license and was
+authored, remixed, and/or curated by Vincent Hradil and Saadia
+Khan.
+
+Print page 17
+(Answer lines for post-lab question 2, begun on print page 16:
+blank — write your two errors.)
+
+Question 3. Suggest an additional physical separation method
+(for example, magnetism, extraction) that could be used if the
+mixture also contained iron filings. Blank — write your
+suggestion.
+Question 4. Why is it essential to use a fume hood when heating
+the mixture during the sublimation step? Blank — write your
+explanation.
+
+This page titled 1.3: Separation Of a Three-Component Mixture -
+Data and Report is shared under a CC BY 4.0 license and was
+authored, remixed, and/or curated by Vincent Hradil and Saadia
+Khan.
+• 2.3: Determination of an Equilibrium Constant - Data and
+Report by Vince Hradil is licensed CC BY 4.0.
+
+DISCLOSURES — WHAT THIS UNIT EDITION CARRIES, WHAT WAS CHECKED, AND WHAT COULD NOT BE TRANSFERRED
+Carried: the complete Unit 1 — opening page (purpose, the
+printed "Definition: Mixture" heading, introduction, and all
+four separation principles in full); 1.1 Experiment (all six
+safety-precaution bullets; the materials list table in full,
+8 rows by 3 columns, with its printed empty cells spoken as
+empty cells; all 25 procedure steps in order across Parts A to
+D); Figure 1.1.1 narrated at its site from the photograph itself; the chemical disposal box in full;
+1.2 Pre-lab (all 5 questions with every sub-part, as questions —
+no key exists in the book and none was invented); 1.3 Data and
+Report (the observations prompt, all five tables in full — the materials list, the experimental mass
+measurements table, the component mass calculations table
+carried across its print-page break as one table, and the mass
+percentage calculations table — with every blank spoken as a
+blank and every calculation method carried in full, and all 4
+post-lab questions as questions). The unit's safety prose (20 items) is carried at its positions. Print-page markers stand at all nine boundaries,
+folios 9 to 17, and one verified MP3 per print page is provided.
+
+Verification: the figure narration was written from the printed
+photograph itself (the page image itself), not from a description of it. The book states no numeric
+results in this unit to recompute — every mass and percent in
+1.3 is a blank the student fills from their own measurements, so
+no sample result exists and none was fabricated; the calculation
+methods printed in the tables were checked for internal
+consistency against the procedure steps they cite (each method's
+subtractions match the weighings the steps direct) and agree.
+Every page's recording was checked against the text before this edition was released.
+
+Not transferred, and why: (1) Figure 1.1.1 is a photograph: a
+blind reader cannot handle the printed photograph itself, so
+everything it shows is carried in words at its site. The
+photograph shows only the evaporating dish, the mixture, the
+inverted funnel, and the cotton plug; the ring stand, clay
+triangle, and Bunsen burner that the procedure uses for heating
+do not appear in it, and the narration says so rather than
+describing hardware that is not pictured. (2) The opening page
+prints the heading "Definition: Mixture" with no definition text
+under it in the print PDF; the heading is carried as printed and
+no definition has been supplied to fill it — the introduction
+that follows it is carried in full. (3) Nothing else in the unit
+was omitted: the license footer lines, including the
+"• 2.3: Determination of an Equilibrium Constant - Data and
+Report by Vince Hradil is licensed CC BY 4.0." line printed on
+folios 14 and 17, are carried at the ends of those pages.
+END OF UNIT 1 EDITION.

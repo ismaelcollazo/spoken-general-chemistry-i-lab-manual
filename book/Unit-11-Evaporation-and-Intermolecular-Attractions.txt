@@ -1,0 +1,246 @@
+
+========================================================================
+UNIT 11
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 11
+Evaporation and Intermolecular Attractions
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Unit 11 (print pages 97 to 103) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. This unit keeps your place as you listen: at every part boundary and every step boundary the narration announces the
+part name and step number (for example, "Part A, step 1"), and
+every numbered procedure step is also provided as an individual
+audio segment in Audio/Steps, named by unit, part, and step, so
+a student can jump to and repeat a single step without replaying
+the whole page. The printed procedure numbers its main steps
+continuously through the parts (Part A, steps 1 to 9; Part B,
+steps 10 to 11; Part C, steps 12 to 13; Part D, steps 14 to
+15), and inside Part A, before step 1, it prints the Vernier
+Tech Box's three numbered setup steps — the edition keeps the
+printed numbering throughout, announcing the Tech Box steps as
+Setup steps and the part at every main step. Steps that send
+the student back to repeat earlier steps are narrated with
+their targets announced in words at the reference point. The
+unit's one figure (Figure 11.1.1, the evaporation experimental
+setup) is narrated in full at its site, and is also provided
+as a standalone figure MP3 that opens with the figure's
+designation. Temperature symbols are spoken in words: delta T
+for the temperature change, T max and T min for the extreme
+temperatures. Blank spaces in the printed tables are spoken
+as blanks, with what the student records in each one; nothing
+a student is meant to measure or draw is filled in. The
+pre-lab assignment and the post-lab questions are carried as
+printed — the book publishes no answer key for them, and none
+is given here.
+
+PAGE INDEX — UNIT 11 (print page to section)
+Print page 97 — Unit 11 opening page: purpose; introduction;
+sections of this unit; opening page license footer.
+Print page 98 — 11.1 Experiment: safety precautions; equipment
+and chemicals needed (Table 11.1.1, Materials List); Part A;
+Vernier Tech Box setup steps 1 to 3 (begun).
+Print page 99 — Tech Box concluded; Part A, steps 1 to 9
+(Figure 11.1.1, evaporation experimental setup, at step 1);
+Part B, steps 10 to 11; Part C, steps 12 to 13; Part D,
+step 14 (begun).
+Print page 100 — Part D, steps 14 (concluded) to 15; chemical
+disposal; 11.1 license footer.
+Print page 101 — 11.2 Pre-lab: name and date lines; the
+pre-lab assignment (Table 11.2.1, Physical Properties and
+Structural Parameters of Test Compounds).
+Print page 102 — 11.3 Data and Report: name, partners, and
+date lines; data and observations (Table 11.3.1, Evaporation
+Temperature Data and Predictions); post-lab questions 1 to 2.
+Print page 103 — Post-lab questions 3 to 5; 11.3 license
+footer.
+
+Print page 97
+UNIT 11: EVAPORATION AND INTERMOLECULAR ATTRACTIONS
+
+PURPOSE
+Bullet. To investigate the relationship between intermolecular forces and the rate of evaporation by measuring temperature changes.
+Bullet. To compare the relative strengths of London dispersion forces, dipole–dipole interactions, and hydrogen bonding across alkanes, ketones, and alcohols.
+Bullet. To evaluate the effect of molecular geometry and branching on London dispersion forces by comparing structural isomers (1-propanol vs. 2-propanol).
+Bullet. To predict and analyze the temperature change (delta T) of different organic liquids based on their intermolecular forces, functional groups, and molar mass.
+
+INTRODUCTION
+Evaporation is an endothermic phase transition in which molecules at the surface of a liquid gain sufficient thermal energy to overcome attractive intermolecular forces and escape into the gas phase. Because the highest-energy molecules evaporate first, the average kinetic energy of the remaining liquid decreases, resulting in a measurable drop in temperature. The magnitude of this temperature drop is directly related to the rate of evaporation and the strength of the intermolecular forces holding the liquid molecules together.
+Intermolecular forces dictate fundamental physical properties of substances, including boiling point, vapor pressure, viscosity, and surface tension. The primary intermolecular forces in pure organic liquids are London dispersion forces, dipole–dipole interactions, and hydrogen bonding. London dispersion forces exist between all molecules and increase in strength with increasing polarizability and molar mass. Dipole–dipole forces occur between polar molecules with permanent dipole moments. Hydrogen bonding — a particularly strong form of dipole interaction — occurs when hydrogen is directly covalently bonded to a highly electronegative atom (N, O, or F).
+In this experiment, dual electronic temperature probes will be used to record temperature changes during the evaporation of several organic liquids, including nonpolar alkanes, a polar ketone, primary alcohols, and a secondary alcohol isomer. Alkanes consist entirely of nonpolar carbon–carbon and carbon–hydrogen bonds and exhibit only London dispersion forces. Alcohols contain a polar hydroxyl (−O H) group capable of extensive hydrogen bonding in addition to dispersion forces. Acetone contains a polar carbonyl (C=O) group that exhibits dipole–dipole interactions without hydrogen bonding, allowing a direct comparison of dipole forces against London dispersion and hydrogen bonding in molecules of comparable molar mass. Furthermore, by comparing the structural isomers 1-propanol and 2-propanol, you will evaluate how molecular branching reduces surface area contact, weakening London dispersion forces and altering evaporation kinetics.
+
+Sections of this unit.
+11.1: Evaporation and Intermolecular Attractions - Experiment.
+11.2: Evaporation and Intermolecular Attractions - Pre-lab.
+11.3: Evaporation and Intermolecular Attractions - Data and Report.
+
+This page titled 11: Evaporation and Intermolecular Attractions is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 98
+11.1: EVAPORATION AND INTERMOLECULAR ATTRACTIONS - EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Perform all experimental steps in an operating fume hood or well-ventilated laboratory area to minimize inhalation of organic vapors.
+Bullet. All organic solvents used in this lab (alkanes, ketones, and alcohols) are volatile and HIGHLY FLAMMABLE. Keep all containers tightly closed and away from heat sources, sparks, or open flames.
+Bullet. Avoid skin and eye contact. Wear safety goggles, a lab coat, and protective gloves throughout the procedure. Wash hands thoroughly before leaving the laboratory.
+
+EQUIPMENT AND CHEMICALS NEEDED
+
+Table 11.1.1: Materials List. Table: 8 rows by 2 columns. The two column headers are: Equipment & Hardware; Chemicals & Reagents. The first row is the header row; the rows follow, in order. Two cells in the first column are empty in print and are spoken as blanks.
+Row 1. Equipment & Hardware: Vernier LabQuest interface. Chemicals & Reagents: Methanol (methyl alcohol).
+Row 2. Equipment & Hardware: 2 Stainless Steel Temperature Probes. Chemicals & Reagents: Ethanol (ethyl alcohol).
+Row 3. Equipment & Hardware: 8 pieces of filter paper (2.5 cm by 2.5 cm). Chemicals & Reagents: 1-Propanol.
+Row 4. Equipment & Hardware: Small rubber bands & masking tape. Chemicals & Reagents: 2-Propanol (isopropanol).
+Row 5. Equipment & Hardware: Small test tubes & test tube rack. Chemicals & Reagents: 1-Butanol.
+Row 6. Equipment & Hardware: Scissors & ruler. Chemicals & Reagents: Acetone.
+Row 7. Equipment & Hardware: blank. Chemicals & Reagents: n-Pentane.
+Row 8. Equipment & Hardware: blank. Chemicals & Reagents: n-Hexane.
+
+EXPERIMENTAL PROCEDURE
+
+Part A: Measure Ethanol and 1-Propanol.
+
+VERNIER TECH BOX: DUAL PROBE LOGGING
+Setup step 1. Connect Sensors.
+Bullet. Connect Probe 1 to CH 1 and Probe 2 to CH 2 on the LabQuest interface.
+Bullet. Verify that the screen displays two live temperature channels.
+Setup step 2. Configure Data Collection.
+Bullet. Tap the Mode configuration box.
+Bullet. Set Duration to 300 seconds (5 minutes) and Rate to 1 sample/second.
+Bullet. Tap OK to save settings.
+Setup step 3. Data Analysis (delta T Determination).
+Bullet. After data collection stops, tap Analyze, then Statistics.
+
+Print page 99
+Bullet. Check the boxes for both Temperature 1 and Temperature 2.
+Bullet. Record T max and T min for each probe, and calculate: delta T equals T max minus T min.
+
+Part A, step 1. Wrap a piece of filter paper tightly around the tip of each temperature probe, ensuring it sits flush with the bottom. Secure the filter paper using a small rubber band.
+
+Figure 11.1.1. Evaporation Experimental Setup. The figure is a labeled diagram of the bench setup. At the left, a test tube rack holds two small test tubes, labeled Ethanol and 1-Propanol. Between the rack and the bench edge sits the Vernier LabQuest interface, its screen showing the two temperature channels; two Stainless Steel Temperature Probes run from the interface across the bench. A hand tapes the probes to the bench edge with Masking tape — a second label, Sensors securely taped to bench edge, points to the same tape — so that the probe tips, each wrapped in Filter paper (2.5 cm by 2.5 cm) held by a Small rubber band, extend beyond the bench, marked "5 cm beyond the bench top" (the diagram's microtext is partly garbled in the print; see the register, D-2). Vapor rises from the two tips, labeled Ethanol (evaporating) and 1-Propanol (evaporating). End of Figure 11.1.1 narration.
+
+Part A, step 2. Transfer approximately 2 mL of ethanol into one small test tube and 2 mL of 1-propanol into a second test tube (enough to fully submerge the filter paper).
+Part A, step 3. Place Probe 1 into the ethanol tube and Probe 2 into the 1-propanol tube. Allow probes to soak in the liquids for at least 30 seconds to reach thermal equilibrium.
+Part A, step 4. Begin data collection. Monitor live readings for 15 seconds to establish stable initial temperatures (T max).
+Part A, step 5. Simultaneously remove both probes from the liquid test tubes and secure them with masking tape to the edge of the lab bench so the paper-wrapped tips extend 5 cm beyond the bench top.
+Part A, step 6. Allow data collection to proceed for 3 minutes as evaporation occurs.
+Part A, step 7. When both temperature curves reach a minimum plateau and begin to rise back toward room temperature, stop data collection.
+Part A, step 8. Use the Statistics feature to determine T max and T min for each probe. Calculate delta T equals T max minus T min and record values in the Data Table.
+Part A, step 9. Remove and discard the used filter paper and rubber bands.
+
+Part B: Measure 1-Butanol and n-Pentane.
+Part B, step 10. Based on your experimental delta T values for ethanol and 1-propanol, predict the relative delta T values for 1-butanol and n-pentane considering their molar masses and hydrogen bonding capabilities. Record your predictions in the report sheet.
+Part B, step 11. Repeat Steps 1 to 9 using 1-butanol (Probe 1) and n-pentane (Probe 2).
+
+Part C: Measure Methanol and n-Hexane.
+Part C, step 12. Based on all previous data, predict the delta T values for methanol and n-hexane. Record your predictions in the report sheet.
+Part C, step 13. Repeat Steps 1 to 9 using methanol (Probe 1) and n-hexane (Probe 2).
+
+Part D: Measure Acetone and 2-Propanol.
+Part D, step 14. Based on your experimental delta T values for n-pentane (nonpolar) and 1-propanol (hydrogen-bonding), predict the relative
+
+Print page 100
+delta T values for acetone (polar carbonyl, dipole–dipole only) and 2-propanol (structural isomer of 1-propanol). Record your predictions in the report sheet.
+Part D, step 15. Repeat Steps 1 to 9 using acetone (Probe 1) and 2-propanol (Probe 2).
+
+CHEMICAL DISPOSAL
+Bullet. Dispose of used filter paper and rubber bands in the designated solid waste container.
+Bullet. Dispose of residual liquid solvents into the designated NON-HALOGENATED ORGANIC LIQUID WASTE container.
+
+This page titled 11.1: Evaporation and Intermolecular Attractions - Experiment is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 101
+11.2: EVAPORATION AND INTERMOLECULAR ATTRACTIONS - PRE-LAB
+
+Name: blank line. Date: blank line.
+
+PRE-LAB QUESTIONS
+
+Complete Table 11.2.1 below by analyzing the molecular structure and physical properties of each organic compound prior to entering the laboratory:
+Bullet. Lewis Structural Formula: Draw the full Lewis structure displaying all bonded atoms and non-bonding valence electron lone pairs.
+Bullet. Molar Mass: Calculate the molecular weight to two decimal places (g/mol).
+Bullet. Dominant Intermolecular Force: Identify the single strongest attractive force holding molecules together in the pure liquid phase: London dispersion forces (LDF), dipole–dipole interactions, or hydrogen bonding.
+
+Table 11.2.1: Physical Properties and Structural Parameters of Test Compounds. Table: 8 rows by 5 columns. The five column headers are: Substance; Formula; Lewis Structural Formula; Molar Mass (g/mol); Dominant Intermolecular Force. The first row is the header row; the rows follow, in order. The Substance and Formula cells are printed; the last three cells of every row are blank for the student to fill.
+Row 1. Substance: Ethanol. Formula: C 2 H 5 O H. Lewis Structural Formula: blank. Molar Mass (g/mol): blank. Dominant Intermolecular Force: blank.
+Row 2. Substance: 1-Propanol. Formula: C 3 H 7 O H. Lewis Structural Formula: blank. Molar Mass (g/mol): blank. Dominant Intermolecular Force: blank.
+Row 3. Substance: 2-Propanol. Formula: C 3 H 7 O H. Lewis Structural Formula: blank. Molar Mass (g/mol): blank. Dominant Intermolecular Force: blank.
+Row 4. Substance: 1-Butanol. Formula: C 4 H 9 O H. Lewis Structural Formula: blank. Molar Mass (g/mol): blank. Dominant Intermolecular Force: blank.
+Row 5. Substance: Acetone. Formula: C 3 H 6 O. Lewis Structural Formula: blank. Molar Mass (g/mol): blank. Dominant Intermolecular Force: blank.
+Row 6. Substance: n-Pentane. Formula: C 5 H 12. Lewis Structural Formula: blank. Molar Mass (g/mol): blank. Dominant Intermolecular Force: blank.
+Row 7. Substance: Methanol. Formula: C H 3 O H. Lewis Structural Formula: blank. Molar Mass (g/mol): blank. Dominant Intermolecular Force: blank.
+Row 8. Substance: n-Hexane. Formula: C 6 H 14. Lewis Structural Formula: blank. Molar Mass (g/mol): blank. Dominant Intermolecular Force: blank.
+
+This page titled 11.2: Evaporation and Intermolecular Attractions - Pre-lab is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 102
+11.3: EVAPORATION AND INTERMOLECULAR ATTRACTIONS - DATA AND REPORT
+
+Name: blank line. Partner(s): blank line. Date: blank line.
+
+DATA AND OBSERVATIONS
+
+Table 11.3.1: Evaporation Temperature Data and Predictions. Table: 8 rows by 6 columns. The six column headers are: Substance; T max (degrees Celsius); T min (degrees Celsius); delta T equals T max minus T min (degrees Celsius); Predicted delta T (degrees Celsius); Brief Explanation. The first row is the header row; the rows follow, in order. Measurement cells are blank for the student to fill; the prediction cells of the first two rows are printed "N/A (Measured)".
+Row 1. Substance: Ethanol. T max: blank. T min: blank. delta T: blank. Predicted delta T: N/A (Measured). Brief Explanation: blank.
+Row 2. Substance: 1-Propanol. T max: blank. T min: blank. delta T: blank. Predicted delta T: N/A (Measured). Brief Explanation: blank.
+Row 3. Substance: 1-Butanol. T max: blank. T min: blank. delta T: blank. Predicted delta T: blank. Brief Explanation: blank.
+Row 4. Substance: n-Pentane. T max: blank. T min: blank. delta T: blank. Predicted delta T: blank. Brief Explanation: blank.
+Row 5. Substance: Methanol. T max: blank. T min: blank. delta T: blank. Predicted delta T: blank. Brief Explanation: blank.
+Row 6. Substance: n-Hexane. T max: blank. T min: blank. delta T: blank. Predicted delta T: blank. Brief Explanation: blank.
+Row 7. Substance: Acetone. T max: blank. T min: blank. delta T: blank. Predicted delta T: blank. Brief Explanation: blank.
+Row 8. Substance: 2-Propanol. T max: blank. T min: blank. delta T: blank. Predicted delta T: blank. Brief Explanation: blank.
+
+POST-LAB QUESTIONS
+
+Post-lab question 1. Comparing Types of Intermolecular Forces: Consider n-pentane (72.15 g/mol), acetone (58.08 g/mol), and 1-propanol (60.10 g/mol), which all have comparable molar masses.
+Part a. List the dominant type of intermolecular force present in each pure liquid.
+Part b. Rank these three liquids in order of increasing experimental temperature change (delta T) and explain how the dominant force in each liquid accounts for its rate of evaporation.
+(Answer space: blank lines follow in the print.)
+Post-lab question 2. Effect of Molecular Shape & Surface Area Contact: Both 1-propanol and 2-propanol have identical chemical formulas (C 3 H 7 O H) and molar masses (60.10 g/mol).
+Part a. Which compound showed a larger temperature drop (delta T) during evaporation?
+Part b. Explain how the shape of 2-propanol affects its molecular surface area, the extent of surface contact for London dispersion forces, and its resulting rate of evaporation compared to straight-chain 1-propanol.
+(Answer space: blank lines follow in the print.)
+
+Print page 103
+Post-lab question 3. Molar Mass Trend in Primary Alcohols: Among the four primary straight-chain alcohols tested (methanol, ethanol, 1-propanol, 1-butanol), which compound exhibits the strongest overall intermolecular forces and which exhibits the weakest? Explain this trend based on molar mass, polarizability, and London dispersion forces using your experimental delta T values. (Answer space: blank lines follow in the print.)
+Post-lab question 4. Comparing Nonpolar Alkanes: Between n-pentane (C 5 H 12) and n-hexane (C 6 H 14), which compound possesses stronger overall intermolecular forces? Justify your choice using molecular size, electron cloud polarizability, and experimental delta T values. (Answer space: blank lines follow in the print.)
+Post-lab question 5. Graphing delta T vs. Molar Mass: Construct (carefully hand-draw or use a spreadsheet program) a plot of delta T (degrees Celsius) on the y-axis vs. molar mass (g/mol) on the x-axis for the four primary alcohols (methanol, ethanol, 1-propanol, 1-butanol). Describe the observed trend and explain how it relates to molecular structure and evaporation rates. Attach your graph to this report. (Answer space: blank lines follow in the print.)
+
+This page titled 11.3: Evaporation and Intermolecular Attractions - Data and Report is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+SOURCE NOTES (defects in the printed book, carried as printed and flagged here and in place; none has been silently filled or fixed)
+D-1. Print page 103 prints, after its own section footer, the
+stray credit line "Bullet. 2.3: Determination of an
+Equilibrium Constant - Data and Report by Vince Hradil is
+licensed CC BY 4.0." — a credit for a different unit's section
+(the same stray credit line appears in Units 2 to 10). Carried at its page.
+D-2. Figure 11.1.1's dimension microtext is partly garbled in
+the source image itself: under the "5 cm" arrow, a line of
+the diagram's small print reads "filce beyond the bench top."
+The narration reads the label as "5 cm beyond the bench top"
+— the dimension step 5's own text gives — and the garble is
+recorded here.
+D-3. Typeset elements the print PDF's text layer drops, read
+from the printed pages and the figure's image and
+carried in words: Figure 11.1.1's labels; the Table 11.1.1,
+11.2.1, and 11.3.1 numbers; and the delta symbols and
+subscripts throughout.
+
+DISCLOSURES
+This unit was converted in full from the printed book: opening page, 11.1 Experiment (the Vernier Tech Box's three setup
+steps and all four parts — steps 1 to 15 in the printed
+continuous numbering — Table 11.1.1 in full,
+and Figure 11.1.1 narrated at its site with every printed label), 11.2 Pre-lab (the
+table-completion assignment with Table 11.2.1 in full), and 11.3 Data and Report (Table 11.3.1
+in full, all 5 post-lab questions with
+their sub-parts). Every safety-bearing sentence is carried at its procedural position (the three
+bullets of the print page 98 SAFETY PRECAUTIONS box and the
+two bullets of the print page 100 CHEMICAL DISPOSAL box).
+Every page's recording was checked against the text before this edition was released.

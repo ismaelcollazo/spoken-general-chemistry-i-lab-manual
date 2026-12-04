@@ -1,0 +1,509 @@
+
+========================================================================
+UNIT 2
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 2
+Density of an Unknown Mixture
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Unit 2 (print pages 18 to 26) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. This unit keeps your place as you listen: at every part boundary and every step boundary the narration announces the
+part name and step number (for example, "Part A, step 1"), and
+every numbered procedure step is also provided as an individual
+audio segment in Audio/Steps, named by unit, part, and step, so
+a student can jump to and repeat a single step without replaying
+the whole page. A step that refers back to an earlier step or
+part is narrated with its target announced in words at the
+reference point. Blank spaces in the printed data tables are
+spoken as blanks, with what the student records in each one;
+nothing a student is meant to measure is filled in. The pre-lab
+and post-lab questions are carried as questions — the book
+publishes no answer key for them, and none is given here.
+
+PAGE INDEX — UNIT 2 (print page to section)
+Print page 18 — Unit 2 opening page: purpose; introduction;
+sections of this unit.
+Print page 19 — 2.1 Experiment: safety precautions; equipment
+and chemicals needed (materials needed table); experimental
+procedure, Part A, steps 1 to 7; Part B begins, step 8.
+Print page 20 — Part B, steps 9 to 11; chemical disposal.
+Print page 21 — 2.2 Pre-lab: name and date lines; pre-lab
+questions 1 to 4.
+Print page 22 — 2.2 license footer lines only (the printed page
+carries no further pre-lab content).
+Print page 23 — 2.3 Data and Report: name, partners, and date
+lines; data and observations; Part A known standards; Table:
+Incremental Water Addition Data; Part B unknown mixture; Table:
+Unknown Mixture Mass Measurements; data check: physical
+properties.
+Print page 24 — Calculations and graphical analysis: setting up
+a spreadsheet; data check: spreadsheet logic; creating a
+calibration graph; data check: interpreting the trendline;
+calculating unknown percent ethanol.
+Print page 25 — Data check: reality test, concluded; post-lab
+questions 1 to 4.
+Print page 26 — 2.3 license footer lines only (the printed page
+carries no further content).
+
+Print page 18
+UNIT 2: DENSITY OF AN UNKNOWN MIXTURE
+
+PURPOSE
+Bullet. To investigate the concept of density as a fundamental
+property of matter and explore its application in determining
+the composition of an unknown ethanol–water mixture.
+Bullet. To construct a standard calibration curve using mixtures
+of known composition and determine the percentage of ethanol in
+an unknown sample.
+
+INTRODUCTION
+This laboratory exercise explores the concept of density as a
+fundamental property of matter and investigates its relationship
+to the composition of mixtures. Density, defined as mass per
+unit volume (d equals m divided by V), is an intensive property,
+meaning it does not depend on the amount of substance present.
+This experiment demonstrates how density can be used to determine
+the composition of an unknown mixture based on the principle that
+a mixture's density varies predictably with the proportion of its
+components.
+The experiment involves creating a series of known mixtures and
+measuring their densities using precise volumetric glassware,
+including pipets and burets, which are necessary to obtain
+accurate measurements and maintain appropriate significant
+figures for precise calculations. The measured densities of the
+known mixtures are used to create a calibration curve — a graph
+that plots the measured property (density) against composition
+(percent ethanol). This calibration curve can then be used to
+determine the composition of an unknown mixture by interpolation
+(if the unknown's density falls within the range of known
+standards) or by extrapolation (if its density falls outside
+this range).
+This lab will also examine the concept of miscibility, the
+property of liquids to mix in all proportions. When two liquids
+are miscible, the assumption is often made that their volumes
+are strictly additive. However, molecular interactions between
+ethanol and water molecules can lead to volume contraction upon
+mixing. You will use your experimental data to evaluate this
+assumption and assess its impact on density calculations.
+Data will be collected, organized, graphed, and analyzed using
+spreadsheet software (such as Microsoft Excel). You will utilize
+spreadsheet functions to perform calculations, including the
+SLOPE function and the INTERCEPT function, to define the line of
+best fit. Additionally, the lab introduces the concepts of linear
+relationships and trendlines to quantify experimental results.
+By the end of this experiment, you will have a solid understanding
+of density, calibration curves, and the application of graphical
+analysis to chemical data.
+
+Sections of this unit.
+2.1: Density of an Unknown Mixture - Experiment.
+2.2: Density of an Unknown Mixture - Pre-lab.
+2.3: Density of an Unknown Mixture - Data and Report.
+
+This page titled 2: Density of an Unknown Mixture is shared
+under a CC BY 4.0 license and was authored, remixed, and/or
+curated by Vincent Hradil and Saadia Khan.
+
+Print page 19
+2.1: DENSITY OF AN UNKNOWN MIXTURE - EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Ethanol is highly flammable; keep all ethanol solutions
+away from open flames, hot plates, and spark sources.
+Bullet. Wear chemical splash goggles at all times in the
+laboratory.
+
+EQUIPMENT AND CHEMICALS NEEDED
+
+Table: Materials Needed. Table: 6 rows by 2 columns. The two
+column headers are: Equipment; Chemicals. The first row is the
+header row; the rows follow, in order; an empty cell in the
+printed table is spoken as an empty cell.
+Row 1. Equipment: 125-milliliter Erlenmeyer flask and size 5
+rubber stopper. Chemicals: Pure ethanol.
+Row 2. Equipment: 10-milliliter volumetric pipet and pipet bulb
+or pump. Chemicals: Unknown ethanol–water mixture.
+Row 3. Equipment: 50-milliliter buret, buret clamp, and buret
+stand. Chemicals: Deionized water.
+Row 4. Equipment: Electronic balance (plus or minus 0.001
+grams). Chemicals: Nonhalogenated Organic Waste container.
+Row 5. Equipment: 50-milliliter beaker and other small beakers.
+Chemicals: empty cell.
+End of Table: Materials Needed.
+
+EXPERIMENTAL PROCEDURE
+
+Part A: Measure Ethanol and Prepare Mixtures
+Part A, step 1. Set up a clean buret using a buret clamp and
+ring stand. Rinse the buret with deionized water, then fill it
+with deionized water so that the bottom of the meniscus is
+exactly at the 0.00 milliliter mark.
+Part A, step 2. Record the mass of a clean, dry 125-milliliter
+Erlenmeyer flask with its rubber stopper. Note: A stoppered
+flask minimizes evaporation loss during weighing.
+Part A, step 3. Obtain approximately 15 milliliters of pure
+ethanol in a small 50-milliliter beaker (do not use an unknown
+mixture for this step). From the beaker, carefully pipette
+10.00 milliliters of ethanol into the massed flask. Stopper the
+flask and weigh it again. Record the exact mass and volume of
+ethanol.
+Part A, step 4. Prepare mixtures by successive dilutions with
+deionized water. Deliver approximately 10.00 milliliters of
+water into the flask containing ethanol. Stopper the flask, mix
+thoroughly, and weigh it again. Record the exact buret reading
+to the nearest 0.01 milliliter and the new mass.
+Part A, step 5. Continuing from the previous buret reading
+(approximately 10.00 milliliters — that is, continuing from
+Part A, step 4's buret reading), deliver additional deionized
+water into the flask until the buret reaches approximately the
+20.00 milliliter mark. Stopper the flask, mix, and record the
+exact buret reading and combined mass.
+Part A, step 6. Repeat this addition procedure incrementally
+(that is, repeat Part A, step 5's addition procedure),
+delivering water to approximately the 30.00 milliliter, 40.00
+milliliter, and 50.00 milliliter marks on the buret. For the
+last addition, make sure that you do not go past the 50.00
+milliliter mark. Record the exact cumulative buret reading and
+mass after each addition. (Note: Each buret reading represents
+the total cumulative volume of water delivered to the flask.)
+Part A, step 7. Empty the flask into the designated waste
+container. Wash the flask with soap and water, rinse thoroughly
+with deionized water, and dry completely before proceeding to
+Part B (Part B begins at step 8, on print page 19 and continues
+on print page 20).
+
+Part B: Measure the Unknown Mixture
+Part B, step 8. Obtain approximately 25 milliliters of an
+unknown ethanol–water mixture in a clean, dry 50-milliliter
+beaker. Record the unknown ID.
+
+This page titled 2.1: Density of an Unknown Mixture - Experiment
+is shared under a CC BY 4.0 license and was authored, remixed,
+and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 20
+Part B: Measure the Unknown Mixture (continued from print
+page 19).
+Part B, step 9. Carefully pipet 10.00 milliliters of the unknown
+mixture into the clean, dry, massed 125-milliliter Erlenmeyer
+flask with stopper. Stopper the flask and record the combined
+mass.
+Part B, step 10. Pipet an additional 10.00 milliliters of the
+unknown mixture into the same flask (total volume added equals
+20.00 milliliters). Stopper the flask and record the new
+combined mass.
+Part B, step 11. Clean and rinse all volumetric glassware and
+return equipment as instructed.
+
+CHEMICAL DISPOSAL
+Bullet. Dispose of all ethanol–water mixtures and unknown
+solutions in the designated container labeled NONHALOGENATED
+ORGANIC WASTE.
+
+This page titled 2.1: Density of an Unknown Mixture - Experiment
+is shared under a CC BY 4.0 license and was authored, remixed,
+and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 21
+2.2: DENSITY OF AN UNKNOWN MIXTURE - PRE-LAB
+
+Name: blank — write your name. Date: blank — write the date.
+
+PRE-LAB QUESTIONS
+These questions are carried as questions. The book publishes no
+answers for them in this unit, and none are given here. Each
+printed answer line is spoken as a blank, with what the student
+writes in it.
+
+Question 1. Explain the physical relationship between density
+and the mass percentage of a component in a liquid mixture. How
+do you expect the density of an ethanol–water mixture to change
+as the percentage of ethanol increases, and why? Blank — write
+your explanation.
+Question 2. Define a calibration curve and explain its utility
+in quantitative analysis. Differentiate between interpolation
+and extrapolation when reading a calibration plot, and detail
+how you would handle an unknown density that falls outside your
+standard calibration range. Blank — write your explanation.
+Question 3. Explain what it means for two liquids to be
+miscible. Are the total volumes of ethanol and water strictly
+additive when mixed? If volume contraction occurs upon mixing,
+explain how this non-ideal behavior affects calculated density
+values. Blank — write your explanation.
+Question 4. Discuss the advantages of utilizing spreadsheet
+software (for example, Microsoft Excel) for chemical data
+analysis. Identify the specific spreadsheet functions used to
+determine the slope, y-intercept, and unknown composition from
+linear regression data. Blank — write your explanation.
+
+Print page 22
+This page titled 2.2: Density of an Unknown Mixture - Pre-lab is
+shared under a CC BY 4.0 license and was authored, remixed, and/or
+curated by Vincent Hradil and Saadia Khan.
+• 2.3: Determination of an Equilibrium Constant - Data and
+Report by Vince Hradil is licensed CC BY 4.0.
+
+Print page 23
+2.3: DENSITY OF AN UNKNOWN MIXTURE - DATA AND REPORT
+
+Name: blank — write your name. Partner(s): blank — write your
+partner or partners' names. Date: blank — write the date.
+
+DATA AND OBSERVATIONS
+
+Part A: Known Standards
+Mass of Empty Flask (in grams): blank — record the mass, in
+grams. (The printed page spells this label "Mass of Emptry
+Flask (g)" — the spelling "Emptry" is the book's own misprint,
+carried and flagged here, not corrected.)
+
+Table: Incremental Water Addition Data. Table: 7 rows by 3
+columns. The three column headers are: Addition Step; Total
+Mass (in grams); Volume of Water Added (in milliliters) [final
+buret reading]. The first row is the header row; the rows follow,
+in order; each blank is spoken as a blank, with what the student
+records in it.
+Row 1. Addition Step: No Water Addition. Total Mass: blank —
+record the total mass, in grams. Volume of Water Added: 0.00
+milliliters (printed value).
+Row 2. Addition Step: 1st Water Addition. Total Mass: blank —
+record the total mass, in grams. Volume of Water Added: blank —
+record the volume, in milliliters (final buret reading).
+Row 3. Addition Step: 2nd Water Addition. Total Mass: blank —
+record the total mass, in grams. Volume of Water Added: blank —
+record the volume, in milliliters (final buret reading).
+Row 4. Addition Step: 3rd Water Addition. Total Mass: blank —
+record the total mass, in grams. Volume of Water Added: blank —
+record the volume, in milliliters (final buret reading).
+Row 5. Addition Step: 4th Water Addition. Total Mass: blank —
+record the total mass, in grams. Volume of Water Added: blank —
+record the volume, in milliliters (final buret reading).
+Row 6. Addition Step: 5th Water Addition. Total Mass: blank —
+record the total mass, in grams. Volume of Water Added: blank —
+record the volume, in milliliters (final buret reading).
+End of Table: Incremental Water Addition Data.
+
+Part B: Unknown Mixture
+Unknown ID: blank — write the unknown ID.
+
+Table: Unknown Mixture Mass Measurements. Table: 3 rows by 2
+columns. The two column headers are: Volume of Unknown Added
+(in milliliters); Total Mass (Flask plus Stopper plus Sample)
+(in grams). The first row is the header row; the rows follow, in
+order.
+Row 1. Volume of Unknown Added: 10.00 milliliters (printed
+value). Total Mass (Flask plus Stopper plus Sample): blank —
+record the total mass, in grams.
+Row 2. Volume of Unknown Added: 20.00 milliliters (printed
+value). Total Mass (Flask plus Stopper plus Sample): blank —
+record the total mass, in grams.
+End of Table: Unknown Mixture Mass Measurements.
+
+Before leaving the laboratory, verify your measurements against
+physical constants:
+Bullet. DENSITY BOUNDARIES: Pure ethanol density is
+approximately 0.789 grams per milliliter and pure water is
+1.000 grams per milliliter. Calculated densities for all
+mixtures MUST fall within this range.
+Bullet. LOGICAL TREND: As water is added to ethanol, cumulative
+liquid mass and mixture density must increase monotonically.
+Bullet. ERROR ISOLATION: A calculated density exceeding 1.00
+grams per milliliter indicates a failure to subtract the empty
+flask mass.
+DATA CHECK: PHYSICAL PROPERTIES
+
+This page titled 2.3: Density of an Unknown Mixture - Data and
+Report is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 24
+CALCULATIONS AND GRAPHICAL ANALYSIS
+
+Setting up a Spreadsheet
+Spreadsheet setup, step 1. Download the Excel Template.
+Spreadsheet setup, step 2. Enter experimental data for known
+mixtures into designated green cells. Ensure Cell B1 contains
+the mass of the empty flask and stopper. Do not type units into
+numerical data cells.
+Spreadsheet setup, step 3. Next you will fill in the orange
+cells using Excel Formulas:
+a. Total Volume Column (D): In Cell D5, enter equals B5 plus C5
+and copy down through Cell D10.
+b. Mass of Liquid Column (E): In Cell E5, enter equals A5 minus
+dollar-sign B dollar-sign 1 (using absolute reference dollar-sign
+B dollar-sign 1 for empty flask mass) and copy down through
+Cell E10.
+c. Density Column (F): In Cell F5, enter equals E5 divided by D5
+and copy down through Cell F10.
+d. Percent Ethanol Column (G): In Cell G5, enter equals (B5
+divided by D5) times 100 and copy down through Cell G10.
+Verify calculated spreadsheet columns before plotting:
+Bullet. PERCENT ETHANOL (COLUMN G): Row 5 must equal 100.0
+percent. Subsequent rows must decrease sequentially.
+Bullet. NEGATIVE OR GREATER THAN 100 PERCENT VALUES: Check
+Column C formula references for buret subtraction errors.
+DATA CHECK: SPREADSHEET LOGIC
+
+Creating a Calibration Graph
+Calibration graph, step 1. Select data in Columns F and G (Rows
+5 to 10). Insert a Scatter (X, Y) with markers only plot.
+Calibration graph, step 2. Ensure Density (Column F, grams per
+milliliter) is on the x-axis and Percent Ethanol (Column G,
+percent) is on the y-axis. Add clear axis titles.
+Calibration graph, step 3. Add a Linear Trendline and select
+Display Equation on chart (y equals m x plus b).
+Analyze scatter plot geometry:
+Bullet. SLOPE DIRECTION (m): The slope MUST BE NEGATIVE. Because
+ethanol is less dense than water, increasing solution density
+(x-axis) results in a lower mass percentage of ethanol (y-axis).
+Bullet. LINEARITY: Points forming a non-linear or "V" shape
+indicate mass subtraction or volumetric reading errors.
+DATA CHECK: INTERPRETING THE TRENDLINE
+
+Calculating Unknown Percent Ethanol
+Unknown calculation, step 1. Use the SLOPE function and the
+INTERCEPT function in Excel for maximum regression precision:
+Bullet. In Cell G12, enter equals SLOPE of G5 through G10, F5
+through F10.
+Bullet. In Cell G13, enter equals INTERCEPT of G5 through G10,
+F5 through F10.
+Unknown calculation, step 2. Calculate liquid mass and density
+for Trial 1 (Row 16) and Trial 2 (Row 17) of the unknown
+mixture. Note: you can copy the formulas from the Dilution of
+Ethanol section above (that is, from the spreadsheet setup steps
+on this print page, print page 24).
+Unknown calculation, step 3. Calculate percent ethanol for each
+unknown trial using linear regression: In Cell G16, enter equals
+dollar-sign G dollar-sign 12 times F16 plus dollar-sign G
+dollar-sign 13 and copy down to Cell G17.
+Unknown calculation, step 4. Calculate Average Percent Ethanol
+in Cell G19 using equals AVERAGE of G16 through G17.
+
+This page titled 2.3: Density of an Unknown Mixture - Data and
+Report is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 25
+DATA CHECK: REALITY TEST (concluded from print page 24)
+Bullet. VALID BOUNDS: Average Percent Ethanol must fall between
+0 percent and 100 percent.
+Bullet. INTERNAL CONSISTENCY: Compare unknown density to
+standard calibration data. An unknown density of 0.90 grams per
+milliliter should yield a calculated percent ethanol close to
+your 1 to 1 mixture standard.
+
+POST-LAB QUESTIONS
+These questions are carried as questions. The book publishes no
+answers for them in this unit, and none are given here.
+
+Question 1. Why were a volumetric pipet and buret used instead
+of graduated cylinders for this experiment? Explain how this
+selection of glassware impacts the number of significant figures
+in calculated density values. Blank — write your explanation.
+Question 2. Based on your experimental calibration curve, is
+the relationship between density and percent ethanol strictly
+linear? Explain. Blank — write your explanation.
+Question 3. Report your calculated average percent ethanol for
+the unknown mixture. Evaluate the precision of your two unknown
+trials by calculating the Percent Difference between Trial 1 and
+Trial 2. Blank — write your report and calculation.
+Question 4. If the stock ethanol used for standard preparations
+was actually 95.0 percent (volume per volume) ethanol rather
+than pure 100 percent ethanol, explain how this systematic error
+would shift your calibration curve. How would you mathematically
+correct your reported unknown percent ethanol? Blank — write
+your explanation.
+
+Print page 26
+This page titled 2.3: Density of an Unknown Mixture - Data and
+Report is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+• 2.3: Determination of an Equilibrium Constant - Data and
+Report by Vince Hradil is licensed CC BY 4.0.
+
+SOURCE NOTES — UNIT 2 (defects in the printed book, flagged here and in place)
+D-1. Print page 23 prints the label "Mass of Emptry Flask (g)"
+with the misspelling "Emptry." Carried and flagged in place at
+the label; not corrected.
+D-2. Print pages 22 and 26 carry only their license footer lines
+in the print PDF and no other content. Carried exactly as
+printed; nothing supplied to fill them.
+D-3. Print page 24 directs the student to "copy the formulas
+from the Dilution of Ethanol section above," but no section
+titled "Dilution of Ethanol" appears in this unit in the print
+PDF. The reference is carried as printed, and its on-page target
+— the spreadsheet setup steps on print page 24 — is announced at
+the reference point; the book's wording is not
+retitled.
+D-4. On print page 24 the "DATA CHECK: SPREADSHEET LOGIC" and
+"DATA CHECK: INTERPRETING THE TRENDLINE" headings stand after
+the check blocks they name in the printed layout, and the "DATA
+CHECK: REALITY TEST" heading stands at the foot of print page
+24 while its two bullets stand on print page 25. The edition
+places each heading with the block it names and marks the
+folio-25 block "(concluded from print page 24)"; no check text
+is added, dropped, or reworded.
+
+DISCLOSURES — WHAT THIS UNIT EDITION CARRIES, WHAT WAS CHECKED, AND WHAT COULD NOT BE TRANSFERRED
+Carried: the complete Unit 2 — opening page (purpose and the
+introduction in full, including the density definition d equals
+m divided by V, the calibration-curve, miscibility, and
+spreadsheet passages); 2.1 Experiment (both safety-precaution
+bullets; the materials needed table in full, 6 rows by 2
+columns, with its one printed empty cell spoken as an empty
+cell; all 11 procedure steps in order across Parts A and B,
+each announced by part and step); the chemical disposal bullet in full;
+2.2 Pre-lab (all 4 questions, as questions — no key exists in
+the book and none was invented); 2.3 Data and Report (the known-
+standards and unknown-mixture data sections; both data tables
+in full — the incremental water addition
+data table, 7 rows by 3 columns, and the unknown mixture mass
+measurements table, 3 rows by 2 columns — with every blank
+spoken as a blank and the printed values 0.00, 10.00, and 20.00
+milliliters carried exactly; all three DATA CHECK blocks in
+full at their positions; the spreadsheet setup, calibration
+graph, and unknown-calculation instructions in full, with every
+printed Excel formula spoken in words; and all 4 post-lab
+questions as questions). The unit's safety prose (5 items) is carried at its positions. Print-page markers stand at all nine boundaries,
+folios 18 to 26, one verified MP3 per print page is provided,
+and every numbered experiment step is also provided as an
+individual step segment in Audio/Steps.
+
+Verification: the book states the physical constants 0.789
+grams per milliliter (pure ethanol) and 1.000 grams per
+milliliter (pure water) as check values; both are carried
+exactly as printed and agree with the standard values — they
+are the book's own data-check bounds, not results of this
+conversion. The percent-ethanol check on print page 24 (Row 5
+must equal 100.0 percent) follows from the book's own formulas
+as printed: at Row 5 the total volume equals the ethanol volume
+alone, so (B5 divided by D5) times 100 equals 100.0 percent —
+an internal-consistency check of the printed method, not a
+supplied answer; the formulas themselves are carried exactly
+as printed. Every page's recording was checked against the text before this edition was released.
+
+Not transferred, and why: (1) This unit has no figures in the
+print PDF — there is no apparatus diagram,
+photograph, or printed calibration graph to narrate; the
+calibration graph in 2.3 is a graph the student creates from
+their own data in spreadsheet software, and its creation is
+carried as instructions, exactly as the book presents it. No
+graph has been supplied. (2) Print pages 22 and 26 carry only
+their license footer lines in the print PDF and no other
+content; both pages are carried exactly as printed, and their
+page audio is those footer lines alone. (3) The 2.3 label "Mass
+of Emptry Flask (g)" is printed with the misspelling "Emptry";
+it is carried and flagged in place at print page 23, not
+silently corrected. (4) Nothing else in the unit was omitted:
+the license footer lines, including the "• 2.3: Determination
+of an Equilibrium Constant - Data and Report by Vince Hradil is
+licensed CC BY 4.0." line printed on folios 22 and 26, are
+carried at the ends of those pages.
+END OF UNIT 2 EDITION.

@@ -1,0 +1,632 @@
+
+========================================================================
+UNIT 9
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 9
+Experimental Determination of the Ideal Gas Constant By
+Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition covers
+Unit 9 only (print pages 80 to 88). Unit 9 was prepared
+first, on its own, before the rest of the book, and is
+included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3, and the vapor-pressure graph of section 9.3
+also has its own figure MP3. Figure narrations are part of the
+page text where the figures fall. Blank spaces in the printed
+data tables are spoken as blanks, with what the student records
+in each one; nothing a student is meant to measure is filled in.
+
+PAGE INDEX — UNIT 9 (print page to section)
+Print page 80 — Unit 9 opening page: purpose and introduction.
+Print page 81 — 9.1 Experiment: safety precautions; equipment
+and chemicals needed (Table 9.1.1); Part A begins.
+Print page 82 — Figure 9.1.1; Part A steps 2 to 7; Figure 9.1.2;
+Part B begins.
+Print page 83 — Part B steps 2 to 5; Part C with Figure 9.1.3;
+Part D; Part E.
+Print page 84 — Part F; Part G; Part H; chemical disposal.
+Print page 85 — 9.2 Pre-lab: questions 1 to 4.
+Print page 86 — 9.3 Data and Report: Table 9.3.1; Table 9.3.2;
+average value and percent error.
+Print page 87 — Calculation work space; Figure 9.3.1, the
+vapor-pressure graph; post-lab question 1.
+Print page 88 — Post-lab questions 2 and 3.
+
+Print page 80
+UNIT 9: EXPERIMENTAL DETERMINATION OF THE IDEAL GAS CONSTANT
+
+Purpose.
+Bullet. To determine the molar volume of carbon dioxide gas at
+room temperature.
+Bullet. To use Dalton's Law of Partial Pressures and the gas
+laws to determine the Ideal Gas Constant, R.
+
+INTRODUCTION
+In this experiment, carbon dioxide gas will be generated from
+the thermal decomposition of sodium bicarbonate, Na H C O 3
+(sodium bicarbonate: one sodium, one hydrogen, one carbon, and
+three oxygens). When solid sodium bicarbonate is heated, it
+decomposes into solid sodium carbonate, water vapor, and carbon
+dioxide gas. You will need to write a balanced chemical equation
+for this reaction.
+
+You will heat a measured sample of sodium bicarbonate until the
+evolution of carbon dioxide is complete. The volume of carbon
+dioxide produced will be determined by measuring the volume of
+water displaced from a flask into a beaker. To complete the
+calculations in this lab, you will determine the theoretical
+moles of carbon dioxide evolved and use them to calculate the
+molar volume of carbon dioxide under laboratory room conditions.
+
+Because the reaction produces water vapor and the gas is
+collected over water, water vapor will be mixed with the carbon
+dioxide gas in the collection flask. The experiment is designed
+so that the total pressure of the gas mixture (carbon dioxide
+and water vapor) equals atmospheric pressure, which you will
+measure using a laboratory barometer. The partial pressure of
+dry carbon dioxide in the flask can be calculated using Dalton's
+Law of Partial Pressures. A chart of the vapor pressure of water
+as a function of temperature is provided at the end of the report
+sheet.
+
+Once the pressure, volume, temperature, and moles of carbon
+dioxide have been established under room conditions, the ideal
+gas law can be used to calculate an experimental value for the
+Ideal Gas Constant, R. This experimental value can be compared
+to the standard value to determine the experimental error.
+
+The experimental apparatus is shown in Figure 9.1.1 in the
+procedure. The sample of sodium bicarbonate is placed in a
+hard-glass test tube connected to a water-filled flask. As carbon
+dioxide gas is generated, it displaces water from the flask into
+a beaker. The volume of water collected in the beaker is equal
+to the volume of gas generated at atmospheric pressure.
+
+Sections of this unit.
+9.1: Experimental Determination of the Ideal Gas Constant —
+Experiment.
+9.2: Experimental Determination of the Ideal Gas Constant —
+Pre-lab.
+9.3: Experimental Determination of the Ideal Gas Constant —
+Data and Report.
+
+This page titled 9: Experimental Determination of the Ideal Gas
+Constant is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 81
+9.1: EXPERIMENTAL DETERMINATION OF THE IDEAL GAS CONSTANT —
+EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Always wear chemical splash goggles and a lab coat in
+the laboratory.
+Bullet. You will be using an open Bunsen burner flame. Keep all
+flammable materials, paper, and hair away from the heat source.
+Bullet. Heated glassware remains hot for an extended period and
+can cause severe burns. Allow the test tube and apparatus to
+cool completely before touching.
+Bullet. Ensure all stopper connections are tight to prevent hot
+gas or pressure build-up leaks.
+
+EQUIPMENT AND CHEMICALS NEEDED
+Table 9.1.1: Materials List. Table: 8 rows by 2 columns,
+including the header row. Column 1 header: Equipment and
+Hardware. Column 2 header: Chemicals and Supplies.
+Row 1. Equipment and Hardware: Ring stand and utility clamp.
+Chemicals and Supplies: Bunsen burner and striker.
+Row 2. Equipment and Hardware: Large hard-glass test tube.
+Chemicals and Supplies: Pinch clamp and rubber tubing.
+Row 3. Equipment and Hardware: 1-hole rubber stopper for test
+tube. Chemicals and Supplies: 400-milliliter beaker.
+Row 4. Equipment and Hardware: Glass tubing assemblies (bent
+glass tubes). Chemicals and Supplies: 250-milliliter graduated
+cylinder.
+Row 5. Equipment and Hardware: 500-milliliter Florence flask
+(or side-arm vacuum flask). Chemicals and Supplies: Thermometer
+or temperature probe.
+Row 6. Equipment and Hardware: 2-hole stopper for Florence
+flask. Chemicals and Supplies: Laboratory barometer.
+Row 7. Equipment and Hardware: Large rubber bulb or pipet pump.
+Chemicals and Supplies: Sodium bicarbonate (Na H C O 3).
+End of Table 9.1.1.
+
+EXPERIMENTAL PROCEDURE
+Part A: Assemble the Apparatus.
+Goal: Establish a continuous, leak-free water siphon between the
+flask and the beaker.
+Step 1. Assemble the gas displacement apparatus as shown in
+Figure 9.1.1. The narration of Figure 9.1.1 stands at the head
+of print page 82, where the figure is printed.
+
+Print page 82
+Figure 9.1.1. Molar Volume apparatus setup. This is a labeled
+diagram of the whole gas-collection setup on a lab bench, read
+from left to right. Every labeled part is named here, with its
+connections and its place in the assembly.
+
+On the far left stands a ring stand: a heavy flat base on the
+bench with a vertical metal rod. A utility clamp, gripping
+sideways from the rod, holds the large hard-glass test tube
+tilted at about forty-five degrees, mouth up and to the right,
+closed end down and to the left. Inside the closed lower end of
+the tube is the sample, labeled "Solid Na H C O 3" (solid sodium
+bicarbonate). Directly under the closed end of the tube, on the
+bench, sits the Bunsen burner, labeled "Bunsen Burner," its blue
+flame touching the bottom of the tube; two curved blue arrows
+around the flame show the tube is heated and turned at the
+sample end.
+
+The mouth of the test tube is closed by its stopper, and a bent
+glass tube leaves that stopper, runs up and across to the right,
+and bends down into the top of the Florence flask. The flask
+stands upright on the bench at the center right of the diagram.
+It is a round-bottomed flask with a narrow neck, labeled
+"Florence Flask (filled with water)": the flask is filled with
+water, shown blue nearly to the neck. Its neck is closed by the
+stopper labeled "2-Hole Stopper," which carries two tubes.
+Through one hole comes the bent glass tube from the test tube,
+ending just below the stopper. Through the second hole goes the
+siphon tube, labeled "Siphon Tube (extends to the bottom of
+flask)": inside the flask this tube runs straight down to
+nearly the bottom of the round bulb, below the water surface.
+
+Outside the flask, the siphon tube bends over and joins the
+yellow rubber delivery hose. On that hose, just outside the
+flask, sits the clamp labeled "Pinch Clamp," which can squeeze
+the hose shut. The hose arcs down to the right and its open end
+reaches deep into the beaker, below the water surface in the
+beaker. The beaker stands on the bench to the right of the
+flask, and the water already in it is labeled "Displaced
+Water." On the far right of the bench stands a tall graduated
+cylinder, upright and empty; it is not labeled in the figure,
+and it is the cylinder used later, in Part G, to measure the
+displaced water.
+
+Assembly order, as the figure and Part A give it: set the ring
+stand and clamp the empty test tube, tilted, above the unlit
+burner. Seat the stoppers: the test tube stopper with its bent
+glass tube, and the flask's 2-hole stopper with the bent tube
+from the test tube in one hole and the siphon tube in the
+other, the siphon tube reaching to the bottom of the flask.
+Connect the rubber hose to the siphon tube outside the flask,
+fit the pinch clamp on the hose, and place the hose end in the
+beaker. Gas made in the test tube travels through the bent tube
+into the flask, pushes water up the siphon tube and out through
+the hose into the beaker, and the water collected in the beaker
+equals the volume of gas produced.
+End of Figure 9.1.1 narration.
+
+Step 2. Fill the flask almost completely to the top with tap
+water and open the pinch clamp on the delivery tubing.
+Step 3. Remove the rubber stopper from the empty test tube.
+
+Figure 9.1.2. Siphon Setup. This is a three-panel step diagram.
+The panels are narrated as a numbered action sequence, in panel
+order; each panel is tied to the procedure step it illustrates.
+
+Panel 1. Prime the siphon (Step 4). On the left of the panel an
+empty test tube hangs in its clamp. At the center, a hand holds
+a green pipet pump, labeled "Green Pipet Pump (on 'inside' of
+stopper)," pressed onto the inside glass tube of the detached
+1-hole stopper, labeled "Detached 1-Hole Stopper." The stopper's
+other side connects by bent glass tubing to the flask, which in
+this panel is drawn as a conical flask filled with water. The
+yellow delivery hose leaves the flask, arcs over, and pours into
+the beaker on the right; a blue arrow in the hose is labeled
+"Water flowing." The caption under the panel reads: Attach the
+pipet pump to the inside glass tube of the detached 1-hole
+stopper. Pump air to force water through the line, completely
+filling the delivery hose. Action 1: with the test tube stopper
+detached, fit the pipet pump to its inside glass tube and pump
+air, forcing water through the line until the delivery hose is
+completely filled and water flows into the beaker.
+
+Panel 2. Leak-test the system (Step 5). A hand at the top,
+labeled "Reinsert Stopper," pushes the test tube stopper back
+into the tilted test tube, which is again connected by bent
+glass tubing to the flask and hose; the beaker stands on the
+right with the hose end in it. A note beside the hose reads
+"Water flow stops immediately," and a note pointing at the
+flask reads "If flow continues, check all seals for leaks!"
+Action 2: reinsert the stopper into the test tube while water
+is still flowing. If the system is airtight, the water flow
+stops at once; if it keeps flowing, check every seal for leaks.
+
+Panel 3. Lock the water column (Step 6). The test tube now
+stands vertical in its clamp at the left, stopper in place and
+connected across to the flask; the hose arcs from the flask
+into the beaker, and a hand at the right squeezes the pinch
+clamp on the hose, labeled "Clamp closed on filled hose." The
+caption under the panel reads: Close the pinch clamp on the
+rubber hose while it is completely filled with water. Do not
+allow the hose to drain. Action 3: close the pinch clamp on the
+rubber hose while the hose is still completely filled with
+water, and do not let the hose drain.
+End of Figure 9.1.2 narration.
+
+Step 4. Using a large pipet pump, gently apply air pressure
+through the test tube stopper until the delivery hose is filled
+with water and flows into the beaker, creating a continuous
+siphon.
+Step 5. Reinsert the stopper into the test tube while water is
+flowing. If the system is airtight, water flow will cease
+immediately. If water continues to flow, a leak is present;
+press all stoppers firmly. Ask your instructor if leaks persist.
+Step 6. Close the pinch clamp on the rubber hose while it
+remains filled with water. Do not drain the hose.
+Step 7. Remove the stopper from the test tube.
+
+Part B: Prepare the Sample and Flask.
+Goal: Prepare the chemical sample and initialize the water
+level in the flask.
+Step 1. Ensure the large test tube is completely clean and dry
+inside.
+Step 2. Accurately weigh approximately 1.20 grams of sodium
+bicarbonate on an analytical balance. Record the exact mass
+in the — (the sentence completes at the head of print page 83).
+
+Print page 83
+Data Table. Transfer the solid into the dry test tube. Do not
+attach the test tube stopper yet.
+Step 3. Fill the 400-milliliter beaker approximately half-full
+with water.
+Step 4. Refill the flask: Open the pinch clamp and raise the
+beaker above the level of the flask so water siphons back into
+the flask. Fill the flask until the water level reaches about
+1 centimeter below the internal glass tubing.
+Step 5. Close the pinch clamp while keeping the hose submerged.
+
+Part C: Equalize Initial System Pressure.
+Goal: Ensure initial internal system pressure matches room
+atmospheric pressure (P atm, the atmospheric pressure).
+
+Figure 9.1.3. Pressure Equalization Procedure. This is a
+two-state schematic with no text labels inside the drawing; it
+shows the flask on the left and the beaker on the right, joined
+by the thick delivery hose arching over from the top of the
+flask down into the beaker. A dashed horizontal line runs
+through both vessels at the height of the water level in the
+flask. In the left-hand state, before equalizing, the beaker
+sits low on the bench and its water level is below the flask's
+level: the dashed line through the beaker is lower than the
+dashed line through the flask, and the hose end is submerged in
+the beaker. A large gray arrow points from the left state to
+the right state. In the right-hand state, the beaker has been
+raised — a gray arrow under it points up — until the water
+level in the beaker is at exactly the same height as the water
+level in the flask: one straight dashed line now passes through
+both water levels. That matching of levels is the whole content
+of the figure: when the two levels are equal, the pressure
+inside the system equals atmospheric pressure. What the figure
+does not show: it does not draw the test tube, the burner, or
+the pinch clamp, and it gives no measurements; the amounts of
+water are drawn approximately half-filling each vessel.
+End of Figure 9.1.3 narration.
+
+Step 1. Seal the System: Firmly press the rubber stopper into
+the test tube containing the sample.
+Step 2. Open the Line: Open the pinch clamp.
+Step 3. Leveling: Manually raise or lower the beaker until the
+water level (meniscus) in the beaker is at the exact same height
+as the water level in the flask (the book cites Figure 9.1.2
+here; the equalization drawing itself is Figure 9.1.3). When
+levels match, internal pressure equals atmospheric pressure.
+Step 4. Lock Pressure: Holding the beaker steady at this height,
+close the pinch clamp.
+
+Part D: Final Setup for Gas Collection.
+Goal: Prepare the beaker for water collection without breaking
+the liquid siphon.
+Step 1. Empty the Beaker: Pour out the water from the beaker.
+Do not dry the inside; residual droplets will not affect
+measurements. Crucial: Keep the rubber hose filled with water.
+Step 2. Position Hose: Place the empty beaker back on the lab
+bench and position the end of the rubber hose deep inside the
+beaker.
+Step 3. Open System: Open the pinch clamp. A small amount of
+water may flow into the beaker or flask until equilibrium is
+reached; do not empty the beaker again.
+
+Part E: Decompose Sodium Bicarbonate.
+Goal: Thermally decompose the sample to generate carbon dioxide
+gas.
+Step 1. Light the Bunsen burner. Gently heat the test tube
+containing the Na H C O 3 by moving the flame back and forth
+along the tube. After 1 minute of gentle heating, apply direct
+heat to the sample.
+Step 2. Observe carbon dioxide evolution as displaced water
+flows into the beaker. Continue strong heating until gas
+evolution ceases completely.
+Step 3. Remove the Bunsen burner flame and allow the entire
+apparatus to cool to room temperature (15 to 20 minutes).
+
+Print page 84
+Part F: Equalize Final System Pressure.
+Goal: Equalize final pressure to ensure collected volume
+reflects gas produced at atmospheric pressure.
+Step 1. Cooling Check: Verify the test tube has cooled
+completely to room temperature. Equalizing while gas is warm
+will introduce significant volume error upon cooling.
+Step 2. Final Leveling: Raise or lower the beaker until the
+water level in the beaker matches the water level in the flask
+exactly.
+Step 3. Final Seal: While keeping the water levels aligned,
+close the pinch clamp to trap the exact volume of displaced
+water at atmospheric pressure. At this point: P total equals
+P of C O 2 plus P of H 2 O, which equals P atm — in words, the
+total pressure equals the partial pressure of carbon dioxide
+plus the partial pressure of water vapor, and that total equals
+atmospheric pressure.
+Step 4. Remove the rubber hose from the beaker.
+
+Part G: Measure Displaced Water and Conditions.
+Goal: Measure displaced water volume, temperature, and
+atmospheric pressure.
+Step 1. Measure the volume of water collected in the beaker
+using a 250-milliliter graduated cylinder. Record this volume
+to the nearest 0.5 milliliters.
+Step 2. Measure and record the temperature of the water in the
+beaker. This corresponds to the gas temperature (T lab, the lab
+temperature) used to look up water vapor pressure.
+Step 3. Read and record the laboratory barometric pressure
+(P atm).
+
+Part H: Repeat for Trial 2.
+Step 1. Clean the test tube, dry it thoroughly, and repeat the
+complete procedure (Parts A through G) with a second sample of
+sodium bicarbonate.
+
+CHEMICAL DISPOSAL
+Bullet. Dispose of solid sodium carbonate residue from the test
+tube in the designated SOLID CHEMICAL WASTE container.
+Bullet. Pour excess water down the laboratory drain. Clean all
+glassware before returning it.
+
+This page titled 9.1: Experimental Determination of the Ideal
+Gas Constant — Experiment is shared under a CC BY 4.0 license
+and was authored, remixed, and/or curated by Vincent Hradil and
+Saadia Khan.
+
+Print page 85
+9.2: EXPERIMENTAL DETERMINATION OF THE IDEAL GAS CONSTANT —
+PRE-LAB
+Name: blank. Date: blank.
+
+PRE-LAB QUESTIONS. These questions are carried as questions.
+The book publishes no answers for them in this unit, and none
+are given here.
+Question 1. Write the balanced chemical equation for the thermal
+decomposition of solid sodium bicarbonate (Na H C O 3) into
+solid sodium carbonate (Na 2 C O 3), water vapor (H 2 O), and
+carbon dioxide gas (C O 2). Include all state symbols.
+Answer space: blank lines.
+Question 2. Explain how Dalton's Law of Partial Pressures
+(P total equals P of C O 2 plus P of H 2 O) is applied in this
+experiment to calculate the partial pressure of dry C O 2 gas
+collected over water.
+Answer space: blank lines.
+Question 3. Why is it necessary to equalize the water level in
+the beaker with the water level in the flask both before heating
+and after cooling before clamping the delivery tube?
+Answer space: blank lines.
+Question 4. A student decomposed 1.150 grams of Na H C O 3 and
+collected 168.5 milliliters of C O 2 over water at 22.0 degrees
+Celsius and an atmospheric pressure of 752.0 millimeters of
+mercury. If the vapor pressure of water at 22.0 degrees Celsius
+is 19.8 millimeters of mercury, calculate the partial pressure
+of dry C O 2 in atmospheres.
+Answer space: blank lines.
+
+This page titled 9.2: Experimental Determination of the Ideal
+Gas Constant — Pre-lab is shared under a CC BY 4.0 license and
+was authored, remixed, and/or curated by Vincent Hradil and
+Saadia Khan.
+• 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+Print page 86
+9.3: EXPERIMENTAL DETERMINATION OF THE IDEAL GAS CONSTANT —
+DATA AND REPORT
+Name: blank. Partner(s): blank. Date: blank.
+
+DATA AND OBSERVATIONS
+Table 9.3.1: Experimental Measurements. Table: 5 rows by
+3 columns, including the header row. Column headers: column 1,
+Experimental Measurement; column 2, First Trial; column 3,
+Second Trial.
+Row 1. Mass of sodium bicarbonate (grams). First Trial: blank —
+record the mass of sodium bicarbonate, in grams. Second Trial:
+blank — record the mass of sodium bicarbonate, in grams.
+Row 2. Volume of displaced water (milliliters). First Trial:
+blank — record the volume of displaced water, in milliliters.
+Second Trial: blank — record the volume of displaced water, in
+milliliters.
+Row 3. Temperature of water / gas, T (degrees Celsius). First
+Trial: blank — record the temperature of the water, which is
+the gas temperature, in degrees Celsius. Second Trial: blank —
+record the temperature of the water, which is the gas
+temperature, in degrees Celsius.
+Row 4. Barometric pressure (atmospheres). First Trial: blank —
+record the barometric pressure, in atmospheres. Second Trial:
+blank — record the barometric pressure, in atmospheres.
+End of Table 9.3.1.
+
+Table 9.3.2: Calculations. Table: 8 rows by 4 columns, including
+the header row. Column headers: column 1, Calculated Value;
+column 2, Calculations; column 3, First Trial; column 4, Second
+Trial.
+Row 1. Calculated Value: Vapor pressure of water at room
+conditions (atmospheres) [see graph below and convert to
+atmospheres]. Calculations: millimeters of mercury, converted,
+to atmospheres. First Trial: blank — record the vapor pressure
+of water at room conditions, in atmospheres. Second Trial:
+blank — record the vapor pressure of water at room conditions,
+in atmospheres.
+Row 2. Calculated Value: Partial pressure of C O 2 at room
+conditions, P (atmospheres). Calculations: P barometer equals
+P of C O 2 plus P of H 2 O — in words, the barometric pressure
+equals the partial pressure of carbon dioxide plus the partial
+pressure of water vapor. First Trial: blank — record the
+partial pressure of carbon dioxide, in atmospheres. Second
+Trial: blank — record the partial pressure of carbon dioxide,
+in atmospheres.
+Row 3. Calculated Value: Volume of carbon dioxide produced, V
+(liters). Calculations: milliliters of C O 2, converted by the
+SI conversion, to liters of C O 2. First Trial: blank — record
+the volume of carbon dioxide produced, in liters. Second Trial:
+blank — record the volume of carbon dioxide produced, in liters.
+Row 4. Calculated Value: Moles of sodium bicarbonate used
+(moles). Calculations: grams of sodium bicarbonate, converted
+by the molar mass, to moles of sodium bicarbonate. First Trial:
+blank — record the moles of sodium bicarbonate used, in moles.
+Second Trial: blank — record the moles of sodium bicarbonate
+used, in moles.
+Row 5. Calculated Value: Moles of carbon dioxide produced, n
+(moles). Calculations: moles of sodium bicarbonate, converted
+by the stoichiometric factor, to moles of C O 2. First Trial:
+blank — record the moles of carbon dioxide produced, in moles.
+Second Trial: blank — record the moles of carbon dioxide
+produced, in moles.
+Row 6. Calculated Value: Temperature of water / gas, T
+(kelvins). Calculations: T in kelvins equals T in degrees
+Celsius plus 273.15. First Trial: blank — record the
+temperature, in kelvins. Second Trial: blank — record the
+temperature, in kelvins.
+Row 7. Calculated Value: Ideal Gas Constant, R (liters times
+atmospheres per mole per kelvin). Calculations: R equals P
+times V, divided by n times T. First Trial: blank — record the
+Ideal Gas Constant, in liters times atmospheres per mole per
+kelvin. Second Trial: blank — record the Ideal Gas Constant,
+in liters times atmospheres per mole per kelvin.
+End of Table 9.3.2.
+
+Average value for the Ideal Gas Constant, R: blank — record the
+average of the two trials.
+Percent error in the Ideal Gas Constant: percent error equals
+(experimental minus actual), divided by actual, times 100
+percent. (Equation 9.3.1.) The result line for percent error
+stands at the head of print page 87.
+
+Print page 87
+Percent error: blank — record the percent error in the Ideal
+Gas Constant.
+
+CALCULATION WORK SPACE: blank — open space for the student's
+calculation work.
+
+Figure 9.3.1. Vapor Pressure of Water versus Temperature
+Reference Chart. This is a data graph. The graph's title is
+"Vapor Pressure of H 2 O." The horizontal axis is Temperature,
+in degrees Celsius, running from 18 to 29 degrees Celsius, with
+a labeled tick at every whole degree. The vertical axis is
+vapor pressure, in millimeters of mercury, running from 15 to
+31 millimeters of mercury, with a labeled tick at every whole
+millimeter and fine gridlines between. One smooth curve is
+plotted. It rises from left to right, gently at first and then
+more steeply: the curve is concave up, so vapor pressure grows
+faster as temperature rises.
+
+Values read from the curve at each whole degree of temperature,
+in millimeters of mercury: at 18 degrees, about 15.5; at 19
+degrees, about 16.5; at 20 degrees, about 17.5; at 21 degrees,
+about 18.7; at 22 degrees, about 19.8; at 23 degrees, about
+21.1; at 24 degrees, about 22.4; at 25 degrees, about 23.8; at
+26 degrees, about 25.2; at 27 degrees, about 26.7; at 28
+degrees, about 28.3; at 29 degrees, about 30.0. Readings from
+the printed curve are good to about half a millimeter of
+mercury; the curve itself is the source, and no finer precision
+can be determined from it. Check: the book's pre-lab question 4
+states the vapor pressure of water at 22.0 degrees Celsius as
+19.8 millimeters of mercury, and the curve at 22 degrees reads
+the same 19.8, so the curve and the book's stated value agree.
+
+How to use the chart, as the report sheet directs: find the
+measured water temperature on the horizontal axis, read the
+vapor pressure off the curve in millimeters of mercury, then
+convert to atmospheres for Table 9.3.2 (divide millimeters of
+mercury by 760 to get atmospheres).
+End of Figure 9.3.1 narration.
+
+POST-LAB QUESTIONS. These questions are carried as questions.
+The book publishes no answers for them in this unit, and none
+are given here.
+Question 1. Identify two distinct potential sources of
+experimental error in this setup and explain specifically how
+each error would affect your calculated Ideal Gas Constant, R
+(whether it would cause the calculated value to be falsely high
+or low).
+Answer space: blank lines.
+
+Print page 88
+Question 2. If the experiment were performed on a day with a
+significantly higher room temperature, explain how this would
+affect the volume of water displaced, assuming the mass of
+Na H C O 3 remains identical. Justify your response using gas
+laws.
+Answer space: blank lines.
+Question 3. In addition to water displacement, describe two
+alternative laboratory methods for measuring the volume of gas
+generated in a chemical reaction. Outline one major advantage
+and one disadvantage of each method.
+Answer space: blank lines.
+
+This page titled 9.3: Experimental Determination of the Ideal
+Gas Constant — Data and Report is shared under a CC BY 4.0
+license and was authored, remixed, and/or curated by Vincent
+Hradil and Saadia Khan.
+• 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+DISCLOSURES — WHAT THIS UNIT EDITION CARRIES, WHAT WAS CHECKED, AND WHAT COULD NOT BE TRANSFERRED
+Carried: the complete Unit 9 — opening page, 9.1 Experiment
+(Parts A through H, all 30 procedure steps in order, the safety
+precautions box, the chemical disposal box, and Table 9.1.1),
+9.2 Pre-lab (all 4 questions, carried as questions; the book
+publishes no Unit 9 answer key and none was invented), and 9.3
+Data and Report (Tables 9.3.1 and 9.3.2 with every blank spoken
+as a blank, the percent-error equation 9.3.1, and all 3 post-lab
+questions, carried as questions). All four figures carry spoken
+narrations at their printed sites: Figure 9.1.1 (labeled
+apparatus), Figure 9.1.2 (three-panel siphon steps, narrated as
+a numbered action sequence), Figure 9.1.3 (pressure
+equalization schematic), and Figure 9.3.1 (the vapor-pressure
+curve, read from its labeled axes, with a standalone figure
+MP3). The unit's safety prose (11 sentences) is carried at its positions.
+Print-page markers stand at all nine boundaries, folios 80 to
+88, and one verified MP3 per print page is provided.
+
+Verification: figure narrations were written from the printed
+figures themselves (the printed pages and the figures' own images), not
+from descriptions of them. The vapor-pressure curve was
+cross-checked against the book's own stated value at 22 degrees
+Celsius (19.8 millimeters of mercury — agreement). The balanced
+decomposition the introduction asks the student to write —
+2 Na H C O 3 gives Na 2 C O 3 plus H 2 O plus C O 2 — balances
+on every element; it is recorded here as a check only, because pre-lab question 1 asks the student to write it,
+and the edition carries that question unanswered. Every page's recording was checked against the text before this edition was released.
+
+Not transferred, and why: (1) The vapor-pressure curve's exact
+values between its labeled ticks cannot be determined from the
+printed graph more precisely than about half a millimeter of
+mercury; the narration says so and gives whole-degree readings
+only. (2) Figure 9.1.3 carries no labels or measurements in the
+print; its narration describes only what the drawing shows and
+states that limit. (3) The graduated cylinder in Figure 9.1.1 is
+unlabeled in the print; the narration names it as unlabeled and
+ties it to Part G by the procedure text, not by the figure.
+(4) In Part C step 3 the book cites "Figure 9.1.2" where the
+equalization drawing is printed as Figure 9.1.3; the edition
+carries the book's citation and flags the discrepancy in place
+rather than silently correcting it. (5) Two small wording
+apparatus notes: where a printed sentence is split by a page
+boundary (Part B step 2, and the percent-error line), the
+edition keeps the book's words and the page marker does the
+joining. Nothing else in the unit was omitted: recurring
+instructions are carried at every occurrence, and no prose was
+compressed.
+END OF UNIT 9 TEST EDITION.

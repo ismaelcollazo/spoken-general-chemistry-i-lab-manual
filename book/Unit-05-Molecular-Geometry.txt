@@ -1,0 +1,252 @@
+
+========================================================================
+UNIT 5
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 5
+Molecular Geometry
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Unit 5 (print pages 43 to 51) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. This unit keeps your place as you listen: at every part boundary and every step boundary the narration announces the
+part name and step number (for example, "Part A, step 1"), and
+every numbered procedure step is also provided as an individual
+audio segment in Audio/Steps, named by unit, part, and step, so
+a student can jump to and repeat a single step without replaying
+the whole page. This unit's procedure has a single part, Part A,
+with five steps; the edition's step numbering is the printed
+numbering. A step that refers back to an earlier step or part is
+narrated with its target announced in words at the reference
+point. The unit's one figure (Figure 5.1.1, the VSEPR electron
+domain and molecular geometries grid) is narrated in full at its
+site, and is also provided as a standalone figure MP3 that opens
+with the figure's designation. The grid exists in print only as
+an image; its narration is read from the printed page, and every
+geometry name and bond angle it prints is carried; the cells the
+grid leaves empty are spoken as empty. Blank spaces in the
+printed data tables are spoken as blanks, with what the student
+records in each one; nothing a student is meant to measure or
+determine is filled in. The pre-lab and post-lab questions are
+carried as questions — the book publishes no answer key for
+them, and none is given here.
+
+PAGE INDEX — UNIT 5 (print page to section)
+Print page 43 — Unit 5 opening page: purpose; introduction;
+sections of this unit.
+Print page 44 — 5.1 Experiment: safety precautions; equipment
+and chemicals needed (Table 5.1.1, Materials List);
+experimental procedure, Part A, steps 1 to 5; Figure 5.1.1,
+VSEPR electron domain and molecular geometries.
+Print page 45 — 5.1 continued: single-bonded central atoms
+(Table 5.1.2, Central Atom Ball Selection Guide); multiple
+bonds; terminal atoms; 5.1 license footer.
+Print page 46 — 5.2 Pre-lab: name and date lines; pre-lab
+questions 1 to 4.
+Print page 47 — 5.2 license footer lines only (the printed
+page carries no further content).
+Print page 48 — 5.3 Data and Report: name, partners, and date
+lines; data and observations; Table 5.3.1, Group 1 modeling
+data; Table 5.3.2, Group 2 modeling data, begins.
+Print page 49 — Table 5.3.2 concluded; Table 5.3.3, Group 3
+modeling data; Table 5.3.4, Group 4 modeling data, caption.
+Print page 50 — Table 5.3.4, Group 4 modeling data, grid;
+Table 5.3.5, Group 5 modeling data.
+Print page 51 — Post-lab questions 1 to 3; 5.3 license footer.
+
+Print page 43
+UNIT 5: MOLECULAR GEOMETRY
+
+PURPOSE
+Bullet. To use molecular modeling kits to build three-dimensional representations of covalent molecules and polyatomic ions.
+Bullet. To apply Valence Shell Electron Pair Repulsion (VSEPR) theory to determine electron domain geometries, molecular geometries, and bond angles.
+Bullet. To determine central atom hybridization, count lone pairs, and predict overall molecular polarity.
+
+INTRODUCTION
+Understanding molecular geometry is essential for predicting the physical and chemical properties of molecules, including boiling points, solubilities, and chemical reactivity. In this laboratory exercise, you will utilize molecular modeling kits to construct three-dimensional representations of small molecules and polyatomic ions. By examining these physical models, you will determine electron domain and molecular geometries, identify central atom hybridization, and evaluate whether a molecule possesses an overall dipole moment (polar vs. nonpolar).
+
+This hands-on approach reinforces concepts from Valence Shell Electron Pair Repulsion (VSEPR) theory and valence bond hybridization, offering a concrete visual framework to bridge two-dimensional Lewis structures with three-dimensional molecular architecture.
+
+Sections of this unit.
+5.1: Molecular Geometry - Experiment.
+5.2: Molecular Geometry - Pre-lab.
+5.3: Molecular Geometry - Data and Report.
+
+This page titled 5: Molecular Geometry is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 44
+5.1: MOLECULAR GEOMETRY - EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Be cautious when assembling and disassembling plastic molecular models to avoid pinching fingers or damaging flexible connectors.
+Bullet. Keep small model components inside storage containers when not in use.
+
+EQUIPMENT AND CHEMICALS NEEDED
+
+Table 5.1.1: Materials List. Table: 2 rows by 1 column. The column header is: Equipment. The first row is the header row; the row follows.
+Row 1. Equipment: Molecular modeling kits (with rigid and flexible connectors).
+
+EXPERIMENTAL PROCEDURE
+
+Part A: Build Molecular Models.
+Part A, step 1. Determine the total number of valence electrons and draw the complete Lewis structure for each assigned molecule or polyatomic ion.
+Part A, step 2. Apply VSEPR theory to identify the number of electron domains around the central atom, determine the electron domain geometry, central atom hybridization, number of lone pairs, and molecular geometry (Figure 5.1.1).
+
+Figure 5.1.1. VSEPR Electron Domain and Molecular Geometries. The figure is a grid. Its first column gives the number of electron regions around the central atom: 2, 3, 4, 5, and 6. Its remaining five columns are headed, in order: Electron region geometries: 0 lone pair; 1 lone pair; 2 lone pairs; 3 lone pairs; 4 lone pairs. Each filled cell holds a sketch of a central atom, labeled E, bonded to terminal atoms, labeled X, with lone pairs drawn as pairs of dots, and below the sketch the geometry's name and its bond angle. The cells are read here row by row; a cell the grid leaves empty is spoken as empty.
+Row for 2 electron regions. 0 lone pairs: Linear, bond angle 180 degrees. 1 lone pair: empty. 2 lone pairs: empty. 3 lone pairs: empty. 4 lone pairs: empty.
+Row for 3 electron regions. 0 lone pairs: Trigonal planar, bond angle 120 degrees. 1 lone pair: Bent or angular, bond angle less than 120 degrees. 2 lone pairs: empty. 3 lone pairs: empty. 4 lone pairs: empty.
+Row for 4 electron regions. 0 lone pairs: Tetrahedral, bond angle 109 degrees. 1 lone pair: Trigonal pyramid, bond angle less than 109 degrees. 2 lone pairs: Bent or angular, bond angle much less than 109 degrees (the grid prints a double less-than sign). 3 lone pairs: empty. 4 lone pairs: empty.
+Row for 5 electron regions. 0 lone pairs: Trigonal bipyramid, bond angles 120 degrees in the equatorial plane and 90 degrees to the axial positions. 1 lone pair: Sawhorse or seesaw, bond angles less than 120 degrees and less than 90 degrees. 2 lone pairs: T-shape, bond angle less than 90 degrees. 3 lone pairs: Linear, bond angle 180 degrees. 4 lone pairs: empty.
+Row for 6 electron regions. 0 lone pairs: Octahedral, bond angle 90 degrees. 1 lone pair: Square pyramid, bond angles less than 90 degrees. 2 lone pairs: Square planar, bond angle 90 degrees. 3 lone pairs: T-shape, bond angle less than 90 degrees. 4 lone pairs: Linear, bond angle 180 degrees.
+End of Figure 5.1.1 narration.
+
+Part A, step 3. Determine whether the molecule is polar or nonpolar based on individual bond dipoles and three-dimensional molecular symmetry.
+Part A, step 4. Construct the 3D model using the modeling kit. Capture a photo or sketch the model showing all atoms, bonds, and electron pairs.
+Part A, step 5. Model Assembly Rules: Do not select the central atom ball based on the color key in the kit lid. Instead, select the central ball based on the total number of electron domains surrounding the central atom. Pay close attention to hole geometry!
+
+Print page 45
+Single-Bonded Central Atoms:
+Use Table 5.1.2 to select the appropriate central atom sphere. Use short, rigid connectors for single covalent bonds.
+
+Table 5.1.2: Central Atom Ball Selection Guide. Table: 6 rows by 2 columns. The two column headers are: Electron Domains; Required Hole Geometry. The first row is the header row; the rows follow, in order.
+Row 1. Electron Domains: 2. Required Hole Geometry: Linear (use a 6-hole octahedral ball and utilize opposite holes).
+Row 2. Electron Domains: 3. Required Hole Geometry: Trigonal planar (use a 5-hole trigonal bipyramidal ball, leaving axial holes empty).
+Row 3. Electron Domains: 4. Required Hole Geometry: Tetrahedral (4 holes at 109.5 degrees).
+Row 4. Electron Domains: 5. Required Hole Geometry: Trigonal bipyramidal (5 holes: 3 equatorial at 120 degrees, 2 axial at 90 degrees).
+Row 5. Electron Domains: 6. Required Hole Geometry: Octahedral (6 holes at 90 degrees).
+
+Multiple Bonds:
+For double or triple bonds, select a central sphere that accommodates additional holes for multiple connectors. Use long, flexible springs for double and triple bonds, bending them to connect into the same terminal atom sphere.
+
+Terminal Atoms:
+Select terminal atom spheres of consistent color for each element type (e.g., white with 1 hole for hydrogen, red with 2 holes for oxygen, green/halogen with 1 hole for chlorine/fluorine).
+
+This page titled 5.1: Molecular Geometry - Experiment is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 46
+5.2: MOLECULAR GEOMETRY - PRE-LAB
+
+Name: blank — write your name. Date: blank — write the date.
+
+PRE-LAB QUESTIONS
+Pre-lab question 1. What is Valence Shell Electron Pair Repulsion (VSEPR) theory? Explain how it is applied to predict electron domain geometry and molecular geometry from a Lewis structure. (Answer space: blank lines follow in the print.)
+Pre-lab question 2. How do you determine the total number of valence electrons for a neutral molecule versus a polyatomic anion or cation? How does this count guide the placement of single bonds, octets, and lone pairs? (Answer space: blank lines follow in the print.)
+Pre-lab question 3. Distinguish between electron domain geometry and molecular geometry. Explain why the presence of lone pairs on a central atom alters the molecular geometry and reduces ideal bond angles. (Answer space: blank lines follow in the print.)
+Pre-lab question 4. Explain how to determine whether a polyatomic molecule is polar or nonpolar. Describe how electronegativity differences (bond dipoles) and molecular symmetry combine to dictate overall net dipole moment. (Answer space: blank lines follow in the print.)
+
+Print page 47
+This page titled 5.2: Molecular Geometry - Pre-lab is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+Print page 48
+5.3: MOLECULAR GEOMETRY - DATA AND REPORT
+
+Name: blank — write your name. Partner(s): blank — write your partner or partners' names. Date: blank — write the date.
+
+DATA AND OBSERVATIONS
+
+Group 1 Modeling Data.
+Table 5.3.1: VSEPR Data, Lewis Structures, and 3D Model Sketches – Group 1. Table: 5 rows by 10 columns. The ten column headers are: Formula; Total Valence e minus; Electron Domains; ED Geometry; Central Atom Hybridization; Lone Pairs (Central); Molecular Geometry; Polar / Nonpolar; Lewis Structure; 3D Model Sketch. The first row is the header row; the rows follow, in order. Every cell after the formula is a blank for the student to fill.
+Row 1. Formula: C H 4. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 2. Formula: P H 3. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 3. Formula: S O 3. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 4. Formula: B Cl 3. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+
+Group 2 Modeling Data.
+Table 5.3.2: VSEPR Data, Lewis Structures, and 3D Model Sketches – Group 2. Table: 5 rows by 10 columns. The ten column headers are: Formula; Total Valence e minus; Electron Domains; ED Geometry; Central Atom Hybridization; Lone Pairs (Central); Molecular Geometry; Polar / Nonpolar; Lewis Structure; 3D Model Sketch. The first row is the header row; the rows follow, in order. Every cell after the formula is a blank for the student to fill. This table begins on this print page and continues on print page 49.
+Row 1. Formula: C O. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Table 5.3.2 continues on print page 49.
+
+Print page 49
+Table 5.3.2: VSEPR Data, Lewis Structures, and 3D Model Sketches – Group 2, continued from print page 48. Table: 5 rows by 10 columns. The ten column headers are: Formula; Total Valence e minus; Electron Domains; ED Geometry; Central Atom Hybridization; Lone Pairs (Central); Molecular Geometry; Polar / Nonpolar; Lewis Structure; 3D Model Sketch.
+Row 2. Formula: H 2 S. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 3. Formula: P Cl 5. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 4. Formula: S F 4. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+
+Group 3 Modeling Data.
+Table 5.3.3: VSEPR Data, Lewis Structures, and 3D Model Sketches – Group 3. Table: 5 rows by 10 columns. The ten column headers are: Formula; Total Valence e minus; Electron Domains; ED Geometry; Central Atom Hybridization; Lone Pairs (Central); Molecular Geometry; Polar / Nonpolar; Lewis Structure; 3D Model Sketch. The first row is the header row; the rows follow, in order. Every cell after the formula is a blank for the student to fill.
+Row 1. Formula: Br F 3. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 2. Formula: Xe F 2. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 3. Formula: S F 6. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 4. Formula: I F 5. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+
+Group 4 Modeling Data.
+Table 5.3.4: VSEPR Data, Lewis Structures, and 3D Model Sketches – Group 4. The grid of Table 5.3.4 is printed on print page 50.
+
+Print page 50
+Table 5.3.4: VSEPR Data, Lewis Structures, and 3D Model Sketches – Group 4 (its caption is printed on print page 49). Table: 5 rows by 10 columns. The ten column headers are: Formula; Total Valence e minus; Electron Domains; ED Geometry; Central Atom Hybridization; Lone Pairs (Central); Molecular Geometry; Polar / Nonpolar; Lewis Structure; 3D Model Sketch. The first row is the header row; the rows follow, in order. Every cell after the formula is a blank for the student to fill.
+Row 1. Formula: Xe F 4. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 2. Formula: C O 3, 2 minus. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 3. Formula: N O 3, 1 minus. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 4. Formula: O F 2. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+
+Group 5 Modeling Data.
+Table 5.3.5: VSEPR Data, Lewis Structures, and 3D Model Sketches – Group 5. Table: 5 rows by 10 columns. The ten column headers are: Formula; Total Valence e minus; Electron Domains; ED Geometry; Central Atom Hybridization; Lone Pairs (Central); Molecular Geometry; Polar / Nonpolar; Lewis Structure; 3D Model Sketch. The first row is the header row; the rows follow, in order. Every cell after the formula is a blank for the student to fill.
+Row 1. Formula: S Cl 2. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 2. Formula: C 2 H 6. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 3. Formula: C 2 H 4. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+Row 4. Formula: C 2 H 2. Total Valence e minus: blank. Electron Domains: blank. ED Geometry: blank. Central Atom Hybridization: blank. Lone Pairs (Central): blank. Molecular Geometry: blank. Polar / Nonpolar: blank. Lewis Structure: blank. 3D Model Sketch: blank.
+
+Print page 51
+POST-LAB QUESTIONS
+Post-lab question 1. Explain how VSEPR theory predicts electron domain geometries versus molecular geometries. Identify any specific molecules modeled where electron domain geometry differed from molecular geometry and detail why lone pairs cause this distinction. (Answer space: blank lines follow in the print.)
+Post-lab question 2. For molecules identified as polar, describe how individual bond dipoles and molecular geometry combine to produce a net dipole moment. Explain why highly symmetric molecules containing polar bonds (such as S F 6 or C Cl 4) are nonpolar overall. (Answer space: blank lines follow in the print.)
+Post-lab question 3. Reflect on your experience constructing 3D physical models versus drawing 2D paper Lewis structures. How did building physical models improve your visual understanding of expanded octets and non-planar geometries (such as seesaw, T-shaped, or square pyramidal)? (Answer space: blank lines follow in the print.)
+
+This page titled 5.3: Molecular Geometry - Data and Report is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+SOURCE NOTES (defects in the printed book, carried as printed and flagged here and in place; none has been silently filled or fixed)
+D-1. Print page 47 carries only license footer lines (the 5.2
+footer and the stray credit line below); the rest of the page
+is blank answer space for the pre-lab questions of print
+page 46. Carried exactly.
+D-2. Print pages 47 and 51 also print, after their own section
+footers, the stray credit line "Bullet. 2.3: Determination of
+an Equilibrium Constant - Data and Report by Vince Hradil is
+licensed CC BY 4.0." — a credit for a different unit's section
+(the same stray credit line appears in Units 2, 3, and 4). Carried at its
+pages.
+D-3. Table 5.3.2 is split across print pages 48 and 49 (its
+first row on page 48, its remaining three rows on page 49
+under a repeated header row). Carried as one table; the break
+is announced at the break.
+D-4. Table 5.3.4's caption is printed at the foot of print
+page 49 while its grid is printed on print page 50. Carried
+as one table; the placement is announced at the caption.
+D-5. Typeset elements the print PDF's text layer drops, read from the printed pages and carried in words: the
+Figure 5.1.1 number in Part A step 2 and in the figure's
+caption; the Table 5.1.2 number in the Single-Bonded Central
+Atoms paragraph; and post-lab question 2's two example
+formulas, S F 6 and C Cl 4.
+D-6. Figure 5.1.1 prints the tetrahedral bond angle as 109
+degrees; Table 5.1.2 prints the tetrahedral hole angle as
+109.5 degrees. Both are carried exactly as printed; the
+difference is the book's own and is not resolved here.
+
+DISCLOSURES
+This unit was converted in full from the printed book: opening page, 5.1 Experiment (the unit's single part, Part A, all 5
+procedure steps in order, both equipment tables), 5.2 Pre-lab
+(all 4 questions), and 5.3 Data and Report (all five group
+data tables in full, all 3 post-lab
+questions). Every safety-bearing sentence (the two bullets of the print page 44 SAFETY
+PRECAUTIONS box) is carried at its procedural position.
+Figure 5.1.1, the VSEPR geometry grid, exists in print only
+as an image; it is narrated at its site from the printed
+page, every filled cell's geometry name and bond angle
+carried and every empty cell spoken as empty, and it also
+ships as a standalone figure MP3. Its names were cross-checked
+against the geometry names the book itself uses in post-lab
+question 3 (seesaw, T-shaped, square pyramidal) and against
+the geometry names the 5.3 tables ask students to supply;
+no conflict was found. No numeric result stated in the book
+was found to recompute in this unit: the book states no worked
+result; its printed numbers are the grid's bond angles and
+Table 5.1.2's hole angles, carried exactly (their one overlap,
+the tetrahedral angle, is the book's own 109 degrees in the
+grid against 109.5 degrees in Table 5.1.2 — see D-6). Every page's recording was checked against the text before this edition was released.

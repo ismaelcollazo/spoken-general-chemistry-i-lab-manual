@@ -1,0 +1,261 @@
+
+========================================================================
+UNIT 4
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 4
+Food Dye Chromatography
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Unit 4 (print pages 35 to 42) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. This unit keeps your place as you listen: at every part boundary and every step boundary the narration announces the
+part name and step number (for example, "Part A, step 1"), and
+every numbered procedure step is also provided as an individual
+audio segment in Audio/Steps, named by unit, part, and step, so
+a student can jump to and repeat a single step without replaying
+the whole page. Steps are numbered continuously across the
+unit's five parts (Part A steps 1 to 2, Part B step 3, Part C
+steps 4 to 7, Part D steps 8 to 9, Part E steps 10 to 14); the
+printed procedure restarts its numbering in each part, and the
+continuous count is this edition's place-keeping device. A step
+that refers back to an earlier step or part is narrated with its
+target announced in words at the reference point. The unit's
+three figures (Figure 4.1.1, the spotted paper template;
+Figure 4.1.2, the rolled and stapled paper cylinder; and
+Figure 4.2.1, the example paper chromatogram) are narrated in
+full at their sites, and each is also provided as a standalone
+figure MP3 that opens with the figure's designation. Blank
+spaces in the printed data tables are spoken as blanks, with
+what the student records in each one; nothing a student is
+meant to measure is filled in. The pre-lab and post-lab
+questions are carried as questions — the book publishes no
+answer key for them, and none is given here.
+
+PAGE INDEX — UNIT 4 (print page to section)
+Print page 35 — Unit 4 opening page: purpose; introduction;
+the retardation factor (R f) and equation 4.1; sections of
+this unit.
+Print page 36 — 4.1 Experiment: safety precautions; equipment
+and chemicals needed (Table 4.1.1, Materials List);
+experimental procedure, Part A, steps 1 to 2; Part B, step 3
+(Table 4.1.2, Standard FD and C Food Dyes, begins).
+Print page 37 — Table 4.1.2 concluded; Part C, steps 4 to 7;
+Part D, steps 8 to 9; Figure 4.1.1, spotted paper ready for
+rolling; Part E, step 10.
+Print page 38 — Figure 4.1.2, spotted paper rolled and
+stapled; Part E, steps 11 to 14; equation 4.1.1; chemical
+disposal; 4.1 license footer.
+Print page 39 — 4.2 Pre-lab: name and date lines; pre-lab
+questions 1 to 3; Figure 4.2.1, example paper chromatogram.
+Print page 40 — 4.2 license footer lines only (the printed
+page carries no further content).
+Print page 41 — 4.3 Data and Report: name, partners, and date
+lines; data and observations; Table 4.3.1, Standard Dye
+Mobility Data; Table 4.3.2, Candy Dye Identification Data.
+Print page 42 — Post-lab questions 1 to 4; 4.3 license footer.
+
+Print page 35
+UNIT 4: FOOD DYE CHROMATOGRAPHY
+
+PURPOSE
+Bullet. To use paper chromatography to separate and characterize common food dyes by measuring their R f values.
+Bullet. To analyze the synthetic dyes extracted from candy coatings and identify them by direct comparison to known standards.
+
+INTRODUCTION
+Most substances encountered in daily life are mixtures rather than pure compounds. Similarly, chemical compounds synthesized in laboratories often contain impurities such as reaction byproducts or unreacted starting materials. Consequently, a central focus in chemistry is the development of techniques to separate, isolate, and identify the components of complex mixtures.
+
+Separation techniques exploit differences in physical properties among mixture components. For example, filtration separates substances in different physical states (such as insoluble solids from liquids), centrifugation utilizes differences in density, and distillation takes advantage of variations in boiling points. In this experiment, paper chromatography will be used to separate and analyze synthetic food dyes.
+
+All chromatographic methods involve three essential components:
+1. Analyte: The mixture to be separated.
+2. Mobile phase: A liquid or gas solvent that carries the analyte through the system.
+3. Stationary phase: A porous solid or supported liquid film that interacts with the analyte components to differential degrees.
+
+Separation occurs because different components of the analyte mixture interact to varying degrees with both the stationary phase and the mobile phase. Components that interact more strongly with the stationary phase move more slowly, whereas components that favor the mobile phase move more rapidly. Paper chromatography is a specific type of partition/adsorption chromatography that utilizes cellulose paper as the stationary phase. The sample mixture is spotted near the bottom edge of the paper, which is then suspended upright in a covered developing tank containing a small volume of the mobile phase.
+
+Capillary action draws the liquid mobile phase up the paper. As the solvent front advances past the sample spot, the components partition between the paper fibers and the migrating solvent. The separation is complete when the solvent front approaches the top edge of the paper.
+
+The relative mobility of each separated spot is quantified by calculating its retardation factor (R f): R f equals D dye divided by D solvent (equation 4.1), where D dye is the distance traveled by the center of the dye spot from the origin line, and D solvent is the total distance traveled by the mobile phase solvent front from the origin line. Under specified experimental conditions (stationary phase paper, mobile phase solvent composition, and temperature), the R f value is a characteristic property of a compound used for identification.
+
+Sections of this unit.
+4.1: Food Dye Chromatography - Experiment.
+4.2: Food Dye Chromatography - Pre-lab.
+4.3: Food Dye Chromatography - Data and Report.
+
+This page titled 4: Food Dye Chromatography is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 36
+4.1: FOOD DYE CHROMATOGRAPHY - EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Synthetic food dyes can stain skin and clothing. Handle with care and clean up spills immediately.
+Bullet. Ethanol is flammable. Keep extraction solvents away from hot plates, sparks, and open flames.
+Bullet. Handle capillary tubes, scissors, and glass stirring rods carefully to prevent cuts or puncture injuries.
+
+EQUIPMENT AND CHEMICALS NEEDED
+
+Table 4.1.1: Materials List. Table: 6 rows by 2 columns. The two column headers are: Equipment and Supplies; Chemicals and Reagents. The first row is the header row; the rows follow, in order.
+Row 1. Equipment and Supplies: 600-milliliter beaker and watch glass (or plastic wrap). Chemicals and Reagents: 0.10 percent sodium chloride (aqueous) developing mobile phase.
+Row 2. Equipment and Supplies: Chromatography paper (16 centimeters by 8 centimeters). Chemicals and Reagents: 50/50 ethanol/water extraction solvent.
+Row 3. Equipment and Supplies: Porcelain spot plate and wooden toothpicks (or capillary tubes). Chemicals and Reagents: Standard FD and C Food Dyes (Blue 1, Blue 2, Green 3, Red 3, Red 40, Yellow 5, Yellow 6).
+Row 4. Equipment and Supplies: Test tubes (13 by 100 millimeters) and test tube rack. Chemicals and Reagents: M and M's candies (assorted colors).
+Row 5. Equipment and Supplies: 30-centimeter metric ruler, pencil, scissors, and stapler. Chemicals and Reagents: Deionized water.
+
+EXPERIMENTAL PROCEDURE
+
+Part A: Prepare the Developing Tank and Paper.
+Part A, step 1. Pour 25 milliliters of the 0.10 percent sodium chloride (aqueous) mobile phase into a clean 600-milliliter beaker. Cover the beaker tightly with a watch glass or plastic wrap. Ensure the liquid depth is less than 1.0 centimeter from the bottom of the beaker. Keep the chamber covered at all times so that the vapor space becomes fully saturated with solvent vapor.
+Part A, step 2. Obtain a 16 centimeter by 8 centimeter sheet of chromatography paper. Using a pencil and ruler, draw a light horizontal origin line 1.5 centimeters from the bottom long edge of the paper. Mark evenly spaced tick marks along this origin line where spots will be. Calculate the distance between spots by dividing the width, 16 centimeters, by the number of spots required plus one. See the image below (Figure 4.1.1, on print page 37). Do not fold or staple the paper yet.
+
+Part B: Prepare the Standard Food Dyes.
+Part B, step 3. Dispense 1 drop of each standard FD and C dye solution into separate wells of a clean porcelain spot plate:
+
+Table 4.1.2: Standard FD and C Food Dyes. Table: 8 rows by 3 columns. The three column headers are: Label; FD and C Dye Name; Common Chemical Name. The first row is the header row; the rows follow, in order. This table begins on this print page and continues on print page 37.
+Row 1. Label: B1. FD and C Dye Name: FD and C Blue No. 1. Common Chemical Name: Brilliant Blue FCF.
+Row 2. Label: B2. FD and C Dye Name: FD and C Blue No. 2. Common Chemical Name: Indigo Carmine.
+Row 3. Label: G3. FD and C Dye Name: FD and C Green No. 3. Common Chemical Name: Fast Green FCF.
+Table 4.1.2 continues on print page 37.
+
+Print page 37
+Table 4.1.2: Standard FD and C Food Dyes, continued from print page 36. Table: 8 rows by 3 columns. The three column headers are: Label; FD and C Dye Name; Common Chemical Name.
+Row 4. Label: R3. FD and C Dye Name: FD and C Red No. 3. Common Chemical Name: Erythrosine.
+Row 5. Label: R40. FD and C Dye Name: FD and C Red No. 40. Common Chemical Name: Allura Red AC.
+Row 6. Label: Y5. FD and C Dye Name: FD and C Yellow No. 5. Common Chemical Name: Tartrazine.
+Row 7. Label: Y6. FD and C Dye Name: FD and C Yellow No. 6. Common Chemical Name: Sunset Yellow FCF.
+
+Part C: Extract Dyes from Candy Coatings.
+Part C, step 4. Place 3 M and M's candies of a single color into a clean test tube.
+Part C, step 5. Add just enough 50/50 ethanol/water extraction solvent to cover the candies and swirl gently to dissolve the outer colored shell.
+Part C, step 6. Decant the concentrated dye solution into an empty well of your spot plate as soon as the outer coating dissolves, before the inner chocolate layer begins to melt or expose.
+Part C, step 7. Repeat this extraction procedure for other candy colors as assigned by your instructor. (This repeats the extraction of Part C, steps 4 to 6, for each new candy color.)
+
+Part D: Spot the Chromatography Paper.
+Part D, step 8. Using a clean toothpick or capillary tube for each sample, apply a tiny drop of each standard dye solution onto its designated mark on the pencil origin line. Keep spot diameters smaller than 2 millimeters. Allow spots to dry completely, then reapply 4 to 5 times to build concentrated, compact sample spots. Label the dye abbreviation below each spot in pencil.
+Part D, step 9. Spot the extracted candy dye solutions onto the remaining origin marks. Because candy extracts are more dilute, reapply 10 to 15 times, allowing full drying between applications to maintain small spot diameters.
+
+Figure 4.1.1. Spotted paper, ready for rolling. The figure shows a flat rectangular sheet of chromatography paper drawn in landscape orientation. A double-headed arrow across the top is labeled: Width: 16 centimeters. A double-headed arrow down the right side is labeled: Height: 8 centimeters. Near the bottom of the sheet a horizontal line runs the width of the paper; a label at the left reads: Origin Line: 1.5 centimeters from bottom edge, with a double-headed vertical arrow showing that distance from the bottom edge up to the line. On the origin line stand thirteen small colored spots in a row, evenly spaced, each labeled below the line, in order from left to right: B1, B2, G3, R3, R40, Y5, Y6, Red, Green, Blue, Yellow, Orange, Brown. The first seven labels are the standard dyes of Table 4.1.2; the last six are the candy colors of Table 4.3.2. Nothing else is drawn on the paper. End of Figure 4.1.1 narration.
+
+Part E: Develop and Analyze the Chromatogram.
+Part E, step 10. Once all origin spots are thoroughly dry, roll the chromatography paper into a cylinder with the spots on the outside. Staple the top and bottom edges together, ensuring the paper edges do not touch across the seam (a 2 to 3 millimeter gap prevents edge effect distortion).
+
+Print page 38
+Figure 4.1.2. Spotted paper, rolled and stapled, ready to be developed. The figure shows the chromatography paper of Figure 4.1.1 rolled into a tall open cylinder standing upright, the spotted side facing outward. The two vertical edges meet at the front of the cylinder but do not touch: a handwritten label with an arrow reads: 2 to 3 millimeter gap (edges must not touch!). Near the top, a horizontal staple crosses the seam; its label reads: Top staple. Near the bottom, a second horizontal staple crosses the seam; its label reads: Bottom staple. Along the bottom of the cylinder the origin line is visible with its colored spots; the labels B1, B2, and G3 are readable at the left of the seam and Orange and Brown at the right. End of Figure 4.1.2 narration.
+
+Part E, step 11. Carefully place the paper cylinder upright into the developing beaker. Ensure the liquid level is below the pencil origin line. Quickly cover the beaker with the watch glass.
+Part E, step 12. Allow the mobile phase to rise until the solvent front is within 1 to 2 centimeters of the top edge.
+Part E, step 13. Remove the chromatogram, lay it flat on a paper towel, and immediately mark the solvent front line with a pencil. Measure and record the total solvent front distance (D solvent) in millimeters.
+Part E, step 14. Circle each resolved spot with a pencil. Mark a horizontal line through the center of the highest-density region for each spot. Measure the distance from the origin line to the center of each spot (D dye) in millimeters. Calculate R f values using: R f equals D dye divided by D solvent (equation 4.1.1).
+
+CHEMICAL DISPOSAL
+Bullet. Dispose of extracted candy solutions and spent chromatography paper in the designated laboratory waste containers.
+
+This page titled 4.1: Food Dye Chromatography - Experiment is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 39
+4.2: FOOD DYE CHROMATOGRAPHY - PRE-LAB
+
+Name: blank line. Date: blank line.
+
+PRE-LAB QUESTIONS
+Pre-lab question 1. Compare and contrast the roles of the stationary phase and the mobile phase in chromatographic separations. Explain how differing chemical affinities for these two phases cause mixture components to separate. (Answer space: blank lines follow in the print.)
+Pre-lab question 2. Identify the specific materials serving as the stationary phase and the mobile phase in this laboratory procedure. (Answer space: blank lines follow in the print.)
+Pre-lab question 3. A student developed the paper chromatogram shown below for four standard dyes (Figure 4.2.1). Calculate the R f value for each dye spot. Show your work clearly for each calculation.
+
+Figure 4.2.1. Example paper chromatogram. The figure shows one vertical rectangular strip of chromatography paper inside a black border. At the bottom, a horizontal line crosses the strip; a dot on that line is labeled, with an arrow: Initial Spot, and the words Initial Spot stand below the line. Near the top, a wavy horizontal line crosses the strip; above it the words Solvent Front stand at the top left, with an arrow pointing down to the wavy line. Between the initial spot line and the solvent front, four colored spots stand in a single vertical column above the initial spot, in order from top to bottom: first (highest, nearest the solvent front) a small blue oval; second a larger green round spot; third an orange vertical oval; fourth (lowest, nearest the initial spot) a small red oval. The figure prints no ruler, no scale, and no distances: the R f values for these four spots are not printed anywhere in the book, and they can only be obtained by measuring the printed figure itself with a ruler (distance from the initial spot line to each spot, divided by the distance from the initial spot line to the solvent front). No measured values are supplied in this edition. End of Figure 4.2.1 narration.
+(Answer space: blank lines follow in the print.)
+
+Print page 40
+This page titled 4.2: Food Dye Chromatography - Pre-lab is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+Source note: print page 40 carries no other content; the rest of the printed page is blank answer space for pre-lab question 3.
+
+Print page 41
+4.3: FOOD DYE CHROMATOGRAPHY - DATA AND REPORT
+
+Name: blank line. Partner(s): blank line. Date: blank line.
+
+DATA AND OBSERVATIONS
+
+Characterization of Standard FD and C Food Dyes.
+Distance solvent front traveled (D solvent): blank, in millimeters.
+
+Table 4.3.1: Standard Dye Mobility Data. Table: 8 rows by 4 columns. The four column headers are: Standard Dye; Observed Color; Distance (D dye, in millimeters); R f Value. The first row is the header row; the rows follow, in order. Every cell after the dye name is a blank for the student to fill.
+Row 1. Standard Dye: FD and C Blue No. 1. Observed Color: blank. Distance (D dye, in millimeters): blank. R f Value: blank.
+Row 2. Standard Dye: FD and C Blue No. 2. Observed Color: blank. Distance (D dye, in millimeters): blank. R f Value: blank.
+Row 3. Standard Dye: FD and C Green No. 3. Observed Color: blank. Distance (D dye, in millimeters): blank. R f Value: blank.
+Row 4. Standard Dye: FD and C Red No. 3. Observed Color: blank. Distance (D dye, in millimeters): blank. R f Value: blank.
+Row 5. Standard Dye: FD and C Red No. 40. Observed Color: blank. Distance (D dye, in millimeters): blank. R f Value: blank.
+Row 6. Standard Dye: FD and C Yellow No. 5. Observed Color: blank. Distance (D dye, in millimeters): blank. R f Value: blank.
+Row 7. Standard Dye: FD and C Yellow No. 6. Observed Color: blank. Distance (D dye, in millimeters): blank. R f Value: blank.
+
+Characterization of Dyes Extracted from M and M's Candies.
+Distance solvent front traveled (D solvent): blank, in millimeters.
+
+Table 4.3.2: Candy Dye Identification Data. Table: 7 rows by 5 columns. The five column headers are: M and M Shell Color; Separated Spot Color(s); Distance(s) (D dye, in millimeters); Calculated R f value(s); Identified FD and C Dye(s). The first row is the header row; the rows follow, in order. Every cell after the shell color is a blank for the student to fill; the Red, Yellow, Green, Orange, and Brown rows each carry two blank lines per cell in the print, and the Blue row carries one.
+Row 1. M and M Shell Color: Red. Separated Spot Color(s): two blanks. Distance(s) (D dye, in millimeters): two blanks. Calculated R f value(s): two blanks. Identified FD and C Dye(s): two blanks.
+Row 2. M and M Shell Color: Yellow. Separated Spot Color(s): two blanks. Distance(s) (D dye, in millimeters): two blanks. Calculated R f value(s): two blanks. Identified FD and C Dye(s): two blanks.
+Row 3. M and M Shell Color: Green. Separated Spot Color(s): two blanks. Distance(s) (D dye, in millimeters): two blanks. Calculated R f value(s): two blanks. Identified FD and C Dye(s): two blanks.
+Row 4. M and M Shell Color: Blue. Separated Spot Color(s): blank. Distance(s) (D dye, in millimeters): blank. Calculated R f value(s): blank. Identified FD and C Dye(s): blank.
+Row 5. M and M Shell Color: Orange. Separated Spot Color(s): two blanks. Distance(s) (D dye, in millimeters): two blanks. Calculated R f value(s): two blanks. Identified FD and C Dye(s): two blanks.
+Row 6. M and M Shell Color: Brown. Separated Spot Color(s): two blanks. Distance(s) (D dye, in millimeters): two blanks. Calculated R f value(s): two blanks. Identified FD and C Dye(s): two blanks.
+
+Print page 42
+POST-LAB QUESTIONS
+Post-lab question 1. Why is a lead pencil used to draw origin and solvent front lines on chromatography paper rather than an ink pen? (Answer space: blank lines follow in the print.)
+Post-lab question 2. Why is it critical to keep initial sample spot diameters small (less than 2 millimeters) when spotting the chromatography paper? (Answer space: blank lines follow in the print.)
+Post-lab question 3. What is the theoretical range of possible values for the retardation factor (R f)? (Answer space: blank lines follow in the print.)
+Post-lab question 4. Discuss the physical trade-offs (advantages and disadvantages) of allowing the mobile phase solvent front to travel a longer distance up the chromatography paper. (Answer space: blank lines follow in the print.)
+
+This page titled 4.3: Food Dye Chromatography - Data and Report is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+SOURCE NOTES (defects in the printed book, carried as printed and flagged here and in place; none has been silently filled or fixed)
+D-1. Print page 40 carries only license footer lines (the 4.2
+footer and the stray credit line below); the rest of the page
+is blank answer space for pre-lab question 3. Carried exactly.
+D-2. Print page 40 also prints, after its own section footer,
+the stray credit line "Bullet. 2.3: Determination of an
+Equilibrium Constant - Data and Report by Vince Hradil is
+licensed CC BY 4.0." — a credit for a different unit's section
+(the same stray credit line appears in Units 2 and 3). Carried at its page.
+D-3. Table 4.1.2 is split across print pages 36 and 37 (rows
+1 to 3 on page 36, rows 4 to 7 on page 37, with the header row
+repeated in the print on page 37). Carried as one table; the
+break is announced at both pages.
+D-4. Figure 4.2.1 (print page 39) prints no ruler, scale, or
+distances, and no R f values for its four spots are printed
+anywhere in the book. Pre-lab question 3 can only be answered
+by measuring the printed figure. The figure narration states
+this limit in place; no measured or estimated value has been
+supplied.
+D-5. The typeset R f formulas (equation 4.1 on print page 35
+and equation 4.1.1 on print page 38) do not survive in the PDF
+text layer; both were read from the printed pages and
+are carried in words at their sites (R f equals D dye divided
+by D solvent).
+
+DISCLOSURES
+This unit was converted in full from the printed book: opening page, 4.1 Experiment (all five parts, all 14 procedure steps
+in order), 4.2 Pre-lab (all 3 questions), and 4.3 Data and
+Report (both data tables in full, all
+4 post-lab questions). Every safety-bearing sentence is carried at its procedural position.
+All three figures are narrated at their sites from the
+printed pages: Figure 4.1.1 and Figure 4.1.2 as apparatus /
+procedure diagrams (every printed
+label and measurement carried), and Figure 4.2.1 as an example
+chromatogram whose spot order and colors are carried exactly
+and whose missing scale is disclosed in place (D-4). No numeric
+result stated in the book was found to recompute in this unit:
+the book states no worked R f result; the only check available
+is internal — Figure 4.1.1's thirteen origin spots match, in
+order, the seven standard dyes of Table 4.1.2 followed by the
+six candy shell colors of Table 4.3.2, and Part A step 2's
+spacing rule (16 centimeters divided by the number of spots
+plus one) gives 16 divided by 14, about 1.14 centimeters
+between the thirteen spots of Figure 4.1.1; both checks agree
+with the print and are not added to the spoken text. Every page's recording was checked against the text before this edition was released.

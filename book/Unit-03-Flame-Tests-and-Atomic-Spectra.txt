@@ -1,0 +1,488 @@
+
+========================================================================
+UNIT 3
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 3
+Flame Tests and Atomic Spectra
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Unit 3 (print pages 27 to 34) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. This unit keeps your place as you listen: at every part boundary and every step boundary the narration announces the
+part name and step number (for example, "Part A, step 1"), and
+every numbered procedure step is also provided as an individual
+audio segment in Audio/Steps, named by unit, part, and step, so
+a student can jump to and repeat a single step without replaying
+the whole page. A step that refers back to an earlier step or
+part is narrated with its target announced in words at the
+reference point. The unit's one figure, Figure 3.3.1, the
+hydrogen atom energy level diagram, is narrated in full at its
+site in post-lab question 3, and is also provided as a
+standalone figure MP3 that opens with the figure's designation.
+Blank spaces in the printed data tables are spoken as blanks,
+with what the student records in each one; nothing a student is
+meant to measure is filled in. The pre-lab and post-lab
+questions are carried as questions — the book publishes no
+answer key for them, and none is given here.
+
+PAGE INDEX — UNIT 3 (print page to section)
+Print page 27 — Unit 3 opening page: purpose; introduction;
+sections of this unit.
+Print page 28 — 3.1 Experiment: safety precautions; equipment
+and chemicals needed (Table 3.1.1, Materials List); experimental
+procedure, Part A, steps 1 to 2; Part B, steps 3 to 6.
+Print page 29 — Chemical disposal.
+Print page 30 — 3.2 Pre-lab: name and date lines; pre-lab
+questions 1 to 4.
+Print page 31 — 3.3 Data and Report: name, partners, and date
+lines; data and observations; Part A flame tests (Table 3.3.1,
+Known Cation Flame Test Observations; Table 3.3.2, Unknown
+Cation Identification); Part B emission spectra (Table 3.3.3,
+Element and Unknown Emission Line Observations, begins).
+Print page 32 — Table 3.3.3 concluded (reflected sunlight;
+unknown A; unknown B); post-lab questions 1 to 3 begin
+(Table 3.3.4, Visible Spectrum Wavelength Ranges).
+Print page 33 — Figure 3.3.1, hydrogen atom energy level
+diagram; post-lab question 3, parts a and b; post-lab
+questions 4 and 5.
+Print page 34 — 3.3 license footer lines only (the printed page
+carries no further content).
+
+Print page 27
+UNIT 3: FLAME TESTS AND ATOMIC SPECTRA
+
+PURPOSE
+Bullet. To examine the relationship between elements, their
+emission spectra, and flame test colors.
+Bullet. To use flame test colors and line spectra observations
+to identify unknown cation substances.
+
+INTRODUCTION
+Atomic emission spectra are unique patterns of light emitted by
+elements when their electrons return to lower energy levels
+after excitation. When energy is supplied to an atom (such as
+heat from a flame or electrical discharge from a high-voltage
+tube), its electrons absorb energy and jump to higher energy
+states. As they transition back to lower energy levels, they
+release energy in the form of electromagnetic radiation
+(light), producing distinct spectral lines. These emission
+spectra act as elemental fingerprints, allowing scientists to
+identify unknown substances. The flame test and spectroscopic
+analysis utilize these principles to determine the presence of
+specific elements based on their characteristic emission colors.
+
+Sections of this unit.
+3.1: Flame Tests and Atomic Spectra - Experiment.
+3.2: Flame Tests and Atomic Spectra - Pre-lab.
+3.3: Flame Tests and Atomic Spectra - Data and Report.
+
+This page titled 3: Flame Tests and Atomic Spectra is shared
+under a CC BY 4.0 license and was authored, remixed, and/or
+curated by Vincent Hradil and Saadia Khan.
+
+Print page 28
+3.1: FLAME TESTS AND ATOMIC SPECTRA - EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Handle all chemicals and open flames with caution. Tie
+back long hair and secure loose clothing.
+Bullet. Work in a well-ventilated area, preferably under a fume
+hood.
+Bullet. Do not directly inhale fumes from the flame tests.
+Bullet. Exercise extreme caution around high-voltage power
+supplies used for gas discharge tubes; turn off power before
+changing tubes.
+
+EQUIPMENT AND CHEMICALS NEEDED
+
+Table 3.1.1: Materials List. Table: 7 rows by 2 columns. The
+two column headers are: Equipment; Chemicals. The first row is
+the header row; the rows follow, in order; an empty cell in the
+printed table is spoken as an empty cell.
+Row 1. Equipment: Bunsen burner, gas tubing, and friction
+striker. Chemicals: 50 percent ethanol/water cation solutions
+(Li plus, Na plus, K plus, Ca two plus, Sr two plus, Ba two
+plus) in spray bottles.
+Row 2. Equipment: Gas discharge tubes (H two, He, N two, Ne,
+Ar). Chemicals: Three unknown cation solutions in spray
+bottles.
+Row 3. Equipment: High-voltage discharge tube power supply.
+Chemicals: Aqueous Heavy Metal Waste container.
+Row 4. Equipment: Handheld spectroscopes. Chemicals: empty
+cell.
+Row 5. Equipment: (Optional) Fiber optic emission spectrometer.
+Chemicals: empty cell.
+Row 6. Equipment: Utility clamp and tape. Chemicals: empty
+cell.
+End of Table 3.1.1: Materials List.
+
+EXPERIMENTAL PROCEDURE
+
+Part A: Perform Flame Tests
+Part A, step 1. Set up a Bunsen burner inside a fume hood and
+ignite it. Adjust the gas and air valves to produce a clear
+flame with a blue inner cone. Very gently mist a small amount
+of each aqueous ethanolic salt solution into the hottest region
+of the flame (the tip of the inner blue cone). Note: Spraying
+too strongly will extinguish the flame; if this occurs, turn
+off the gas before carefully relighting the burner. Record your
+observations for all known salts.
+Part A, step 2. Test and identify ALL three unknown salt
+solutions using the same procedure (that is, using the flame
+test procedure of Part A, step 1). Record flame colors and
+determine the identity of each unknown by comparing its flame
+color to the known cation standards.
+
+Part B: Analyze Emission Spectra
+Part B, step 3. The instructor will set up several gas
+discharge tube stations using high-voltage power supplies.
+Part B, step 4. Visual / Handheld Spectroscope Observation:
+Observe each discharge tube using a handheld spectroscope.
+Record the overall perceived color and draw or note the
+positions of the dominant color lines observed on the
+wavelength scale. Alternatively, capture a photograph through
+the spectroscope eyepiece.
+Part B, step 5. Fiber Optic Spectrometer Observation
+(Optional): Align the fiber optic probe near each discharge
+tube to collect the light spectrum. Use a utility clamp to hold
+the fiber optic cable stationary during data acquisition.
+Part B, step 6. Observe the emission spectrum of each unknown
+gas tube and identify the element by comparing spectral lines
+to the known gas standards (that is, to the known gas spectra
+observed in Part B, steps 4 and 5).
+
+Print page 29
+CHEMICAL DISPOSAL
+Bullet. Collect any excess chemical solutions or run-off in the
+designated AQUEOUS HEAVY METAL WASTE container. Do not pour
+heavy metal solutions down the sink drain.
+
+This page titled 3.1: Flame Tests and Atomic Spectra -
+Experiment is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 30
+3.2: FLAME TESTS AND ATOMIC SPECTRA - PRE-LAB
+
+Name: blank — write your name. Date: blank — write the date.
+
+PRE-LAB QUESTIONS
+These questions are carried as questions. The book publishes no
+answers for them in this unit, and none are given here. Each
+printed answer line is spoken as a blank, with what the student
+writes in it.
+
+Question 1. What are three measurable properties or
+characteristics used to define electromagnetic radiation
+(light)? Blank — write your answer.
+Question 2. State the wavelength range (in nanometers, nm)
+corresponding to the visible region of the electromagnetic
+spectrum. Blank — write your answer.
+Question 3. Provide one example of electromagnetic radiation
+that falls outside the visible spectrum and cannot be detected
+by the human eye. Blank — write your example.
+Question 4. Distinguish between an absorption spectrum and an
+emission spectrum. Explain the electronic processes occurring
+in an atom during each process. Blank — write your explanation.
+
+This page titled 3.2: Flame Tests and Atomic Spectra - Pre-lab
+is shared under a CC BY 4.0 license and was authored, remixed,
+and/or curated by Vincent Hradil and Saadia Khan.
+• 2.3: Determination of an Equilibrium Constant - Data and
+Report by Vince Hradil is licensed CC BY 4.0.
+
+Print page 31
+3.3: FLAME TESTS AND ATOMIC SPECTRA - DATA AND REPORT
+
+Name: blank — write your name. Partner(s): blank — write your
+partner or partners' names. Date: blank — write the date.
+
+DATA AND OBSERVATIONS
+
+Part A: Flame Tests
+
+Table 3.3.1: Known Cation Flame Test Observations. Table: 7
+rows by 3 columns. The three column headers are: Cation;
+Observation (Flame Color); Image / Sketch Reference. The first
+row is the header row; the rows follow, in order; each blank is
+spoken as a blank, with what the student records in it.
+Row 1. Cation: Li plus. Observation (Flame Color): blank —
+record the flame color observed. Image / Sketch Reference:
+blank — record the image or sketch reference.
+Row 2. Cation: Na plus. Observation (Flame Color): blank —
+record the flame color observed. Image / Sketch Reference:
+blank — record the image or sketch reference.
+Row 3. Cation: K plus. Observation (Flame Color): blank —
+record the flame color observed. Image / Sketch Reference:
+blank — record the image or sketch reference.
+Row 4. Cation: Ca two plus. Observation (Flame Color): blank —
+record the flame color observed. Image / Sketch Reference:
+blank — record the image or sketch reference.
+Row 5. Cation: Sr two plus. Observation (Flame Color): blank —
+record the flame color observed. Image / Sketch Reference:
+blank — record the image or sketch reference.
+Row 6. Cation: Ba two plus. Observation (Flame Color): blank —
+record the flame color observed. Image / Sketch Reference:
+blank — record the image or sketch reference.
+End of Table 3.3.1: Known Cation Flame Test Observations.
+
+Table 3.3.2: Unknown Cation Identification. Table: 4 rows by 4
+columns. The four column headers are: Unknown ID; Observed
+Flame Color; Image / Sketch Reference; Identified Cation. The
+first row is the header row; the three rows that follow are
+blank throughout — one row for each of the three unknown salt
+solutions of Part A, step 2.
+Row 1. Unknown ID: blank — write the unknown ID. Observed Flame
+Color: blank — record the flame color observed. Image / Sketch
+Reference: blank — record the image or sketch reference.
+Identified Cation: blank — write the identified cation.
+Row 2. Unknown ID: blank — write the unknown ID. Observed Flame
+Color: blank — record the flame color observed. Image / Sketch
+Reference: blank — record the image or sketch reference.
+Identified Cation: blank — write the identified cation.
+Row 3. Unknown ID: blank — write the unknown ID. Observed Flame
+Color: blank — record the flame color observed. Image / Sketch
+Reference: blank — record the image or sketch reference.
+Identified Cation: blank — write the identified cation.
+End of Table 3.3.2: Unknown Cation Identification.
+
+Part B: Emission Spectra
+
+Table 3.3.3: Element and Unknown Emission Line Observations.
+Table: 9 rows by 3 columns. The three column headers are:
+Element / Sample; Overall Color; Dominant Spectral Lines (in
+nanometers) / Notes. The first row is the header row; the rows
+follow, in order; each blank is spoken as a blank, with what
+the student records in it. This table begins on this print page
+and concludes on print page 32; the break is announced where it
+falls.
+Row 1. Element / Sample: Hydrogen (H). Overall Color: blank —
+record the overall color. Dominant Spectral Lines (in
+nanometers) / Notes: blank — record the dominant spectral
+lines, in nanometers, or notes.
+Row 2. Element / Sample: Helium (He). Overall Color: blank —
+record the overall color. Dominant Spectral Lines (in
+nanometers) / Notes: blank — record the dominant spectral
+lines, in nanometers, or notes.
+Row 3. Element / Sample: Nitrogen (N two). Overall Color:
+blank — record the overall color. Dominant Spectral Lines (in
+nanometers) / Notes: blank — record the dominant spectral
+lines, in nanometers, or notes.
+Row 4. Element / Sample: Neon (Ne). Overall Color: blank —
+record the overall color. Dominant Spectral Lines (in
+nanometers) / Notes: blank — record the dominant spectral
+lines, in nanometers, or notes.
+Row 5. Element / Sample: Argon (Ar). Overall Color: blank —
+record the overall color. Dominant Spectral Lines (in
+nanometers) / Notes: blank — record the dominant spectral
+lines, in nanometers, or notes.
+Table 3.3.3 continues on print page 32.
+
+Print page 32
+Table 3.3.3: Element and Unknown Emission Line Observations
+(continued from print page 31). The three column headers are:
+Element / Sample; Overall Color; Dominant Spectral Lines (in
+nanometers) / Notes.
+Row 6. Element / Sample: Reflected Sunlight. Overall Color:
+blank — record the overall color. Dominant Spectral Lines (in
+nanometers) / Notes: blank — record the dominant spectral
+lines, in nanometers, or notes.
+Row 7. Element / Sample: Unknown A. Overall Color: blank —
+record the overall color. Dominant Spectral Lines (in
+nanometers) / Notes: blank — record the dominant spectral
+lines, in nanometers, or notes.
+Row 8. Element / Sample: Unknown B. Overall Color: blank —
+record the overall color. Dominant Spectral Lines (in
+nanometers) / Notes: blank — record the dominant spectral
+lines, in nanometers, or notes.
+End of Table 3.3.3: Element and Unknown Emission Line
+Observations.
+
+POST-LAB QUESTIONS
+These questions are carried as questions. The book publishes no
+answers for them in this unit, and none are given here. Each
+printed answer line is spoken as a blank, with what the student
+writes in it.
+
+Question 1. When a rubidium salt is heated in a flame, a photon
+of light with an energy of 3.8 times ten to the negative 19
+joules is emitted. Based on this value and Table 3.3.4, what
+flame color is expected for rubidium? Show your wavelength
+calculation (E equals h c divided by lambda) and explain your
+reasoning. (h equals 6.626 times ten to the negative 34 joule
+seconds, c equals 3.00 times ten to the eighth meters per
+second.)
+
+Table 3.3.4: Visible Spectrum Wavelength Ranges. Table: 2 rows
+by 6 columns. The first row gives the approximate wavelength,
+in nanometers, at the head of each color's column; the second
+row gives the color. The columns follow, in order.
+Column 1. Wavelength: approximately 400 nanometers. Color:
+Violet.
+Column 2. Wavelength: approximately 450 nanometers. Color:
+Blue.
+Column 3. Wavelength: approximately 550 nanometers. Color:
+Green.
+Column 4. Wavelength: approximately 580 nanometers. Color:
+Yellow.
+Column 5. Wavelength: approximately 600 nanometers. Color:
+Orange.
+Column 6. Wavelength: approximately 650 nanometers. Color:
+Red.
+End of Table 3.3.4: Visible Spectrum Wavelength Ranges.
+Blank — write your calculation and explanation.
+
+Question 2. Visible light of distinct colors is emitted by
+excited hydrogen atoms in a discharge tube. Explain how these
+specific spectral line wavelengths are accounted for by the
+Bohr model of the atom. Blank — write your explanation.
+
+Question 3. Consider the energy level diagram of the hydrogen
+atom according to the Bohr model (Figure 3.3.1 — the figure
+itself stands on print page 33, where it is narrated in full):
+Parts a and b of this question stand on print page 33.
+
+Print page 33
+Figure 3.3.1. Hydrogen atom energy level diagram. The diagram
+is a vertical energy scale, labeled E, with an arrow pointing
+upward: energy increases upward. Six horizontal lines stand on
+the scale, one for each energy level of the hydrogen atom, each
+labeled at the right with its energy, in joules, and its level
+number n. From the bottom of the scale to the top, the levels
+are: n equals 1, energy negative 2.18 times ten to the negative
+18 joules — the lowest line, standing far below the others;
+n equals 2, energy negative 5.45 times ten to the negative 19
+joules; n equals 3, energy negative 2.42 times ten to the
+negative 19 joules; n equals 4, energy negative 1.36 times ten
+to the negative 19 joules; n equals 5, energy negative 8.72
+times ten to the negative 20 joules; and at the top, n equals
+infinity, energy 0.0 joules. The gaps between neighboring
+levels shrink as n grows, and the gap between n equals 1 and
+n equals 2 is by far the largest on the scale.
+Every value just spoken is printed as a label on the diagram
+itself; nothing has been read from the lines' positions beyond
+the printed labels and the upward energy arrow. End of Figure
+3.3.1 narration.
+
+Question 3 (continued from print page 32).
+Part a. Is light absorbed or emitted when an electron undergoes
+a transition from n equals 5 to n equals 3? Blank — write your
+answer.
+Part b. Calculate the wavelength, in nanometers (nm), of the
+light associated with the n equals 5 to n equals 3 transition.
+Show all steps. Blank — write your calculation.
+
+Question 4. Which of the following electronic transitions in a
+hydrogen atom emits radiation of shorter wavelength? Explain
+your reasoning in terms of energy differences.
+Part a. Electronic transition from n equals 4 to n equals 1.
+Part b. Electronic transition from n equals 4 to n equals 3.
+Blank — write your answer and explanation.
+
+Question 5. A typical microwave oven operates at a radiation
+wavelength of 12.2 centimeters.
+Part a. Calculate the frequency (in hertz) and energy (in
+joules) of a single microwave photon. Blank — write your
+calculation.
+Part b. Calculate the total number of photons required to
+deliver 132.6 kilojoules of energy (the energy needed to heat
+473 grams of water from 26 degrees Celsius to 93 degrees
+Celsius). Blank — write your calculation.
+
+This page titled 3.3: Flame Tests and Atomic Spectra - Data and
+Report is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 34
+This page titled 3.3: Flame Tests and Atomic Spectra - Data and
+Report is shared under a CC BY 4.0 license and was authored,
+remixed, and/or curated by Vincent Hradil and Saadia Khan.
+• 2.3: Determination of an Equilibrium Constant - Data and
+Report by Vince Hradil is licensed CC BY 4.0.
+
+SOURCE NOTES — UNIT 3 (defects in the printed book, flagged here and in place)
+D-1. Print pages 30 and 34 carry, after their own section footer
+lines, the stray line "• 2.3: Determination of an Equilibrium
+Constant - Data and Report by Vince Hradil is licensed CC BY
+4.0." — a different unit's credit line, printed on these pages
+by the book's compiler (the same kind of stray line as the one flagged in Unit 9). Carried
+at the ends of both pages, exactly as printed; not corrected.
+D-2. Print page 34 carries only its license footer lines in the
+print PDF and no other content. Carried exactly as printed;
+nothing supplied to fill it.
+D-3. Table 3.3.3 (Element and Unknown Emission Line
+Observations) is split by the print page break: its header and
+rows 1 to 5 stand on print page 31 and its header repeats with
+rows 6 to 8 on print page 32. The edition carries it as one
+table, with the break announced at the end of print page 31 and
+the continuation announced at the head of print page 32; no row
+is added, dropped, or reordered.
+D-4. Post-lab question 3 begins at the foot of print page 32,
+but the figure it names (Figure 3.3.1) and its parts a and b
+stand on print page 33. The edition carries the question's
+opening on print page 32 with its target announced, and the figure narration and parts a and b on print page
+33 under a "(continued from print page 32)" heading; no
+question text is moved or reworded.
+
+DISCLOSURES — WHAT THIS UNIT EDITION CARRIES, WHAT WAS CHECKED, AND WHAT COULD NOT BE TRANSFERRED
+Carried: the complete Unit 3 — opening page (purpose and the
+introduction in full, including the excitation and emission
+passages); 3.1 Experiment (all four safety-precaution bullets;
+Table 3.1.1, Materials List, in full, 7 rows by 2 columns, with
+its three printed empty cells spoken as empty cells; all 6
+procedure steps in order across Parts A and B, each announced by part and step,
+with step 2's "same procedure" reference and step 6's
+comparison reference narrated with their targets announced);
+the chemical disposal bullet in full; 3.2 Pre-lab (all 4
+questions, as questions — no key exists in the book and none
+was invented); 3.3 Data and Report (all five titled tables
+in full — Table 3.1.1 is counted with
+3.1 above; in 3.3: Table 3.3.1, Known Cation Flame Test
+Observations, 7 rows by 3 columns; Table 3.3.2, Unknown Cation
+Identification, 4 rows by 4 columns; Table 3.3.3, Element and
+Unknown Emission Line Observations, 9 rows by 3 columns carried
+across its print page break; Table 3.3.4, Visible Spectrum
+Wavelength Ranges, 2 rows by 6 columns — with every blank
+spoken as a blank and every printed value carried exactly); the
+unit's one figure, Figure 3.3.1, narrated at its site from its
+own printed labels (all six level energies carried exactly);
+and all 5 post-lab questions as questions, with every printed
+quantity, formula, and constant spoken in words. The unit's safety prose (6 items) is carried at its positions. Print-page markers stand at all eight
+boundaries, folios 27 to 34, one verified MP3 per print page is
+provided, every numbered experiment step is also provided as an
+individual step segment in Audio/Steps, and
+Figure 3.3.1 is also provided as a standalone figure MP3
+opening with its designation.
+
+Verification: the book's printed constants and the figure's
+printed level energies were checked for internal consistency: the level energies follow the
+hydrogen pattern E of n equals negative 2.18 times ten to the
+negative 18 joules divided by n squared at every labeled level,
+and the quantities the post-lab questions supply are mutually
+consistent with the formulas they print. These are checks of the
+printed method only — the questions themselves are carried
+unanswered, and no result has been supplied for any of them.
+Every page's recording was checked against the text before this edition was released.
+
+Not transferred, and why: (1) Figure 3.3.1 is a schematic energy
+level diagram, not a data graph backed by a function the engine
+can evaluate; it is narrated in words from its own printed
+labels under Rules 12 and 13, and the narration states plainly
+that nothing was read from the lines' positions beyond the
+printed labels and the upward energy arrow. The relative spacing
+of the lines is described only in the qualitative terms the
+printed labels themselves support. (2) Print page 34 carries
+only its license footer lines in the print PDF and no other
+content; the page is carried exactly as printed, and its page
+audio is those footer lines alone. (3) Nothing else in the unit
+was omitted: the license footer lines, including the "• 2.3:
+Determination of an Equilibrium Constant - Data and Report by
+Vince Hradil is licensed CC BY 4.0." line printed on folios 30
+and 34, are carried at the ends of those pages.
+END OF UNIT 3 EDITION.

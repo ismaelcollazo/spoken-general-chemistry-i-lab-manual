@@ -1,0 +1,291 @@
+
+========================================================================
+UNIT 12
+========================================================================
+
+GENERAL CHEMISTRY I LAB MANUAL — SPOKEN EDITION, UNIT 12
+Molar Mass Determination Using Freezing Point Depression
+By Vincent Hradil and Saadia Khan, Triton College (CHM 140).
+Shared under a CC BY 4.0 license. This spoken edition converts
+Unit 12 (print pages 104 to 113) as part of the whole-book conversion. Unit 9 was completed first, on its own, and is included in the whole book unchanged.
+
+HOW THIS EDITION WORKS
+A spoken marker, "Print page N," stands at every print-page
+boundary, using the book's own printed folio numbers, so a
+listener can always find their place against the printed book.
+One MP3 per print page is provided in Audio/Pages, named
+Print-Page-N.mp3. This unit keeps your place as you listen: at every part boundary and every step boundary the narration announces the
+part name and step number (for example, "Part B, step 1"), and
+every numbered procedure step is also provided as an individual
+audio segment in Audio/Steps, named by unit, part, and step, so
+a student can jump to and repeat a single step without replaying
+the whole page. The printed procedure opens with Part A, the
+Vernier Tech Box's two numbered setup steps, then numbers its
+main steps continuously through Part B (steps 1 to 10) and
+Part C (steps 11 to 15) — the edition keeps the printed
+numbering, announcing the Tech Box steps as Setup steps and
+the part at every main step. Two unnumbered method boxes (the
+Plateau Method and the Break Point Method) are narrated in
+full at their printed positions after steps 9 and 14. A step
+that refers back to earlier steps is narrated with its target
+announced in words at the reference point. The unit's three
+figures (Figure 12.1.1, the experimental setup diagram, and
+Figures 12.1.2 and 12.1.3, the two cooling-curve screen
+images) are narrated in full at their sites, and each is also
+provided as a standalone figure MP3 that opens with the
+figure's designation. Freezing-point symbols are spoken in
+words: delta T f for the freezing-point depression, T f,
+solvent and T f, solution for the two freezing points, K f
+for the molal freezing-point-depression constant. Blank
+spaces in the printed tables are spoken as blanks, with what
+the student records in each one; nothing a student is meant
+to measure is filled in. The pre-lab and post-lab questions
+are carried as questions — the book publishes no answer key
+for them, and none is given here.
+
+PAGE INDEX — UNIT 12 (print page to section)
+Print page 104 — Unit 12 opening page: purpose; introduction
+(equation 12.1); sections of this unit; opening page license
+footer.
+Print page 105 — 12.1 Experiment: safety precautions; equipment
+and chemicals needed (Table 12.1.1, Materials List); Part A,
+Vernier Tech Box setup steps 1 to 2; Part B, step 1.
+Print page 106 — Figure 12.1.1, freezing point depression
+experimental setup; Part B, steps 2 to 9; Vernier Tech Box:
+Plateau Method.
+Print page 107 — Figure 12.1.2, cooling curve for pure lauric
+acid; Part B, step 10; Part C, steps 11 to 14; Vernier Tech
+Box: Break Point Method.
+Print page 108 — Figure 12.1.3, solution cooling curve; Part C,
+step 15; chemical disposal; 12.1 license footer.
+Print page 109 — 12.2 Pre-lab: name and date lines; pre-lab
+questions 1 to 5.
+Print page 110 — 12.2 license footer only.
+Print page 111 — 12.3 Data and Report: name, partners, and
+date lines; data and observations (Table 12.3.1, Experimental
+Measurements); calculations 1 to 3 (begun).
+Print page 112 — Calculations 3 (concluded) to 6; Table
+12.3.2, Summary of Results; post-lab question 1.
+Print page 113 — Post-lab questions 2 to 5; 12.3 license
+footer.
+
+Print page 104
+UNIT 12: MOLAR MASS DETERMINATION USING FREEZING POINT DEPRESSION
+
+PURPOSE
+Bullet. Demonstrate the colligative property of freezing-point depression.
+Bullet. Measure the change in freezing point when a known solute is dissolved in a solvent.
+Bullet. Determine the molar mass of an unknown or known solute experimentally.
+
+INTRODUCTION
+When a nonvolatile solute is dissolved in a solvent, the freezing point of the resulting solution is lower than that of the pure solvent. This physical phenomenon, known as freezing-point depression, is a colligative property. Colligative properties depend exclusively on the total concentration of dissolved solute particles in a solution, rather than the chemical identity of the solute particles themselves.
+The quantitative relationship between freezing-point depression and solution concentration is expressed by the equation:
+Equation 12.1: delta T f equals K f times m.
+Where:
+Bullet. delta T f is the freezing-point depression, defined as the positive difference between the freezing point of the pure solvent (T f, solvent) and that of the solution (T f, solution): delta T f equals T f, solvent minus T f, solution.
+Bullet. K f is the molal freezing-point-depression constant, a property unique to each solvent. In this experiment, lauric acid is the solvent, with an accepted K f of 3.9 degrees Celsius kilograms per mole.
+Bullet. m is the molality of the solution, defined as moles of solute per kilogram of solvent (mol solute / kg solvent).
+This experiment is divided into two parts:
+A. Determining the Freezing Point of Pure Lauric Acid (C H 3 (C H 2) 10 C O O H): The freezing point of the pure solvent is measured experimentally by constructing and analyzing its cooling curve.
+B. Determining the Freezing-Point Depression and Molar Mass of Benzoic Acid (C 6 H 5 C O O H): A precisely weighed mass of benzoic acid is dissolved in a known mass of lauric acid. By comparing the freezing points of the pure solvent and the solution, delta T f is calculated. Using delta T f, K f, and the mass of the solvent, the experimental molar mass of the solute is determined.
+
+Sections of this unit.
+12.1: Molar Mass Determination Using Freezing Point Depression - Experiment.
+12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab.
+12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report.
+
+This page titled 12: Molar Mass Determination Using Freezing Point Depression is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 105
+12.1: MOLAR MASS DETERMINATION USING FREEZING POINT DEPRESSION - EXPERIMENT
+
+SAFETY PRECAUTIONS
+Bullet. Always wear chemical splash goggles and a lab coat in the laboratory.
+Bullet. Exercise extreme caution when handling hot equipment, hot plates, and test tubes containing molten organic compounds.
+Bullet. Avoid direct skin contact with hot lauric acid or benzoic acid, which can cause THERMAL BURNS or mild skin irritation.
+Bullet. Handle all glass test tubes and temperature probes with care to prevent breakage.
+
+EQUIPMENT AND CHEMICALS NEEDED
+
+Table 12.1.1: Materials List. Table: 4 rows by 3 columns. The three column headers are: Hardware & Equipment; Hardware & Equipment; Chemicals & Solvents. The print heads two adjacent columns with the same header, "Hardware & Equipment"; in this narration they are distinguished as the first and second Hardware & Equipment columns. The first row is the header row; the rows follow, in order. One cell is empty in print and is spoken as a blank.
+Row 1. First Hardware & Equipment column: Vernier LabQuest interface. Second Hardware & Equipment column: Ring stand & utility clamp. Chemicals & Solvents: Lauric acid (solvent).
+Row 2. First Hardware & Equipment column: Stainless Steel Temperature Probe. Second Hardware & Equipment column: Large test tubes (25 mm by 150 mm). Chemicals & Solvents: Benzoic acid (solute).
+Row 3. First Hardware & Equipment column: 400-mL beaker (water bath). Second Hardware & Equipment column: Paper towels & wire stirrer. Chemicals & Solvents: Tap water (cooling bath).
+Row 4. First Hardware & Equipment column: Hot plate. Second Hardware & Equipment column: Electronic balance (plus or minus 0.001 grams). Chemicals & Solvents: blank.
+
+EXPERIMENTAL PROCEDURE
+
+Part A: Set Up and Configure Data Collection.
+
+VERNIER TECH BOX: COOLING CURVE SETUP
+Setup step 1. Configure Collection Parameters.
+Bullet. Connect the Stainless Steel Temperature Probe to CH 1 on the LabQuest interface.
+Bullet. Tap Mode on the screen.
+Bullet. Set Duration to 1200 s (20 minutes) and Rate to 1 sample/second.
+Bullet. Tap OK.
+Setup step 2. Adjust Graph Display Axes.
+Bullet. Tap the Y-axis (Temperature) scale values.
+Bullet. Set Top to 100 degrees Celsius and Bottom to 0 degrees Celsius.
+Bullet. This scaling ensures the full phase-change curve is visible without manual scrolling.
+
+Part B: Determine the Freezing Point of Pure Lauric Acid.
+Part B, step 1. Fill a 400-mL beaker with approximately 300 mL of room-temperature tap water (20 to 25 degrees Celsius) and place it on a ring stand setup.
+
+Print page 106
+Figure 12.1.1. Freezing Point Depression Experimental Setup. The figure is a labeled diagram titled "Freezing-Point Depression." A ring stand holds a large test tube — labeled Large Test Tube (25 mm by 150 mm) — by a Utility Clamp, with the tube's lower end immersed in a 400-mL Beaker (Cooling bath) of water on the stand's base; a label notes the Water level higher than acid level, and below, Cooling water bath, 20 to 25 degrees Celsius. The Liquid Lauric Acid (solvent or solution) fills the tube's immersed end. A Stainless Steel Temperature Probe (used to stir) enters the tube from above, with a double arrow and the label Gently move up and down to stir. At the left, the Vernier LabQuest sits on the bench, its screen marked Cooling curve display, cabled to the probe. End of Figure 12.1.1 narration.
+
+Part B, step 2. Obtain a test tube containing melted pure lauric acid from the instructor's hot water bath and clamp it securely using a utility clamp.
+Part B, step 3. Insert the temperature probe into the liquid lauric acid and allow it to equilibrate for 45 seconds. Keep the test tube suspended above the water bath.
+Part B, step 4. Start data collection on the LabQuest interface.
+Part B, step 5. Lower the test tube into the water bath so the water level is higher than the lauric acid level in the tube. If the initial lauric acid temperature drops below 50 degrees Celsius before immersion, return it to the hot bath to remelt.
+Part B, step 6. Gently move the temperature probe up and down in a continuous motion to stir the liquid as it cools. Continue collecting data for 20 minutes.
+Part B, step 7. After data collection is complete, raise the test tube out of the water bath and remove the beaker of water (reserve the water for Part C).
+Part B, step 8. Return the test tube to the hot water bath to melt the solid lauric acid. Do not force the probe out while solid. Once melted, carefully wipe the probe with a paper towel.
+Part B, step 9. Analyze the plateau region on the cooling curve to locate the precise freezing point.
+
+VERNIER TECH BOX: FINDING THE FREEZING POINT
+Pure Solvent (Plateau Method).
+Bullet. Identify the flat, horizontal plateau where temperature remains constant during phase change.
+Bullet. Drag to highlight only the flat plateau region on the graph.
+Bullet. Tap Analyze, then Statistics.
+Bullet. Record the Mean temperature as the freezing point (T f, solvent).
+
+Print page 107
+Figure 12.1.2. Cooling curve for pure lauric acid featuring a constant-temperature freezing plateau. The figure is a LabQuest screen image titled "Pure Lauric Acid Cooling Curve." Its graph plots Temperature, in degrees Celsius, from 30 to 70 on the vertical axis against Time, in seconds, from 0 to 1200 on the horizontal axis. The curve starts near 66 degrees at time zero, falls steeply, and levels into a long flat plateau at about 44 degrees that runs from roughly 210 seconds to roughly 800 seconds; a shaded band marks this stretch "Plateau Region Selected." Past the plateau the curve falls again, reaching about 32 degrees at 1200 seconds. A statistics box at the upper right of the screen reads: Highlight / Statistics. T f, solvent equals 43.8 degrees Celsius. Mean: 43.8 degrees Celsius. Std Dev: 0.12 degrees Celsius. Method note: this narration is read from the printed screen image; the values given are the screen's own printed readouts, and the curve's shape is described from its plotted line — no values are estimated beyond what the screen itself prints. End of Figure 12.1.2 narration.
+
+Part B, step 10. Record the mean plateau temperature as the freezing point of pure lauric acid on your report sheet. Save the LabQuest data file.
+
+Part C: Freezing Point of a Benzoic-Acid/Lauric-Acid Solution.
+Part C, step 11. Obtain a test tube containing a melted mixture of approximately 1.0 g benzoic acid in 8.0 g lauric acid.
+Part C, step 12. Record the exact masses of lauric acid and benzoic acid from the container label or instructor's data log.
+Part C, step 13. Repeat Steps 2 to 8 from Part B to record the cooling curve for the solution.
+Part C, step 14. Identify the freezing point from the solution cooling curve.
+
+VERNIER TECH BOX: FINDING THE FREEZING POINT
+Solution (Break Point Method).
+Bullet. Solutions do not exhibit a flat plateau; the cooling curve continues sloping downward as concentration increases during freezing.
+Bullet. Locate the Break Point: the sharp change in slope where rapid liquid cooling transitions into a shallower freezing line.
+Bullet. Tap that exact break point on the curve to read the freezing temperature (T f, solution).
+
+Print page 108
+Figure 12.1.3. Solution cooling curve showing the break point marking the onset of freezing. The figure is a LabQuest screen image titled "Lauric & Benzoic Acid Solution Cooling Curve." Its graph plots Temperature, in degrees Celsius, from 30 to 70 on the vertical axis against Time, in seconds, from 0 to 1200 on the horizontal axis. The curve starts near 61 degrees at time zero and falls steeply to a dip — labeled "Supercooling Dip (37.5 degrees Celsius)" — at about 210 seconds; it rebounds to a marked point labeled "Break Point (T f, solution equals 39.15 degrees Celsius)," then declines gently along a stretch labeled "Shallower Freezing Line," reaching about 33 degrees at 1200 seconds. A dashed horizontal line marks the break-point temperature across the graph. An analyze box at the upper right of the screen reads: Analyze: Break Point. T f, solution equals 39.15 degrees Celsius. Time: 240 s (4.0 min). Method note: this narration is read from the printed screen image; the values given are the screen's own printed readouts and labels, and the curve's shape is described from its plotted line — no values are estimated beyond what the screen itself prints. End of Figure 12.1.3 narration.
+
+Part C, step 15. Record the break-point temperature as the freezing point of the solution (T f, solution).
+
+CHEMICAL DISPOSAL
+Bullet. Return all test tubes containing lauric acid and lauric-acid/benzoic-acid mixtures to the designated collection rack in the hot water bath. Do not pour organic chemicals down the drain.
+Bullet. Dispose of water bath water into the laboratory sink. Clean all equipment before storing.
+
+This page titled 12.1: Molar Mass Determination Using Freezing Point Depression - Experiment is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+
+Print page 109
+12.2: MOLAR MASS DETERMINATION USING FREEZING POINT DEPRESSION - PRE-LAB
+
+Name: blank line. Date: blank line.
+
+PRE-LAB QUESTIONS
+
+Pre-lab question 1. Define colligative properties and list three specific examples of colligative properties other than freezing-point depression. (Answer space: blank lines follow in the print.)
+Pre-lab question 2. Explain why the addition of a nonvolatile solute causes the freezing point of a solution to be lower than that of the pure solvent. Describe this relationship in terms of chemical potential and particle concentration. (Answer space: blank lines follow in the print.)
+Pre-lab question 3. What is the molal freezing-point-depression constant (K f)? What are its SI units, and what physical factor determines its numerical value? (Answer space: blank lines follow in the print.)
+Pre-lab question 4. Describe how a cooling curve is constructed. How do the cooling curves of a pure solvent and a solution differ, and why does a solution lack a flat horizontal plateau? (Answer space: blank lines follow in the print.)
+Pre-lab question 5. A student dissolves 0.850 g of an unknown nonvolatile nonelectrolyte in 10.00 g of lauric acid (K f equals 3.9 degrees Celsius kilograms per mole). The freezing point of pure lauric acid is 43.80 degrees Celsius and the freezing point of the solution is 39.15 degrees Celsius. Show the complete step-by-step calculation to determine the molar mass of the unknown solute. (Answer space: blank lines follow in the print.)
+
+Print page 110
+This page titled 12.2: Molar Mass Determination Using Freezing Point Depression - Pre-lab is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+Print page 111
+12.3: MOLAR MASS DETERMINATION USING FREEZING POINT DEPRESSION - DATA AND REPORT
+
+Name: blank line. Partner(s): blank line. Date: blank line.
+
+DATA AND OBSERVATIONS
+
+Part A: Freezing Point of Pure Lauric Acid.
+Freezing point of pure lauric acid (T f, solvent): blank line, degrees Celsius.
+
+Part B: Freezing Point of Solution and Mass Data.
+
+Table 12.3.1: Experimental Measurements. Table: 4 rows by 2 columns. The two column headers are: Experimental Measurement; Recorded Value & Units. The first row is the header row; the rows follow, in order. Every value cell is blank for the student to fill.
+Row 1. Mass of lauric acid solvent (g): blank.
+Row 2. Mass of lauric acid solvent (kg): blank.
+Row 3. Mass of benzoic acid solute (g): blank.
+Row 4. Freezing point of benzoic-acid/lauric-acid solution (T f, solution, degrees Celsius): blank.
+
+CALCULATIONS
+Show complete step-by-step calculation setups with units for full credit. Enter your results in Table 12.3.2 below.
+Calculation 1. Calculate Freezing-Point Depression (delta T f): (Answer space: blank lines follow in the print.)
+Calculation 2. Calculate Molality (m) of the Solution: (Answer space: blank lines follow in the print.)
+Calculation 3. Calculate Moles of Benzoic Acid Solute:
+
+Print page 112
+(Answer space: blank lines follow in the print.)
+Calculation 4. Calculate Experimental Molar Mass of Benzoic Acid: (Answer space: blank lines follow in the print.)
+Calculation 5. Calculate Accepted Molar Mass of Benzoic Acid (C 6 H 5 C O O H): (Answer space: blank lines follow in the print.)
+Calculation 6. Calculate Percent Error: (Answer space: blank lines follow in the print.)
+
+Table 12.3.2: Summary of Results. Table: 6 rows by 2 columns. The two column headers are: Calculated Quantity; Calculated Result. The first row is the header row; the rows follow, in order. Every result cell is blank for the student to fill.
+Row 1. Freezing-point depression (delta T f, degrees Celsius): blank.
+Row 2. Molality of solution (m, mol/kg): blank.
+Row 3. Moles of benzoic acid solute (mol): blank.
+Row 4. Experimental molar mass of benzoic acid (g/mol): blank.
+Row 5. Accepted molar mass of benzoic acid (g/mol): blank.
+Row 6. Percent error (%): blank.
+
+POST-LAB QUESTIONS
+
+Post-lab question 1. Identify two specific experimental sources of error in this procedure and explain how each would affect your calculated molar mass (whether it would cause the calculated value to be falsely high or low). (Answer space: blank lines follow in the print.)
+
+Print page 113
+Post-lab question 2. Explain why the plateau region of the pure lauric acid cooling curve represents its freezing point, whereas the solution cooling curve lacks a flat horizontal plateau. (Answer space: blank lines follow in the print.)
+Post-lab question 3. How would selecting a different solvent with a larger molal freezing-point-depression constant (K f) affect the precision of the experimental molar mass determination? (Answer space: blank lines follow in the print.)
+Post-lab question 4. Explain on a molecular level how solute–solvent intermolecular interactions lower the freezing point of a solution compared to the pure solvent. (Answer space: blank lines follow in the print.)
+Post-lab question 5. Describe a practical commercial or industrial application of freezing-point depression (e.g., de-icing roads or automotive antifreeze) and explain the chemical principles involved. (Answer space: blank lines follow in the print.)
+
+This page titled 12.3: Molar Mass Determination Using Freezing Point Depression - Data and Report is shared under a CC BY 4.0 license and was authored, remixed, and/or curated by Vincent Hradil and Saadia Khan.
+Bullet. 2.3: Determination of an Equilibrium Constant - Data and Report by Vince Hradil is licensed CC BY 4.0.
+
+SOURCE NOTES (defects in the printed book, carried as printed and flagged here and in place; none has been silently filled or fixed)
+D-1. Print pages 110 and 113 print, after their own section
+footers, the stray credit line "Bullet. 2.3: Determination of
+an Equilibrium Constant - Data and Report by Vince Hradil is
+licensed CC BY 4.0." — a credit for a different unit's section
+(the same stray credit line appears in Units 2 to 11). Carried at its
+pages.
+D-2. Table 12.1.1 heads two adjacent columns with the same
+header, "Hardware & Equipment." The table is carried as
+printed; the narration distinguishes them as the first and
+second Hardware & Equipment columns so the two can be told
+apart by ear (the same treatment as Unit 7's two "Solutions"
+columns).
+D-3. Typeset elements the print PDF's text layer drops, read from the printed pages and the figures' images and
+carried in words: equation (12.1); the three figures'
+numbers, labels, and — for Figures 12.1.2 and 12.1.3 — the
+LabQuest screens' printed readouts; the Table 12.1.1, 12.3.1,
+and 12.3.2 numbers; and the delta symbols and subscripts
+throughout.
+D-4. Print page 110 carries only its section's license
+footer (and the stray credit line of D-1) — no section
+content. It is carried as its own page, as with Unit 5's
+print page 47.
+
+DISCLOSURES
+This unit was converted in full from the printed book: opening page (including the displayed equation (12.1)), 12.1
+Experiment (Part A's two Tech Box setup steps, Part B steps
+1 to 10 with the Plateau Method box, Part C steps 11 to 15
+with the Break Point Method box, Table 12.1.1 in full, and all three figures narrated at their
+sites — the setup diagram with every printed label, and the
+two LabQuest cooling-curve screen images: each narration states that it is read from the
+printed screen image, carries the screen's own printed
+readouts (Figure 12.1.2: T f, solvent 43.8 degrees Celsius,
+mean 43.8, standard deviation 0.12; Figure 12.1.3: T f,
+solution 39.15 degrees Celsius at 240 seconds, supercooling
+dip 37.5 degrees), and describes the curve's shape from its
+plotted line without estimating values the screen does not
+print), 12.2 Pre-lab (all 5 questions), and 12.3 Data and
+Report (Tables 12.3.1 and 12.3.2 in full, all six calculation prompts, all 4 post-lab
+questions). Every safety-bearing sentence is carried at its procedural position (the four
+bullets of the print page 105 SAFETY PRECAUTIONS box and the
+two bullets of the print page 108 CHEMICAL DISPOSAL box).
+Every page's recording was checked against the text before this edition was released.
