@@ -16,7 +16,7 @@ pre{white-space:pre-wrap;font:inherit}
 <body>
 <div id="bar">
 <h1>General Chemistry I Lab Manual — Spoken Edition</h1>
-<p>Choose a start and end page, then press Play. The pages play back to back. Previous Page and Next Page move within the chosen range. Works offline with the Audio folder beside this file. The full spoken-edition text is embedded below; the section for the page now playing is outlined.</p>
+<p>Choose a start and end page, then press Play. The pages play back to back. Previous Page and Next Page move within the chosen range. If you stop and come back later, this player remembers the page you were on and where in it you stopped — press Resume to pick up there. Works offline with the Audio folder beside this file. The full spoken-edition text is embedded below; the section for the page now playing is outlined.</p>
 <label for="start">Start page</label>
 <select id="start"></select>
 <label for="end">End page</label>
@@ -26,6 +26,7 @@ pre{white-space:pre-wrap;font:inherit}
 <button id="stop" type="button">Stop</button>
 <button id="prev" type="button">Previous Page</button>
 <button id="next" type="button">Next Page</button>
+<button id="resume" type="button" hidden>Resume</button>
 <p id="status" role="status" aria-live="polite">Ready.</p>
 <audio id="player" controls></audio>
 </div>
@@ -6025,19 +6026,42 @@ pages.forEach(function(p,i){startSel.add(new Option(p.label,i));endSel.add(new O
 endSel.value=String(pages.length-1);
 var player=document.getElementById('player'),statusEl=document.getElementById('status');
 var range=[],idx=0,playing=false;
+var LSKEY='genchem1-range-player-v1',pendingSeek=0,lastSave=0;
+function fmt(sec){sec=Math.max(0,Math.round(sec||0));return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');}
+function storePos(t){try{if(range.length){localStorage.setItem(LSKEY,JSON.stringify({page:range[idx],time:t,start:range[0],end:range[range.length-1]}));}}catch(e){}}
+function savePos(){if(isFinite(player.currentTime))storePos(player.currentTime);}
+function clearPos(){try{localStorage.removeItem(LSKEY);}catch(e){}}
 function anchor(label){return 'sec-'+label.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function show(){statusEl.textContent=playing?('Playing '+pages[range[idx]].label+' ('+(idx+1)+' of '+range.length+').'):'Stopped.';
   document.querySelectorAll('section.now').forEach(function(s){s.classList.remove('now');});
   if(playing){var el=document.getElementById(anchor(pages[range[idx]].label));if(el){el.classList.add('now');el.scrollIntoView({block:'start'});}}}
-function load(){player.src='Audio/Pages/'+pages[range[idx]].file;show();}
+function load(){player.src='Audio/Pages/'+pages[range[idx]].file;show();
+  var t=pendingSeek;pendingSeek=0;
+  if(t>0){var onMeta=function(){try{player.currentTime=t;}catch(e){}player.removeEventListener('loadedmetadata',onMeta);};player.addEventListener('loadedmetadata',onMeta);}
+  storePos(t);}
 document.getElementById('play').addEventListener('click',function(){
   var s=parseInt(startSel.value,10),e=parseInt(endSel.value,10);
   if(e<s){var t=s;s=e;e=t;}
   range=[];for(var i=s;i<=e;i++)range.push(i);idx=0;playing=true;load();player.play();});
-document.getElementById('stop').addEventListener('click',function(){playing=false;player.pause();show();});
+document.getElementById('stop').addEventListener('click',function(){playing=false;savePos();player.pause();show();});
 document.getElementById('next').addEventListener('click',function(){if(playing&&idx<range.length-1){idx++;load();player.play();}});
 document.getElementById('prev').addEventListener('click',function(){if(playing){if(idx>0)idx--;load();player.play();}});
-player.addEventListener('ended',function(){if(playing&&idx<range.length-1){idx++;load();player.play();}else if(playing){playing=false;statusEl.textContent='Finished the range.';}});
+player.addEventListener('ended',function(){if(playing&&idx<range.length-1){idx++;load();player.play();}else if(playing){playing=false;clearPos();statusEl.textContent='Finished the range.';}});
+player.addEventListener('timeupdate',function(){var now=Date.now();if(now-lastSave>5000){lastSave=now;savePos();}});
+player.addEventListener('pause',function(){savePos();});
+var resumeBtn=document.getElementById('resume'),saved=null;
+try{saved=JSON.parse(localStorage.getItem(LSKEY)||'null');}catch(e){}
+if(saved&&pages[saved.page]&&((saved.time||0)>2||saved.page>(saved.start||0))){
+  resumeBtn.hidden=false;
+  resumeBtn.textContent='Resume: '+pages[saved.page].label+' at '+fmt(saved.time);
+  statusEl.textContent='Ready. You left off at '+pages[saved.page].label+', '+fmt(saved.time)+' in. Press Resume to continue there.';
+  resumeBtn.addEventListener('click',function(){
+    var s=(typeof saved.start==='number')?saved.start:0,e=(typeof saved.end==='number')?saved.end:pages.length-1;
+    startSel.value=String(s);endSel.value=String(e);
+    range=[];for(var i=s;i<=e;i++)range.push(i);
+    idx=range.indexOf(saved.page);if(idx<0)idx=0;
+    playing=true;pendingSeek=saved.time||0;load();player.play();
+    resumeBtn.hidden=true;});}
 </script>
 </body>
 </html>

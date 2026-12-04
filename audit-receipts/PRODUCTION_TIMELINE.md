@@ -30,6 +30,16 @@ All times are Central Time and are real wall-clock times.
   recordings.
 - **December 3, 6:50–7:20 PM** — A fresh independent audit of the
   whole book: **PASS AT ZERO ERRORS.** No fix run was needed.
+- **December 3, about 9:26 PM** — On the owner's final go, the
+  players gain a memory before publication: the listening page and
+  the offline player now remember where a listener stopped in a
+  recording and offer to resume there, the way the earlier books'
+  player does. With that change in, every guarantee is
+  re-established — all 349 recordings play from the start without
+  error, a sample also plays through in full, the full scan for
+  anything that should not ship comes back clean, the hash list
+  agrees with every file, and the listening page still offers all
+  349 recordings with no dead links. The edition is then published.
 
 **Total elapsed, first order to verdict: 8 days and about
 2½ hours** — including the six-day pause while another book took

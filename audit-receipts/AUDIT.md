@@ -73,7 +73,7 @@ findings: nothing had to be fixed, and no second audit run was needed.
 - Accessible text (this repository's edition) — SHA-256
   `b3cd35e36ac3c91cf32726da41ff0341b6f634992d9e9f6e38d06389652625e2`
 - Listening player (`Play-a-Page-Range.html`) — SHA-256
-  `9b274d63c603d2e1268ccc35b145db3310fab2e1b67344c05f950a4b38a30e37`
+  `e0ef36df405e30047f3d8461e5142a836bcc24c57ce3245eb6378adbc6b91d4b`
 - All 349 recordings — individually hash-listed in
   `COLLECTION_SHA256.csv` in this folder; per-page durations in
   `PAGE_AUDIO_MANIFEST.csv`.

@@ -8,7 +8,9 @@
 <body>
 <h1>General Chemistry I Lab Manual — Spoken Edition</h1>
 <p><i>General Chemistry I Lab Manual</i> by Vincent Hradil and Saadia Khan (Triton College, CHM 140), via LibreTexts — the whole book as accessible text, with a verified recording for every print page, every numbered lab step as its own recording, and every figure narrated in words. Free under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Produced by Accessible Diabetes Technology Consulting (ADTC).</p>
-<p>Pick a unit and press play. Every recording is listed with its length. Page recordings are named by the book's own print page numbers, so a listener can land on the exact page the class is on. Step recordings are for the bench: each one is a single numbered step, announced by unit, part, and step, ready to repeat while your hands are busy. The audio plays from this book's release files; if a player does not start, check your connection and reload. To keep the audio for offline use, download a unit zip from the <a href="https://github.com/ismaelcollazo/spoken-general-chemistry-i-lab-manual/releases">releases page</a> — each zip also carries the offline player.</p>
+<p>Pick a unit and press play. Every recording is listed with its length. Page recordings are named by the book's own print page numbers, so a listener can land on the exact page the class is on. Step recordings are for the bench: each one is a single numbered step, announced by unit, part, and step, ready to repeat while your hands are busy. The audio plays from this book's release files; if a player does not start, check your connection and reload. This page remembers where you stopped in each recording: leave and come back, and pressing play picks up where you left off — a Resume button also appears at the top, naming the recording you were last listening to. To keep the audio for offline use, download a unit zip from the <a href="https://github.com/ismaelcollazo/spoken-general-chemistry-i-lab-manual/releases">releases page</a> — each zip also carries the offline player.</p>
+<p id="resumeBar" hidden><button id="resumeBtn" type="button"></button></p>
+<p id="resumeStatus" role="status" aria-live="polite"></p>
 <h2>Front Matter</h2>
 <p>6 page recordings — 7:46 total. <a href="https://github.com/ismaelcollazo/spoken-general-chemistry-i-lab-manual/releases/download/v1.0-2026-12/General-Chemistry-I-Lab-Manual_Front-Matter.zip">Download this part as a zip</a></p>
 <p>Title page (0:08)<br><audio controls preload="none" src="https://github.com/ismaelcollazo/spoken-general-chemistry-i-lab-manual/releases/download/v1.0-2026-12/Front-Title.mp3"></audio></p>
@@ -411,5 +413,56 @@
 <p>Print page 130 (0:44)<br><audio controls preload="none" src="https://github.com/ismaelcollazo/spoken-general-chemistry-i-lab-manual/releases/download/v1.0-2026-12/Print-Page-130.mp3"></audio></p>
 <p>Print page 131 (4:22)<br><audio controls preload="none" src="https://github.com/ismaelcollazo/spoken-general-chemistry-i-lab-manual/releases/download/v1.0-2026-12/Print-Page-131.mp3"></audio></p>
 <p>Print page 132 (1:40)<br><audio controls preload="none" src="https://github.com/ismaelcollazo/spoken-general-chemistry-i-lab-manual/releases/download/v1.0-2026-12/Print-Page-132.mp3"></audio></p>
+<script>
+(function(){
+  var POSKEY='genchem1-web-pos-v1',LASTKEY='genchem1-web-last-v1';
+  function fmt(sec){sec=Math.max(0,Math.round(sec||0));return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');}
+  function readJSON(k){try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}}
+  function writeJSON(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+  function fileOf(a){var s=a.getAttribute('src')||'';return s.split('/').pop();}
+  function labelOf(a){var p=a.parentNode;if(!p)return fileOf(a);var t=p.textContent||'';return t.replace(/\s*\([0-9]+:[0-9]{2}\)\s*$/,'').trim()||fileOf(a);}
+  var positions=readJSON(POSKEY)||{};
+  var audios=document.querySelectorAll('audio');
+  Array.prototype.forEach.call(audios,function(a){
+    var f=fileOf(a),lastSave=0;
+    a.addEventListener('loadedmetadata',function(){
+      var t=positions[f];
+      if(typeof t==='number'&&t>2&&isFinite(a.duration)&&t<a.duration-3){try{a.currentTime=t;}catch(e){}}
+    });
+    a.addEventListener('timeupdate',function(){
+      var now=Date.now();
+      if(now-lastSave>5000){lastSave=now;positions[f]=a.currentTime;writeJSON(POSKEY,positions);}
+    });
+    a.addEventListener('pause',function(){
+      if(isFinite(a.currentTime)&&a.currentTime>0){positions[f]=a.currentTime;writeJSON(POSKEY,positions);}
+    });
+    a.addEventListener('play',function(){
+      writeJSON(LASTKEY,{file:f,label:labelOf(a)});
+    });
+    a.addEventListener('ended',function(){
+      delete positions[f];writeJSON(POSKEY,positions);
+      var last=readJSON(LASTKEY);if(last&&last.file===f){try{localStorage.removeItem(LASTKEY);}catch(e){}}
+    });
+  });
+  var last=readJSON(LASTKEY);
+  if(last&&typeof positions[last.file]==='number'&&positions[last.file]>2){
+    var bar=document.getElementById('resumeBar'),btn=document.getElementById('resumeBtn'),statusEl=document.getElementById('resumeStatus');
+    bar.hidden=false;
+    btn.textContent='Resume: '+last.label+' at '+fmt(positions[last.file]);
+    statusEl.textContent='You left off at '+last.label+', '+fmt(positions[last.file])+' in. Press Resume to continue there, or press play on any recording to pick it up where you stopped.';
+    btn.addEventListener('click',function(){
+      Array.prototype.forEach.call(audios,function(a){
+        if(fileOf(a)===last.file){
+          a.scrollIntoView({block:'center'});
+          var t=positions[last.file];
+          var go=function(){if(typeof t==='number'&&isFinite(a.duration)&&t<a.duration-3){try{a.currentTime=t;}catch(e){}}a.play();};
+          if(a.readyState>=1){go();}else{a.addEventListener('loadedmetadata',function h(){a.removeEventListener('loadedmetadata',h);go();});a.load();}
+        }
+      });
+      bar.hidden=true;
+    });
+  }
+})();
+</script>
 </body>
 </html>
