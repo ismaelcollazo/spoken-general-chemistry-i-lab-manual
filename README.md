@@ -4,6 +4,8 @@ The whole of *General Chemistry I Lab Manual* (Vincent Hradil and Saadia Khan, T
 
 **Listen online, no download needed:** https://ismaelcollazo.github.io/spoken-general-chemistry-i-lab-manual/ — pick a unit, press play on any page, step, or figure.
 
+In the listening player, the print page is the number to search and turn to: every page recording is named by its print page, step and figure recordings are listed under their print page, the Contents list jumps to each unit by name, the search box finds a print page or a unit, and every play control is labeled with what it plays.
+
 ## What's here
 
 - `book/` — the accessible text of the whole book (`General-Chemistry-I-Lab-Manual-Spoken-Edition.txt`), one text file per part (front matter, Units 0–12, Appendix 13, back matter), and `Play-a-Page-Range.html`, an offline listening player: open it in a browser, pick a start page and an end page, and it plays those pages in order and shows the text as it goes.
